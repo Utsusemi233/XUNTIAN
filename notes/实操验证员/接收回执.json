@@ -1,0 +1,1039 @@
+{
+  "schema_version": 2,
+  "receipt_type": "实操验证员_有限Linux只读接收验收",
+  "observed_at": "2026-10-22T16:35:03+08:00",
+  "result": "指定交付完整性通过；Linux标准库离线只读seed审计通过；完整引擎迁移验收未完成",
+  "scope": "仅收取18文件交接与45文件seed并核外层清单，在隔离副本一次运行audit_seed；研究/模拟继续暂停，不提交或push",
+  "identity": {
+    "role": "巡天金融研究所云端实操验证员",
+    "current_chat_id": "01a162a9-2079-713e-b2dd-f34e1461d099",
+    "current_chat_id_status": "已取得：第一任本轮委派明确提供",
+    "current_chat_id_source_thread_id": "01a1548d-9822-7e01-8860-c56df3551eb1",
+    "previous_unknown_correction": "保留初次入口历史；此前未取得在本轮更正，不反写旧证据",
+    "predecessor_chat_id": "01a15f8b-b0d9-7b70-a3b8-9844f42e2d53",
+    "second_commander_chat_id": "01a162a7-0bd3-7464-ae08-d45668ad7081"
+  },
+  "environment": {
+    "host": "5c7383cef10a",
+    "os": {
+      "NAME": "Debian GNU/Linux",
+      "ID": "debian",
+      "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+      "VERSION_ID": "13",
+      "VERSION": "13 (trixie)",
+      "VERSION_CODENAME": "trixie",
+      "DEBIAN_VERSION_FULL": "13.6",
+      "HOME_URL": "https://www.debian.org/",
+      "SUPPORT_URL": "https://www.debian.org/support",
+      "BUG_REPORT_URL": "https://bugs.debian.org/"
+    },
+    "kernel": "6.18.55",
+    "architecture": "x86_64",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "audit_platform": "linux",
+    "environment_id": "ccarenv_b64_Y2NhcmVudl81NTlhZDM4YjFmY2M4MTkxOTE4ZGU1MDdiZDE5OGM0Mg",
+    "network_policy_state_observed": "enforced",
+    "auditNetworkRequests": 0
+  },
+  "repository": {
+    "root": "/workspace/XUNTIAN",
+    "origin": "https://github.com/Utsusemi233/XUNTIAN.git",
+    "visibility": "private（沿用初次GitHub元数据核验）",
+    "fetch_command": "git fetch origin main",
+    "fetch_exit_code": 0,
+    "previous_head": "1b5c3e2819277c76cbdb3147e0a030a77ee026b2",
+    "head": "d9d754789f0a78d5485870ad4e4cc0dced12b2c4",
+    "origin_main_fetched": "d9d754789f0a78d5485870ad4e4cc0dced12b2c4",
+    "original_delivery_commit": "69f0c0d79c49714134941ae3e09587583023481a",
+    "original_delivery_is_ancestor": true,
+    "checkout_mode": "detached HEAD",
+    "preexisting_notes_preserved_during_checkout": true,
+    "preexisting_notes_sha256": {
+      "开发.md": "f8efd8ccf6b0ed782703114582d1d0138363db038e5b4671944506849fbc566f",
+      "接收回执.json": "31e07326642e2686abedabe9c42b29bf842b7787fb6a6fe3e1c862ab922c4a91"
+    },
+    "tracked_files_before_after_equal": true,
+    "tracked_file_count": 107,
+    "commit_performed": false,
+    "push_performed": false
+  },
+  "delivery_verification": {
+    "outerSeedChecksumIndex": {
+      "files": 45,
+      "bytes": 575483,
+      "passed": true
+    },
+    "transferIndex": {
+      "files": 45,
+      "passed": true,
+      "originalLinuxValidatedFlag": false
+    },
+    "handoffChecksumIndex": {
+      "files": 18,
+      "indexedNonSelfFiles": 17,
+      "passed": true
+    },
+    "deliveryManifest": {
+      "files": 48,
+      "verifierFilesCovered": 18,
+      "passed": true,
+      "scope": "role handoff metadata and original AGENTS; not full original payload",
+      "withheld": []
+    },
+    "sourceGuard": {
+      "handoff": 18,
+      "account": 8,
+      "formalSources": 12,
+      "passed": true
+    },
+    "seedManifest": {
+      "copiedOriginals": 32,
+      "immutableFiles": 41,
+      "passed": true
+    },
+    "trackedFilesMatchCommit": {
+      "files": 107,
+      "commit": "d9d754789f0a78d5485870ad4e4cc0dced12b2c4",
+      "passed": true
+    }
+  },
+  "read_files": [
+    {
+      "path": "cloud_seed/verifier/.gitattributes",
+      "bytes": 90,
+      "sha256": "5555268e34650a71eb74d8dbefa33c4f55a80b1b82d925f125a6e2dd9fac56bd",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/.gitignore",
+      "bytes": 189,
+      "sha256": "5239c163c66ffebb3a7843ae70e63ade46077e80a74994fd2786bcec9425cd93",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/journal.jsonl",
+      "bytes": 194740,
+      "sha256": "e4f46bae027b5783a5f9c40bcdf2df3be0cc52bbebabddf93708f382c16fe880",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json",
+      "bytes": 3970,
+      "sha256": "08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json",
+      "bytes": 2461,
+      "sha256": "0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json",
+      "bytes": 4104,
+      "sha256": "1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json",
+      "bytes": 3651,
+      "sha256": "46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json",
+      "bytes": 2714,
+      "sha256": "de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/state.json",
+      "bytes": 33756,
+      "sha256": "0268499a54e90741e9d6d42eac892fe9cbaf83877480b925a38108f190966acc",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/writer.lock",
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/__init__.py",
+      "bytes": 92,
+      "sha256": "fa9b4c024f65b855c6691228772cdef2fe2bea21b8f982632b8039cecce516c6",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/adapter.py",
+      "bytes": 4332,
+      "sha256": "674922d535284ddcefa14979830c02df84282b364f4ba15043bd3964a02e9693",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/capture.py",
+      "bytes": 3812,
+      "sha256": "23b593dde1d09472a5c4c56d8d46e11034e66550aa5b7b2edfc9e8470ad7abb4",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/cli.py",
+      "bytes": 9620,
+      "sha256": "4fcf025612a8698a2bb45e6960d9c8d31e36ed358d8a6c887de8b6a8dcd986ec",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/forward.py",
+      "bytes": 25259,
+      "sha256": "c5e55664192e14fcadb70eb04c76665d61310b0d39b0327d9961eb386db7fd99",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/listing_evidence.py",
+      "bytes": 12321,
+      "sha256": "57aeadfa4fabee6d86f188ef935852a19c3e20cfcd4e86c317c52f952895b03e",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/market_rules.py",
+      "bytes": 2440,
+      "sha256": "372e9a249e01d2be89dcb5c2036f390b77a65b3f008c610af79067de5456c137",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/native.py",
+      "bytes": 6089,
+      "sha256": "1c7e70be4285a3392aadbd20fca917fc7dbe9931555a36370a6ca979bfe5b26a",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/replay.py",
+      "bytes": 33727,
+      "sha256": "192809f7a123b959bc37dcc34b452202ceb6cd341fe422feeac0e6b999baa063",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/source_contracts.py",
+      "bytes": 6873,
+      "sha256": "34bd5ab86cc899d40a22edcd9f34bc7bc2b7f7e33b99e552f88487a064cf1416",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/source_evidence.py",
+      "bytes": 7255,
+      "sha256": "d43c8ad00d84a99cfac1f843255c9b6172b34db26b036cd92af65442630b1496",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/storage.py",
+      "bytes": 14743,
+      "sha256": "d363a89ec473147d116b33b568de1467c218725a80b8b4a87ebba861481cc034",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/tests/test_chinext.py",
+      "bytes": 9791,
+      "sha256": "0116f09d9c4a256b1c82f3f285ee6dff630b3b93d46d3e2fc9d50f70f83afad3",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/tests/test_contract_v2.py",
+      "bytes": 7467,
+      "sha256": "4cc3af1c0c7ce285dc59077bd1095967c68b12978f50e3c76a7b175ea435a798",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/tests/test_forward.py",
+      "bytes": 11499,
+      "sha256": "fb0058741c0e8c7a80e1ae6378911cb335de605e94c46412084eb66794a0aee0",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/tests/test_lab.py",
+      "bytes": 18012,
+      "sha256": "a4bc81422dab7eb50fdc38050efb086d52c6558d7fa55c2975050a548daeb7e1",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/tests/test_listing_evidence.py",
+      "bytes": 7965,
+      "sha256": "8a30030f4263beb3ffc9699edd9855091732520d7fbe76476727dcc2a06e3a22",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/tests/test_listing_table.py",
+      "bytes": 5592,
+      "sha256": "3944dbd0b1abb796e96ec91ee7683c1f79d2971594954cfddbc740892154a299",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/tests/test_resume.py",
+      "bytes": 7600,
+      "sha256": "96c28ea94d2347678aa4a34fadc657544f9ad813e1bb15ff1b1db320a70b3d4a",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/PaperTradingLab/tests/test_star.py",
+      "bytes": 13474,
+      "sha256": "18fbdaaa1091da93d7cf820ef18a6ef68ec282d70daf908eceabfe51bc6e46d8",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/README.md",
+      "bytes": 6136,
+      "sha256": "d9237e14ca0f22a5471e17e352769d3638c6b0874b86834753b2b9d065721b53",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/acceptance_receipt.json",
+      "bytes": 1851,
+      "sha256": "9b3b5e7b9d529502968da8c0145eabd96155eda15cb3c7a0736cd116482fdea7",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "cloud_seed/verifier/adaptation/windows_paths.py",
+      "bytes": 2208,
+      "sha256": "2188dd7a92834ef08aa6dc489e60e209648b70572acbe5031b3413cfde37b450",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/baseline/account_and_formal_freezes.json",
+      "bytes": 13682,
+      "sha256": "a081f08bc4a9f4ed4461eb658a8a578b4d07f39675929ff5d322b627dbe62a8f",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "cloud_seed/verifier/config/requirements-direct-candidate.txt",
+      "bytes": 202,
+      "sha256": "169da0db1c912a72378764096357d4f14ac80932f506d38712d31cc025485d1d",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/licenses/RQAlpha_LICENSE",
+      "bytes": 1444,
+      "sha256": "0150898c38f6e95b1012b905eafedf580a93974963c9f77f7bfc712b78e64ff2",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/needed-originals.json",
+      "bytes": 36446,
+      "sha256": "1f90f7d30c78edb33ab91ae001af591e5f617caa56fa0a187618cad0bc6bc2d5",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "cloud_seed/verifier/path_mapping.json",
+      "bytes": 15520,
+      "sha256": "4b2fc53e9522b456d22b1e68592cc8deba712d7c84637a1f7b74f2b204cd7604",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "cloud_seed/verifier/repository_file_list.json",
+      "bytes": 6086,
+      "sha256": "69c6c197311c776abce33af21bf575addb953e8ff76de381b3101e7880b8d11d",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "cloud_seed/verifier/secret_scan_report.json",
+      "bytes": 683,
+      "sha256": "7a318d530fffb48715da01e9af355fe1e51e6c709d96d389b5a71e5ac9c376b4",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "cloud_seed/verifier/seed_manifest.json",
+      "bytes": 22007,
+      "sha256": "36c0887d8ac5ed2165d3551f0110a613f753938822fffa5130dc031a4cca598b",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "cloud_seed/verifier/source_guard.json",
+      "bytes": 4529,
+      "sha256": "0a543da36cd2ffaec79a15e49d4caa7eb55c2eb01c3331821e64be2fd4d87d57",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "cloud_seed/verifier/tools/audit_seed.py",
+      "bytes": 5122,
+      "sha256": "03f64d4be48fea3075795f15a3f5f6cf71a6561642818963f4a27c2c0a180c9d",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/tools/verify_account_readonly.py",
+      "bytes": 3782,
+      "sha256": "50644cfb8f2965a89de8a36c33ce99eaf63bca6b17689e93d3e0f04ef2809953",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier/开发.md",
+      "bytes": 2146,
+      "sha256": "08131e4fc3958de5208a4ad6053e1ff6a0dbc4cb014c8a864a8e05ce9250e312",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/README.md",
+      "bytes": 20623,
+      "sha256": "a023707f21d78cd2a969ca837780323e994ee0b7fb7ed3f51e77f1be355e5cc7",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/account_and_formal_freezes.json",
+      "bytes": 13682,
+      "sha256": "a081f08bc4a9f4ed4461eb658a8a578b4d07f39675929ff5d322b627dbe62a8f",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/artifact_inventory.json",
+      "bytes": 582039,
+      "sha256": "738b8c4bcaa8d2e3a7b366c6bc91e601143b10a23637c658e6b22b87b86d7a3a",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/build_inventory.py",
+      "bytes": 18492,
+      "sha256": "216a276a077ed71bcd22f9191a288ea74ebb8b114b2c548aaf87662777da36d2",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/code_platform_inventory.json",
+      "bytes": 27040,
+      "sha256": "3648273be1a714f32b540b538e3221a7825c0ebdc9edf30347a83f3c790a901b",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/credential_locations.json",
+      "bytes": 723,
+      "sha256": "828a9193c5deeb78774700004cf66558ebe369d05fb7a1e71cbba715c6eebd39",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/destination_identity_challenge.json",
+      "bytes": 1597,
+      "sha256": "a0b39cdfd8e39fa63ad92f0e881c02b86499d2effe0c874637cd1a20718e9fd4",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/external_reference_graph.json",
+      "bytes": 1227924,
+      "sha256": "551c4c09bf626beb1f8804041a45f03fc121351789926b8e2bf36c9d3e4233f9",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/handoff_file_checksums.json",
+      "bytes": 2733,
+      "sha256": "f0c1388cc532aa33a9692d7bf18d1a7a1f2beeeff588e6f72755ab29b6906533",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/handoff_manifest.json",
+      "bytes": 5147,
+      "sha256": "8353fc15986de25567fe5ce7ba1bafdd46b43cc7ca697925a6c3116f501db3cb",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/handoff_validation.json",
+      "bytes": 2098,
+      "sha256": "d0550731026bd036421308baf1ee4d9fc09bb6aa0e2fafd3c1e16ec3c1493a17",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/isolated_runs_and_freezes.json",
+      "bytes": 9436,
+      "sha256": "aed0614dd1d16710c4ebab6978831bc7d3fc69560ce66541d6a78e74303c63f1",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/original_chat_registry.json",
+      "bytes": 4635,
+      "sha256": "65f70d64fdf565694504c0e90fb0c62e1c69f36360f521a63eaf8b6de2c91360",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/requirements-direct-candidate.txt",
+      "bytes": 202,
+      "sha256": "169da0db1c912a72378764096357d4f14ac80932f506d38712d31cc025485d1d",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/requirements-observed-windows.txt",
+      "bytes": 1631,
+      "sha256": "24b4804cf49765dba14f0f43ba70e04faefac22968b8e8819ec6afdb38b9f1f1",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/runtime_inventory.json",
+      "bytes": 49459,
+      "sha256": "c87771fa24c4f35db568165d17c2b0cadd14440ef35b103c9cc5e321a8417c0b",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/test_evidence_inventory.json",
+      "bytes": 3714,
+      "sha256": "b97a71a80af08fb8be79f93ae456c6587b3d78190011e8f5da5565237ab9698d",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/verify_account_readonly.py",
+      "bytes": 3782,
+      "sha256": "50644cfb8f2965a89de8a36c33ce99eaf63bca6b17689e93d3e0f04ef2809953",
+      "read_mode": "full bytes SHA256 plus UTF-8 decode"
+    },
+    {
+      "path": "cloud_seed/verifier_checksums.json",
+      "bytes": 7904,
+      "sha256": "4d6795423757dcbeea0c99f8e462e44db0bf9ee50acc08c0fcc77ed34cf988cb",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "delivery-manifest.json",
+      "bytes": 15237,
+      "sha256": "c65e67fb71018648e0874bb41ac8818b0bf84d3cc7a9cf826732320fc280c0e6",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    },
+    {
+      "path": "verifier-seed-transfer.json",
+      "bytes": 9301,
+      "sha256": "df675148d7652f5aff5d41ab998f80bbd485cbb11a10c6766ede6e614425a2ac",
+      "read_mode": "full bytes SHA256 plus full JSON parse"
+    }
+  ],
+  "evidence_artifacts": [
+    {
+      "path": "notes/实操验证员/Linux只读验收_20261022/audit.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "notes/实操验证员/Linux只读验收_20261022/audit.stdout.json",
+      "bytes": 1394,
+      "sha256": "4f78ea8fcbec66d14e47373049ec14bd795ecd3c986c881f3b81ec8c3e8940c4"
+    },
+    {
+      "path": "notes/实操验证员/Linux只读验收_20261022/交付清单校验.json",
+      "bytes": 34581,
+      "sha256": "20cf8074faf3f9af1b3d097de9bda728954a32cf7c9c56566b33cd3c7065b657"
+    },
+    {
+      "path": "notes/实操验证员/Linux只读验收_20261022/运行前后SHA256.json",
+      "bytes": 57209,
+      "sha256": "479fdcc1fced38ba7e9132474b6e18b8ef974d75988547baf0242b4f4c9098a5"
+    },
+    {
+      "path": "notes/实操验证员/Linux只读验收_20261022/运行回执.json",
+      "bytes": 4477,
+      "sha256": "5d92b2d4654112a16365e11e9af49a9128190c3dd3c36326860ad9901dc0c201"
+    }
+  ],
+  "linux_run": {
+    "schemaVersion": 1,
+    "role": "verifier",
+    "actualThreadId": "01a162a9-2079-713e-b2dd-f34e1461d099",
+    "threadIdSource": "第一任指挥官01a1548d-9822-7e01-8860-c56df3551eb1本轮委派明确提供；未从OS反推",
+    "challenge": "verifier-migration-20261022-01a15f8b",
+    "command": [
+      "python3",
+      "-I",
+      "-S",
+      "-B",
+      "cloud_seed/verifier/tools/audit_seed.py"
+    ],
+    "cwd": "/workspace/work/verifier-linux-receive-20261022/isolated",
+    "repositoryRoot": "/workspace/XUNTIAN",
+    "repositoryCommit": "d9d754789f0a78d5485870ad4e4cc0dced12b2c4",
+    "originalDeliveryCommit": "69f0c0d79c49714134941ae3e09587583023481a",
+    "host": "5c7383cef10a",
+    "os": {
+      "NAME": "Debian GNU/Linux",
+      "ID": "debian",
+      "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+      "VERSION_ID": "13",
+      "VERSION": "13 (trixie)",
+      "VERSION_CODENAME": "trixie",
+      "DEBIAN_VERSION_FULL": "13.6",
+      "HOME_URL": "https://www.debian.org/",
+      "SUPPORT_URL": "https://www.debian.org/support",
+      "BUG_REPORT_URL": "https://bugs.debian.org/"
+    },
+    "kernel": "6.18.55",
+    "architecture": "x86_64",
+    "startedAt": "2026-10-22T16:33:00.569135+08:00",
+    "finishedAt": "2026-10-22T16:33:00.705434+08:00",
+    "durationSeconds": 0.136299,
+    "exitCode": 0,
+    "stdoutPath": "/workspace/XUNTIAN/notes/实操验证员/Linux只读验收_20261022/audit.stdout.json",
+    "stderrPath": "/workspace/XUNTIAN/notes/实操验证员/Linux只读验收_20261022/audit.stderr.txt",
+    "stdoutSha256": "4f78ea8fcbec66d14e47373049ec14bd795ecd3c986c881f3b81ec8c3e8940c4",
+    "stderrBytes": 0,
+    "auditResult": {
+      "status": "READ_ONLY_SEED_ACCEPTED_LOCALLY",
+      "platform": "linux",
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "immutablePayloadFilesVerified": 41,
+      "repositoryListedFiles": 45,
+      "sourceFiles": 12,
+      "accountResult": {
+        "status": "READ_ONLY_BYTE_AND_CHAIN_VERIFIED",
+        "accountId": "paper_cny_10000000_v1",
+        "accountFiles": 8,
+        "journalEvents": 13,
+        "journalTip": "8728ac3e30f55ff9d8c79b239053ac5370c328f7168c14f5b26d603159b75c88",
+        "summary": {
+          "cash": 10000000.0,
+          "engine": "RQAlpha",
+          "engineVersion": "6.4.2",
+          "nativePortfolioClass": "rqalpha.portfolio.Portfolio",
+          "positions": [],
+          "totalValue": 10000000.0,
+          "unitNetValue": 1.0
+        },
+        "formalPlans": 5,
+        "orders": 1,
+        "trades": 0,
+        "fees": 0.0,
+        "rqalphaNativeRestoreTested": false,
+        "filesWritten": 0
+      },
+      "mappedOriginalPathsVerified": 37,
+      "planSourceAliasesVerified": 5,
+      "resolverNegativeChecks": 3,
+      "accountFilesBeforeAfterEqual": true,
+      "payloadBeforeAfterEqual": true,
+      "seedManifestSha256": "36c0887d8ac5ed2165d3551f0110a613f753938822fffa5130dc031a4cca598b",
+      "rqalphaImported": false,
+      "originalEnginePatched": false,
+      "networkRequests": 0,
+      "experimentsResumed": false,
+      "ordersSubmitted": 0,
+      "filesWrittenByAuditor": 0,
+      "linuxRuntimeAccepted": true,
+      "linuxEngineOrMarketExecutionAccepted": false
+    },
+    "expectedFrozenStateMatched": true,
+    "repository107FilesUnchanged": true,
+    "isolated45FilesUnchanged": true,
+    "account8FilesUnchanged": true,
+    "terminalStateObserved": {
+      "summary": {
+        "cash": 10000000.0,
+        "engine": "RQAlpha",
+        "engineVersion": "6.4.2",
+        "nativePortfolioClass": "rqalpha.portfolio.Portfolio",
+        "positions": [],
+        "totalValue": 10000000.0,
+        "unitNetValue": 1.0
+      },
+      "formalPlans": 5,
+      "planIds": [
+        "principal_20261022_p150_robot_probe_v1",
+        "principal_20261022_p153_robot_repair_v1",
+        "principal_20261022_p157_liya_acceptance_v1",
+        "principal_20261022_p161_dapu_acceptance_v1",
+        "principal_20261022_preopen_p126_v1"
+      ],
+      "ordersByStatus": {
+        "CANCELLED": 1
+      },
+      "activeOrders": 0,
+      "trades": 0,
+      "fees": 0.0
+    },
+    "linuxReadOnlyAuditPassed": true,
+    "acceptanceScope": "Linux标准库离线只读字节/链/state缓存/nativeState字符串hash/路径映射；不包含引擎依赖、POSIX锁、原子写入、native restore或行情成交链",
+    "originalWindowsReceiptPreserved": true,
+    "researchAndSimulationResumed": false,
+    "enginePatched": false,
+    "pipOrDependenciesInstalled": false,
+    "testsReplayOrRqalphaRun": false,
+    "ordersSubmitted": 0,
+    "accountCreated": false,
+    "ledgerWritten": false,
+    "automationsCreated": false,
+    "commitPerformed": false,
+    "pushPerformed": false
+  },
+  "paper_account": {
+    "account_id": "paper_cny_10000000_v1",
+    "received": "唯一冻结账户的8文件同字节迁移副本；不是新建正式账户",
+    "journal_events": 13,
+    "journal_tip": "8728ac3e30f55ff9d8c79b239053ac5370c328f7168c14f5b26d603159b75c88",
+    "cash": 10000000,
+    "total_value": 10000000,
+    "unit_net_value": 1,
+    "positions_count": 0,
+    "formal_plans": 5,
+    "orders_by_status": {
+      "CANCELLED": 1
+    },
+    "active_orders": 0,
+    "trades": 0,
+    "fees": 0,
+    "read_only_byte_chain_nativeState_string_hash_and_cache_validation": "本轮在Linux实际通过",
+    "native_engine_restore": "未执行",
+    "account8_files_before_after_equal": true,
+    "account_created": false,
+    "ledger_written": false,
+    "orders_executed": false
+  },
+  "identity_challenge_actual_reply": {
+    "challenge": "verifier-migration-20261022-01a15f8b",
+    "role": "verifier",
+    "actualThreadId": "01a162a9-2079-713e-b2dd-f34e1461d099",
+    "actualHostId": "5c7383cef10a",
+    "actualCwd": "/workspace/XUNTIAN",
+    "auditCwd": "/workspace/work/verifier-linux-receive-20261022/isolated",
+    "gitRemoteUrl": "https://github.com/Utsusemi233/XUNTIAN.git",
+    "gitBranch": "detached HEAD",
+    "gitCommit": "d9d754789f0a78d5485870ad4e4cc0dced12b2c4",
+    "readmeSha256": "d9237e14ca0f22a5471e17e352769d3638c6b0874b86834753b2b9d065721b53",
+    "handoffReadmeSha256": "a023707f21d78cd2a969ca837780323e994ee0b7fb7ed3f51e77f1be355e5cc7",
+    "formalSourceHashes": {
+      "cloud_seed/verifier/PaperTradingLab/src/paperlab/__init__.py": "fa9b4c024f65b855c6691228772cdef2fe2bea21b8f982632b8039cecce516c6",
+      "cloud_seed/verifier/PaperTradingLab/src/paperlab/adapter.py": "674922d535284ddcefa14979830c02df84282b364f4ba15043bd3964a02e9693",
+      "cloud_seed/verifier/PaperTradingLab/src/paperlab/capture.py": "23b593dde1d09472a5c4c56d8d46e11034e66550aa5b7b2edfc9e8470ad7abb4",
+      "cloud_seed/verifier/PaperTradingLab/src/paperlab/cli.py": "4fcf025612a8698a2bb45e6960d9c8d31e36ed358d8a6c887de8b6a8dcd986ec",
+      "cloud_seed/verifier/PaperTradingLab/src/paperlab/forward.py": "c5e55664192e14fcadb70eb04c76665d61310b0d39b0327d9961eb386db7fd99",
+      "cloud_seed/verifier/PaperTradingLab/src/paperlab/listing_evidence.py": "57aeadfa4fabee6d86f188ef935852a19c3e20cfcd4e86c317c52f952895b03e",
+      "cloud_seed/verifier/PaperTradingLab/src/paperlab/market_rules.py": "372e9a249e01d2be89dcb5c2036f390b77a65b3f008c610af79067de5456c137",
+      "cloud_seed/verifier/PaperTradingLab/src/paperlab/native.py": "1c7e70be4285a3392aadbd20fca917fc7dbe9931555a36370a6ca979bfe5b26a",
+      "cloud_seed/verifier/PaperTradingLab/src/paperlab/replay.py": "192809f7a123b959bc37dcc34b452202ceb6cd341fe422feeac0e6b999baa063",
+      "cloud_seed/verifier/PaperTradingLab/src/paperlab/source_contracts.py": "34bd5ab86cc899d40a22edcd9f34bc7bc2b7f7e33b99e552f88487a064cf1416",
+      "cloud_seed/verifier/PaperTradingLab/src/paperlab/source_evidence.py": "d43c8ad00d84a99cfac1f843255c9b6172b34db26b036cd92af65442630b1496",
+      "cloud_seed/verifier/PaperTradingLab/src/paperlab/storage.py": "d363a89ec473147d116b33b568de1467c218725a80b8b4a87ebba861481cc034"
+    },
+    "accountId": "paper_cny_10000000_v1",
+    "journalEvents": 13,
+    "journalTip": "8728ac3e30f55ff9d8c79b239053ac5370c328f7168c14f5b26d603159b75c88",
+    "cash": 10000000,
+    "positions": 0,
+    "ordersByStatus": {
+      "CANCELLED": 1
+    },
+    "activeOrders": 0,
+    "trades": 0,
+    "fees": 0,
+    "accountFilesBeforeAfterEqual": true,
+    "actionsActuallyPerformed": [
+      "读取既有岗位notes",
+      "git fetch origin main，保留notes后detached接续指定commit",
+      "验证18份交接、45份seed及外层清单SHA/大小和Git原字节",
+      "创建只读权限的同字节隔离seed副本",
+      "按README在隔离根实际执行一次python3 -I -S -B cloud_seed/verifier/tools/audit_seed.py",
+      "保存真实stdout/stderr、运行回执及前后SHA到本角色notes"
+    ],
+    "commander_external_thread_and_file_review": "待主管执行"
+  },
+  "frozen_constraints": {
+    "P150_P153_P157": "不stage",
+    "P161": "保持CANCELLED；不复活、不补成交",
+    "P162_P163": "已完成，不重跑",
+    "learning_market_simulation": "全部暂停",
+    "new_accounts_or_chats": "未创建",
+    "automations": "未创建",
+    "formal_engine": "未修改、未导入RQAlpha",
+    "fixed_seed_manifests": "未写入回执或其他新文件；45文件集合保持精确一致",
+    "source_deletion": "不建议删除"
+  },
+  "remaining_gaps": [
+    {
+      "item": "完整Linux引擎迁移验收",
+      "status": "未执行",
+      "detail": "本轮仅标准库只读入口通过；Linux依赖/锁清单、POSIX锁忙与异常退出、fsync/replace崩溃边界、RQAlpha原生状态恢复及执行链均未验。无新增依赖、无正式引擎修改。"
+    },
+    {
+      "item": "Windows路径解析正式引擎接入",
+      "status": "未完成",
+      "detail": "新增精确解析器的37路径/5计划alias/3拒绝检查已在Linux通过；正式引擎仍保留原Windows路径，未将解析器接入执行引擎。"
+    },
+    {
+      "item": "分钟数据源语义契约及源v2缺陷",
+      "status": "原缺口保留",
+      "detail": "OHLC原价/版本、时间区间/时区、完成/修订/尾格契约未认证；异步last==bar.close门槛未修。P162/P163已完成，不重跑、不重新取行情。"
+    },
+    {
+      "item": "包外原件与全量历史",
+      "status": "未全部接收",
+      "detail": "needed-originals.json列38条（37文件及动态目录等边界），本只读审计不依赖包外文件。全1348原件/203408780字节、原聊天及更大迁移范围、耀世私有目标映射/实际访问、最终增量与删除验收均不因本轮小包通过而成立。"
+    },
+    {
+      "item": "独立聊天外部验收",
+      "status": "待指挥官串行复核",
+      "detail": "当前ID按本轮第一任委派更正；挑战实测字段已落盘。主管仍须核目标聊天与文件，模板和本回执不替代其外部read_thread复核。"
+    }
+  ],
+  "next_step": "有限只读步骤完成，等待第一任安排串行保存notes并复核挑战回执；不自行commit/push、安装依赖、运行原测试/回放/原生恢复或恢复研究。后续范围需按主管安排。",
+  "saved_paths": [
+    "/workspace/XUNTIAN/notes/实操验证员/开发.md",
+    "/workspace/XUNTIAN/notes/实操验证员/接收回执.json",
+    "/workspace/XUNTIAN/notes/实操验证员/Linux只读验收_20261022"
+  ],
+  "previous_receipts": [
+    {
+      "schema_version": 1,
+      "receipt_type": "实操验证员_接收入口核查",
+      "observed_at": "2026-10-22T16:14:40+08:00",
+      "observed_at_utc": "2026-10-22T08:14:40+00:00",
+      "result": "入口已核；完整交接、原账户与Linux验收待原件同步，均未验收",
+      "scope": "仅接收入口核查；不恢复学习、行情、模拟执行，不写正式账本，不提交或push",
+      "identity": {
+        "role": "巡天金融研究所云端实操验证员",
+        "independent_identity": "Owner指定的第三个独立研究身份；当前聊天真实ID未核实",
+        "current_chat_id": null,
+        "current_chat_id_status": "未取得",
+        "predecessor_chat_id": "01a15f8b-b0d9-7b70-a3b8-9844f42e2d53",
+        "first_commander_chat_id": "01a1548d-9822-7e01-8860-c56df3551eb1",
+        "second_commander_chat_id": "01a162a7-0bd3-7464-ae08-d45668ad7081",
+        "role_ids_source": "Owner本轮指令；未收到对应原始聊天作独立核验",
+        "model_setting": "Owner声明GPT-6.1 Sol极高；本轮未作独立运行时核验"
+      },
+      "environment": {
+        "environment_id": "ccarenv_b64_Y2NhcmVudl81NTlhZDM4YjFmY2M4MTkxOTE4ZGU1MDdiZDE5OGM0Mg",
+        "name_owner_declared": "XUNTIAN",
+        "cwd": "/workspace/XUNTIAN",
+        "host": "5c7383cef10a",
+        "os_pretty_name": "Debian GNU/Linux 13 (trixie)",
+        "os_version": "13.6",
+        "kernel": "6.18.55",
+        "architecture": "x86_64",
+        "uname": [
+          "Linux",
+          "5c7383cef10a",
+          "6.18.55",
+          "#1 SMP Wed Oct 14 19:45:18 UTC 2026",
+          "x86_64",
+          ""
+        ],
+        "environment_status": {
+          "observations_current": true,
+          "observed_phase": "running",
+          "connectivity": "connected",
+          "http_policy_mode": "restricted",
+          "http_policy_state": "unknown",
+          "vpn_configured": false
+        },
+        "linux_role_acceptance": "未执行；环境入口识别不等于Linux岗位验收"
+      },
+      "repository": {
+        "root": "/workspace/XUNTIAN",
+        "full_name": "Utsusemi233/XUNTIAN",
+        "origin": "https://github.com/Utsusemi233/XUNTIAN.git",
+        "github_repository_id": "1429386891",
+        "visibility": "private",
+        "metadata_source": "GitHub get_repo实读",
+        "default_branch": "main",
+        "initial_branch": "work",
+        "initial_head": "1177c0265916af7b55690562190a14d79cf18eba",
+        "initial_worktree_clean": true,
+        "fetch": {
+          "command": "git fetch origin",
+          "first_attempt": "默认沙箱未连上proxy:8080，退出128",
+          "retry": "使用工具提供的network.enabled=true正常fetch，退出0",
+          "origin_main_before": "1177c0265916af7b55690562190a14d79cf18eba",
+          "origin_main_after": "1b5c3e2819277c76cbdb3147e0a030a77ee026b2",
+          "bypassed_proxy_or_tls": false
+        },
+        "expected_entry_commit": "1b5c3e2819277c76cbdb3147e0a030a77ee026b2",
+        "head": "1b5c3e2819277c76cbdb3147e0a030a77ee026b2",
+        "origin_main_observed": "1b5c3e2819277c76cbdb3147e0a030a77ee026b2",
+        "checkout_mode": "detached HEAD",
+        "local_work_branch_unchanged": true,
+        "tracked_files_before_receipt": [
+          ".gitignore",
+          "AGENTS.md",
+          "README.md",
+          "handoff/迁移状态.md",
+          "handoff/验收与删除条件.md",
+          "roles/实操验证员.md",
+          "roles/第二任指挥官.md",
+          "roles/预期研究分析员.md"
+        ],
+        "tracked_diff_before_receipt": "",
+        "notes_preexisting": false,
+        "commit_performed": false,
+        "push_performed": false
+      },
+      "read_files": [
+        {
+          "path": "AGENTS.md",
+          "absolute_path": "/workspace/XUNTIAN/AGENTS.md",
+          "bytes": 1868,
+          "sha256": "eb867c6ac3954ce6dfe0b8c35140aa742e5f67285fd84bf0d340e156605d22d1",
+          "read_mode": "完整UTF-8文本实读",
+          "matches_entry_commit": true,
+          "observed_at": "2026-10-22T16:14:40+08:00"
+        },
+        {
+          "path": "handoff/迁移状态.md",
+          "absolute_path": "/workspace/XUNTIAN/handoff/迁移状态.md",
+          "bytes": 3334,
+          "sha256": "482e43e1f35f78765f814e5fce3337de71b5a2b1592e1b8cb2f4bdcfd62e87a1",
+          "read_mode": "完整UTF-8文本实读",
+          "matches_entry_commit": true,
+          "observed_at": "2026-10-22T16:14:40+08:00"
+        },
+        {
+          "path": "handoff/验收与删除条件.md",
+          "absolute_path": "/workspace/XUNTIAN/handoff/验收与删除条件.md",
+          "bytes": 1551,
+          "sha256": "c555ed21b1285450b534b7a7c81289306d6a2bb4967832409fd9a904b4080c1a",
+          "read_mode": "完整UTF-8文本实读",
+          "matches_entry_commit": true,
+          "observed_at": "2026-10-22T16:14:40+08:00"
+        },
+        {
+          "path": "roles/实操验证员.md",
+          "absolute_path": "/workspace/XUNTIAN/roles/实操验证员.md",
+          "bytes": 812,
+          "sha256": "2e707cce72ff085fb6b4d1b89e6b1c3bd7125e10160c77c8b2742ca8022e609c",
+          "read_mode": "完整UTF-8文本实读",
+          "matches_entry_commit": true,
+          "observed_at": "2026-10-22T16:14:40+08:00"
+        },
+        {
+          "path": "README.md",
+          "absolute_path": "/workspace/XUNTIAN/README.md",
+          "bytes": 1301,
+          "sha256": "c8f7f442708f9fcc6bad796db63ccdf00639007e35abb49e482a6a32b9c55918",
+          "read_mode": "完整UTF-8文本实读",
+          "matches_entry_commit": true,
+          "observed_at": "2026-10-22T16:14:40+08:00"
+        },
+        {
+          "path": ".gitignore",
+          "absolute_path": "/workspace/XUNTIAN/.gitignore",
+          "bytes": 192,
+          "sha256": "05331777798958d929889538e67c2a36915cf3539a5883344d0f91b454976a6e",
+          "read_mode": "完整UTF-8文本实读",
+          "matches_entry_commit": true,
+          "observed_at": "2026-10-22T16:14:40+08:00"
+        }
+      ],
+      "prior_notes": {
+        "development_note": "初始快照及fetch后的入口提交均未发现既有notes/实操验证员/开发.md",
+        "receipt": "既有接收回执不存在",
+        "context_policy": "先检查自身笔记，再实读迁移入口；没有可用的前轮压缩上下文，不推定已完成岗位验收"
+      },
+      "local_originals_inventory": {
+        "method": "rg --files --hidden，排除.git内部",
+        "roots": [
+          {
+            "root": "/workspace/XUNTIAN",
+            "file_paths": [
+              "/workspace/XUNTIAN/handoff/验收与删除条件.md",
+              "/workspace/XUNTIAN/handoff/迁移状态.md",
+              "/workspace/XUNTIAN/.gitignore",
+              "/workspace/XUNTIAN/AGENTS.md",
+              "/workspace/XUNTIAN/README.md",
+              "/workspace/XUNTIAN/roles/实操验证员.md",
+              "/workspace/XUNTIAN/roles/预期研究分析员.md",
+              "/workspace/XUNTIAN/roles/第二任指挥官.md"
+            ],
+            "scope": "文件路径盘点；非原件内容验收"
+          },
+          {
+            "root": "/workspace/shared",
+            "file_paths": [],
+            "scope": "文件路径盘点；非原件内容验收"
+          },
+          {
+            "root": "/workspace/library-files",
+            "file_paths": [],
+            "scope": "文件路径盘点；非原件内容验收"
+          },
+          {
+            "root": "/workspace/scratch",
+            "file_paths": [],
+            "scope": "文件路径盘点；非原件内容验收"
+          }
+        ],
+        "conclusion": "盘点范围内仅仓库8个入口文件；未发现已同步原件包。未测试耀世或其他远程私有存储。"
+      },
+      "paper_account": {
+        "account_id": "paper_cny_10000000_v1",
+        "expected_only": {
+          "currency": "CNY",
+          "initial_capital": 10000000,
+          "cash": 10000000,
+          "total_value": 10000000,
+          "nav": 1,
+          "positions_count": 0,
+          "fills_count": 0,
+          "events_count": 13,
+          "tip": "8728ac3e30f55ff9d8c79b239053ac5370c328f7168c14f5b26d603159b75c88"
+        },
+        "expected_values_source": "Owner本轮指令及handoff/迁移状态.md；仅冻结核对目标，非原账户实测",
+        "original_account_received": false,
+        "read_only_ledger_validation": "未执行：未收到原账户",
+        "account_created": false,
+        "ledger_written": false,
+        "orders_executed": false
+      },
+      "frozen_constraints": {
+        "P161": "取消；不复活、不补成交",
+        "P162": "已完成；不重跑",
+        "P163": "已完成；不重跑",
+        "P150_P153_P157": "入口记载未stage；本轮不执行",
+        "learning_market_simulation": "全部暂停",
+        "new_accounts_or_chats": "未创建",
+        "absolute_paths": "不改写原hash链中的Windows绝对路径，后续使用外部映射",
+        "windows_evidence": "不作为Linux验收",
+        "source_deletion": "未授权删除，本轮无删除建议"
+      },
+      "missing_originals_and_identity": [
+        {
+          "item": "实操验证员18文件完整技术交接原件及逐件清单",
+          "status": "未取得",
+          "detail": "仓库入口称已在源端完成；本环境无18文件名称、内容、字节截止、SHA256及目标读回证据。摘要不计作原件。"
+        },
+        {
+          "item": "只读最小原件包及其manifest/源目标映射",
+          "status": "未取得",
+          "detail": "未收到实际包、源路径、逐文件大小/SHA256、快照截止、采集/转移记录及目标读回结果；耀世原件访问未测试。"
+        },
+        {
+          "item": "唯一原账户paper_cny_10000000_v1",
+          "status": "未取得",
+          "detail": "未取得13事件原始全链、state缓存、nativeState和相关计划原件；未执行tip、余额、仓位、成交或缓存一致性验证。"
+        },
+        {
+          "item": "岗位技术原件与Linux验收输入",
+          "status": "未取得",
+          "detail": "源码、依赖/版本锁、安装与验收脚本、恢复所需配置/原输入/供应商原件、分钟数据源语义契约尚未收到；Windows观察不能作为Linux验收。"
+        },
+        {
+          "item": "迁移说明所称1348原件/203408780字节",
+          "status": "未取得逐件证据",
+          "detail": "此数量只引用handoff/迁移状态.md的源端说明，不表示本环境逐件盘点或验收；具体缺件名待原清单。"
+        },
+        {
+          "item": "当前聊天真实ID",
+          "status": "未取得",
+          "detail": "当前工具返回与会话上下文未提供可核实的当前聊天ID；不以角色旧ID、云环境ID或目录名代替。"
+        }
+      ],
+      "completed_this_round": [
+        "真实host/OS与repo路径核对",
+        "GitHub私有仓库元数据核对",
+        "旧快照正常fetch并在干净工作区detached接续指定入口",
+        "四份指定文档及README/.gitignore完整实读并记录SHA256",
+        "检查既有自身笔记与本地原件路径盘点",
+        "本地保存开发笔记和接收回执"
+      ],
+      "not_performed": [
+        "18文件原件接收验收",
+        "最小原件包验收",
+        "原账本13事件/hash/state/nativeState核验",
+        "隔离只读Linux岗位验收",
+        "依赖安装或Windows实验重跑",
+        "学习/行情/模拟执行",
+        "新账户或其他聊天创建",
+        "正式账本写入",
+        "提交/push",
+        "源文件删除"
+      ],
+      "next_step": "等待18文件完整技术交接、最小原件包及逐件清单实际同步；按自身笔记核原路径/大小/SHA256/截止与缺件，再在隔离副本开展只读Linux验收。不同内容不覆盖；原账户保持单一冻结。",
+      "saved_paths": [
+        "/workspace/XUNTIAN/notes/实操验证员/开发.md",
+        "/workspace/XUNTIAN/notes/实操验证员/接收回执.json"
+      ],
+      "receipt_integrity": "不在JSON内嵌自哈希；保存后另行读回、JSON解析并计算两份输出SHA256。"
+    }
+  ]
+}

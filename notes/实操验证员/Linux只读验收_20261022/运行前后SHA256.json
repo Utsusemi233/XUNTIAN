@@ -1,0 +1,1324 @@
+{
+  "repositoryFilesBefore": {
+    ".gitattributes": {
+      "bytes": 230,
+      "sha256": "9fa7c6bf16308c4b775e1a015cc0454771906edd2d7b396b2808aeb8907385c0"
+    },
+    ".gitignore": {
+      "bytes": 192,
+      "sha256": "05331777798958d929889538e67c2a36915cf3539a5883344d0f91b454976a6e"
+    },
+    "AGENTS.md": {
+      "bytes": 1868,
+      "sha256": "eb867c6ac3954ce6dfe0b8c35140aa742e5f67285fd84bf0d340e156605d22d1"
+    },
+    "README.md": {
+      "bytes": 1301,
+      "sha256": "c8f7f442708f9fcc6bad796db63ccdf00639007e35abb49e482a6a32b9c55918"
+    },
+    "cloud_seed/verifier/.gitattributes": {
+      "bytes": 90,
+      "sha256": "5555268e34650a71eb74d8dbefa33c4f55a80b1b82d925f125a6e2dd9fac56bd"
+    },
+    "cloud_seed/verifier/.gitignore": {
+      "bytes": 189,
+      "sha256": "5239c163c66ffebb3a7843ae70e63ade46077e80a74994fd2786bcec9425cd93"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/journal.jsonl": {
+      "bytes": 194740,
+      "sha256": "e4f46bae027b5783a5f9c40bcdf2df3be0cc52bbebabddf93708f382c16fe880"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json": {
+      "bytes": 3970,
+      "sha256": "08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json": {
+      "bytes": 2461,
+      "sha256": "0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json": {
+      "bytes": 4104,
+      "sha256": "1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json": {
+      "bytes": 3651,
+      "sha256": "46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json": {
+      "bytes": 2714,
+      "sha256": "de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/state.json": {
+      "bytes": 33756,
+      "sha256": "0268499a54e90741e9d6d42eac892fe9cbaf83877480b925a38108f190966acc"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/writer.lock": {
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/__init__.py": {
+      "bytes": 92,
+      "sha256": "fa9b4c024f65b855c6691228772cdef2fe2bea21b8f982632b8039cecce516c6"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/adapter.py": {
+      "bytes": 4332,
+      "sha256": "674922d535284ddcefa14979830c02df84282b364f4ba15043bd3964a02e9693"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/capture.py": {
+      "bytes": 3812,
+      "sha256": "23b593dde1d09472a5c4c56d8d46e11034e66550aa5b7b2edfc9e8470ad7abb4"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/cli.py": {
+      "bytes": 9620,
+      "sha256": "4fcf025612a8698a2bb45e6960d9c8d31e36ed358d8a6c887de8b6a8dcd986ec"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/forward.py": {
+      "bytes": 25259,
+      "sha256": "c5e55664192e14fcadb70eb04c76665d61310b0d39b0327d9961eb386db7fd99"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/listing_evidence.py": {
+      "bytes": 12321,
+      "sha256": "57aeadfa4fabee6d86f188ef935852a19c3e20cfcd4e86c317c52f952895b03e"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/market_rules.py": {
+      "bytes": 2440,
+      "sha256": "372e9a249e01d2be89dcb5c2036f390b77a65b3f008c610af79067de5456c137"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/native.py": {
+      "bytes": 6089,
+      "sha256": "1c7e70be4285a3392aadbd20fca917fc7dbe9931555a36370a6ca979bfe5b26a"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/replay.py": {
+      "bytes": 33727,
+      "sha256": "192809f7a123b959bc37dcc34b452202ceb6cd341fe422feeac0e6b999baa063"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/source_contracts.py": {
+      "bytes": 6873,
+      "sha256": "34bd5ab86cc899d40a22edcd9f34bc7bc2b7f7e33b99e552f88487a064cf1416"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/source_evidence.py": {
+      "bytes": 7255,
+      "sha256": "d43c8ad00d84a99cfac1f843255c9b6172b34db26b036cd92af65442630b1496"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/storage.py": {
+      "bytes": 14743,
+      "sha256": "d363a89ec473147d116b33b568de1467c218725a80b8b4a87ebba861481cc034"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_chinext.py": {
+      "bytes": 9791,
+      "sha256": "0116f09d9c4a256b1c82f3f285ee6dff630b3b93d46d3e2fc9d50f70f83afad3"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_contract_v2.py": {
+      "bytes": 7467,
+      "sha256": "4cc3af1c0c7ce285dc59077bd1095967c68b12978f50e3c76a7b175ea435a798"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_forward.py": {
+      "bytes": 11499,
+      "sha256": "fb0058741c0e8c7a80e1ae6378911cb335de605e94c46412084eb66794a0aee0"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_lab.py": {
+      "bytes": 18012,
+      "sha256": "a4bc81422dab7eb50fdc38050efb086d52c6558d7fa55c2975050a548daeb7e1"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_listing_evidence.py": {
+      "bytes": 7965,
+      "sha256": "8a30030f4263beb3ffc9699edd9855091732520d7fbe76476727dcc2a06e3a22"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_listing_table.py": {
+      "bytes": 5592,
+      "sha256": "3944dbd0b1abb796e96ec91ee7683c1f79d2971594954cfddbc740892154a299"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_resume.py": {
+      "bytes": 7600,
+      "sha256": "96c28ea94d2347678aa4a34fadc657544f9ad813e1bb15ff1b1db320a70b3d4a"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_star.py": {
+      "bytes": 13474,
+      "sha256": "18fbdaaa1091da93d7cf820ef18a6ef68ec282d70daf908eceabfe51bc6e46d8"
+    },
+    "cloud_seed/verifier/README.md": {
+      "bytes": 6136,
+      "sha256": "d9237e14ca0f22a5471e17e352769d3638c6b0874b86834753b2b9d065721b53"
+    },
+    "cloud_seed/verifier/acceptance_receipt.json": {
+      "bytes": 1851,
+      "sha256": "9b3b5e7b9d529502968da8c0145eabd96155eda15cb3c7a0736cd116482fdea7"
+    },
+    "cloud_seed/verifier/adaptation/windows_paths.py": {
+      "bytes": 2208,
+      "sha256": "2188dd7a92834ef08aa6dc489e60e209648b70572acbe5031b3413cfde37b450"
+    },
+    "cloud_seed/verifier/baseline/account_and_formal_freezes.json": {
+      "bytes": 13682,
+      "sha256": "a081f08bc4a9f4ed4461eb658a8a578b4d07f39675929ff5d322b627dbe62a8f"
+    },
+    "cloud_seed/verifier/config/requirements-direct-candidate.txt": {
+      "bytes": 202,
+      "sha256": "169da0db1c912a72378764096357d4f14ac80932f506d38712d31cc025485d1d"
+    },
+    "cloud_seed/verifier/licenses/RQAlpha_LICENSE": {
+      "bytes": 1444,
+      "sha256": "0150898c38f6e95b1012b905eafedf580a93974963c9f77f7bfc712b78e64ff2"
+    },
+    "cloud_seed/verifier/needed-originals.json": {
+      "bytes": 36446,
+      "sha256": "1f90f7d30c78edb33ab91ae001af591e5f617caa56fa0a187618cad0bc6bc2d5"
+    },
+    "cloud_seed/verifier/path_mapping.json": {
+      "bytes": 15520,
+      "sha256": "4b2fc53e9522b456d22b1e68592cc8deba712d7c84637a1f7b74f2b204cd7604"
+    },
+    "cloud_seed/verifier/repository_file_list.json": {
+      "bytes": 6086,
+      "sha256": "69c6c197311c776abce33af21bf575addb953e8ff76de381b3101e7880b8d11d"
+    },
+    "cloud_seed/verifier/secret_scan_report.json": {
+      "bytes": 683,
+      "sha256": "7a318d530fffb48715da01e9af355fe1e51e6c709d96d389b5a71e5ac9c376b4"
+    },
+    "cloud_seed/verifier/seed_manifest.json": {
+      "bytes": 22007,
+      "sha256": "36c0887d8ac5ed2165d3551f0110a613f753938822fffa5130dc031a4cca598b"
+    },
+    "cloud_seed/verifier/source_guard.json": {
+      "bytes": 4529,
+      "sha256": "0a543da36cd2ffaec79a15e49d4caa7eb55c2eb01c3331821e64be2fd4d87d57"
+    },
+    "cloud_seed/verifier/tools/audit_seed.py": {
+      "bytes": 5122,
+      "sha256": "03f64d4be48fea3075795f15a3f5f6cf71a6561642818963f4a27c2c0a180c9d"
+    },
+    "cloud_seed/verifier/tools/verify_account_readonly.py": {
+      "bytes": 3782,
+      "sha256": "50644cfb8f2965a89de8a36c33ce99eaf63bca6b17689e93d3e0f04ef2809953"
+    },
+    "cloud_seed/verifier/开发.md": {
+      "bytes": 2146,
+      "sha256": "08131e4fc3958de5208a4ad6053e1ff6a0dbc4cb014c8a864a8e05ce9250e312"
+    },
+    "cloud_seed/verifier_checksums.json": {
+      "bytes": 7904,
+      "sha256": "4d6795423757dcbeea0c99f8e462e44db0bf9ee50acc08c0fcc77ed34cf988cb"
+    },
+    "delivery-manifest.json": {
+      "bytes": 15237,
+      "sha256": "c65e67fb71018648e0874bb41ac8818b0bf84d3cc7a9cf826732320fc280c0e6"
+    },
+    "handoff/original-workspace/AGENTS.md": {
+      "bytes": 13964,
+      "sha256": "545450f6b78b46667314f4a112edc05c4b70f2efe734106ce6f7027c2e69546e"
+    },
+    "handoff/role_handoffs/analyst/README.md": {
+      "bytes": 6725,
+      "sha256": "3623f278617aa9f7119ec53e90124b96abb4f5d5002eebaf087108c7b01190c2"
+    },
+    "handoff/role_handoffs/analyst/SHA256SUMS.json": {
+      "bytes": 4624,
+      "sha256": "3068a3e3628f97b27fdfccb57d564d78b15e3334870f5aec876e6ee2c6bddb9e"
+    },
+    "handoff/role_handoffs/analyst/agent_operation_references.jsonl": {
+      "bytes": 263172,
+      "sha256": "f916a9072cac780cc2364809dbe84c48962119acc5d432b89ad08c59c7b2528c"
+    },
+    "handoff/role_handoffs/analyst/assemble_handoff.py": {
+      "bytes": 23947,
+      "sha256": "52e7f3437b3cab51d8fcb3b39d98b75de788433ecac16cc555d1a9c199e4684f"
+    },
+    "handoff/role_handoffs/analyst/build_inventory.py": {
+      "bytes": 15825,
+      "sha256": "f50e6eb8af80845738a450f81c4392c9af2e5ad9fc0b4bf6dde21873353c19c1"
+    },
+    "handoff/role_handoffs/analyst/completed_batches.jsonl": {
+      "bytes": 525302,
+      "sha256": "2ea164d36af2ad77cb5dc1a59eb8df63822ebc205850fe928dc4f6a01a53fada"
+    },
+    "handoff/role_handoffs/analyst/delivery_QA.json": {
+      "bytes": 3946,
+      "sha256": "1278879f7f50e7e07fe19db4a922c42ab254a61c102fdb72bcb0b8361345813c"
+    },
+    "handoff/role_handoffs/analyst/directory_and_unresolved_references.jsonl": {
+      "bytes": 1360,
+      "sha256": "ea146e95b0739e7712fdbd67d283e7f6d53b8330fc32371dfbd15c1fd925c424"
+    },
+    "handoff/role_handoffs/analyst/files.jsonl": {
+      "bytes": 9011280,
+      "sha256": "eabbc0537df3b253632bcfe79d3e9d02990becdab0ad8d9ca287e53a69396dba"
+    },
+    "handoff/role_handoffs/analyst/frozen_artifacts.jsonl": {
+      "bytes": 263448,
+      "sha256": "a4ba7dc07f6d367c105f709a4c21ae0de692b0ca9212823896e26ab6e9c807a7"
+    },
+    "handoff/role_handoffs/analyst/gaps_and_limits.json": {
+      "bytes": 2122,
+      "sha256": "944a3079dab86e359eb8f7021418b873a39f818bcd9aa9433b56db51d6ed3ae7"
+    },
+    "handoff/role_handoffs/analyst/handoff_manifest.json": {
+      "bytes": 2951,
+      "sha256": "21c90e9ed2d8e7de9a71f225a6cffccc04f04870c3e09bbeabe3b439f8696b90"
+    },
+    "handoff/role_handoffs/analyst/index_original_conversations.py": {
+      "bytes": 7535,
+      "sha256": "2a6461e9fe195534d7018b4af2df5a203d7430abf3cfbeb914e38bf69c86d6e8"
+    },
+    "handoff/role_handoffs/analyst/inventory_roots.json": {
+      "bytes": 2258,
+      "sha256": "a7037f4d391e1ddaa22d9f42f3adeb3a5542c03d5b5a0d6fc022d20d5338da12"
+    },
+    "handoff/role_handoffs/analyst/inventory_statistics.json": {
+      "bytes": 867,
+      "sha256": "d7eac807b0c4829a9fbbdaaacbc0ba2ff12f7b29c81e11ece35e51526a8ee8d5"
+    },
+    "handoff/role_handoffs/analyst/manifest_seed.json": {
+      "bytes": 2377,
+      "sha256": "7482e5e43a9904449e1cec7a0d995c07e4105592f22ebfa790ebb7ad385bea65"
+    },
+    "handoff/role_handoffs/analyst/media_bindings.jsonl": {
+      "bytes": 37744581,
+      "sha256": "e545009b60c09c7f6803ad45a28d8d12f62d9557886323ed71f42feb6ae3f443"
+    },
+    "handoff/role_handoffs/analyst/media_without_local_path.jsonl": {
+      "bytes": 75981,
+      "sha256": "fd9d9c372732353c7fdc8666c4657961cfa0e7fe13ae0dce815ceb60911703df"
+    },
+    "handoff/role_handoffs/analyst/original_task_references.jsonl": {
+      "bytes": 351504,
+      "sha256": "727aa86fcbd574f86dcd9003a9b4d0872a16700644d78922c92b29ac69c76594"
+    },
+    "handoff/role_handoffs/analyst/pending_claims.json": {
+      "bytes": 10871,
+      "sha256": "d7503c3f47de9e9896bc960d42179b030d160ab88d538eb28bc6988552739cbc"
+    },
+    "handoff/role_handoffs/analyst/pending_work_indexes.jsonl": {
+      "bytes": 3902,
+      "sha256": "dd460c3a6e62c34b6bb4c069954118d9cb7ed3c6ed8d0fbff0f24777eaeb4e2c"
+    },
+    "handoff/role_handoffs/analyst/protected_before.json": {
+      "bytes": 1724,
+      "sha256": "023e7c3223a3c65be5fcf0c70eacda47b9d3e3f1a3ca862171f2f4b3e102c30e"
+    },
+    "handoff/role_handoffs/analyst/sources.jsonl": {
+      "bytes": 40094,
+      "sha256": "70986d403ed1e5aa1e18cb8479d022fb8fbbabe8f7b0aa3dae6715c2d3b84d04"
+    },
+    "handoff/role_handoffs/analyst/tasks.jsonl": {
+      "bytes": 23850,
+      "sha256": "1738355e4da55d28f59d90d715fc1d113376a42840e0f38408d99f04f4df2fd6"
+    },
+    "handoff/role_handoffs/analyst/technical_handoff.json": {
+      "bytes": 219423,
+      "sha256": "22f14d064c47c449f9dd868b7ff7be84e8fbfa6ae33741a8fa408267fdd974e0"
+    },
+    "handoff/role_handoffs/analyst/thread_links.json": {
+      "bytes": 8570,
+      "sha256": "dc458691b1f0fe9aa6316f561483a09bbed8c552f8ab1a1ca7e3c6dd8df4528e"
+    },
+    "handoff/role_handoffs/analyst/transcripts_status.json": {
+      "bytes": 5517,
+      "sha256": "8b24a4832c86be790b01c365ae6848f2f5c3c18d70542f691d33bc4087375b18"
+    },
+    "handoff/role_handoffs/analyst/validation.json": {
+      "bytes": 3539,
+      "sha256": "6c8106deb3311cf48ec1d288595ff19cd6ee3a42b7e95d9c72734bbae6bd1177"
+    },
+    "handoff/role_handoffs/analyst/verify_delivery.py": {
+      "bytes": 4766,
+      "sha256": "41a89f4530e2eff19fe9cc12d678d84de140068bff4b6293b9239258fc5f0546"
+    },
+    "handoff/role_handoffs/verifier/README.md": {
+      "bytes": 20623,
+      "sha256": "a023707f21d78cd2a969ca837780323e994ee0b7fb7ed3f51e77f1be355e5cc7"
+    },
+    "handoff/role_handoffs/verifier/account_and_formal_freezes.json": {
+      "bytes": 13682,
+      "sha256": "a081f08bc4a9f4ed4461eb658a8a578b4d07f39675929ff5d322b627dbe62a8f"
+    },
+    "handoff/role_handoffs/verifier/artifact_inventory.json": {
+      "bytes": 582039,
+      "sha256": "738b8c4bcaa8d2e3a7b366c6bc91e601143b10a23637c658e6b22b87b86d7a3a"
+    },
+    "handoff/role_handoffs/verifier/build_inventory.py": {
+      "bytes": 18492,
+      "sha256": "216a276a077ed71bcd22f9191a288ea74ebb8b114b2c548aaf87662777da36d2"
+    },
+    "handoff/role_handoffs/verifier/code_platform_inventory.json": {
+      "bytes": 27040,
+      "sha256": "3648273be1a714f32b540b538e3221a7825c0ebdc9edf30347a83f3c790a901b"
+    },
+    "handoff/role_handoffs/verifier/credential_locations.json": {
+      "bytes": 723,
+      "sha256": "828a9193c5deeb78774700004cf66558ebe369d05fb7a1e71cbba715c6eebd39"
+    },
+    "handoff/role_handoffs/verifier/destination_identity_challenge.json": {
+      "bytes": 1597,
+      "sha256": "a0b39cdfd8e39fa63ad92f0e881c02b86499d2effe0c874637cd1a20718e9fd4"
+    },
+    "handoff/role_handoffs/verifier/external_reference_graph.json": {
+      "bytes": 1227924,
+      "sha256": "551c4c09bf626beb1f8804041a45f03fc121351789926b8e2bf36c9d3e4233f9"
+    },
+    "handoff/role_handoffs/verifier/handoff_file_checksums.json": {
+      "bytes": 2733,
+      "sha256": "f0c1388cc532aa33a9692d7bf18d1a7a1f2beeeff588e6f72755ab29b6906533"
+    },
+    "handoff/role_handoffs/verifier/handoff_manifest.json": {
+      "bytes": 5147,
+      "sha256": "8353fc15986de25567fe5ce7ba1bafdd46b43cc7ca697925a6c3116f501db3cb"
+    },
+    "handoff/role_handoffs/verifier/handoff_validation.json": {
+      "bytes": 2098,
+      "sha256": "d0550731026bd036421308baf1ee4d9fc09bb6aa0e2fafd3c1e16ec3c1493a17"
+    },
+    "handoff/role_handoffs/verifier/isolated_runs_and_freezes.json": {
+      "bytes": 9436,
+      "sha256": "aed0614dd1d16710c4ebab6978831bc7d3fc69560ce66541d6a78e74303c63f1"
+    },
+    "handoff/role_handoffs/verifier/original_chat_registry.json": {
+      "bytes": 4635,
+      "sha256": "65f70d64fdf565694504c0e90fb0c62e1c69f36360f521a63eaf8b6de2c91360"
+    },
+    "handoff/role_handoffs/verifier/requirements-direct-candidate.txt": {
+      "bytes": 202,
+      "sha256": "169da0db1c912a72378764096357d4f14ac80932f506d38712d31cc025485d1d"
+    },
+    "handoff/role_handoffs/verifier/requirements-observed-windows.txt": {
+      "bytes": 1631,
+      "sha256": "24b4804cf49765dba14f0f43ba70e04faefac22968b8e8819ec6afdb38b9f1f1"
+    },
+    "handoff/role_handoffs/verifier/runtime_inventory.json": {
+      "bytes": 49459,
+      "sha256": "c87771fa24c4f35db568165d17c2b0cadd14440ef35b103c9cc5e321a8417c0b"
+    },
+    "handoff/role_handoffs/verifier/test_evidence_inventory.json": {
+      "bytes": 3714,
+      "sha256": "b97a71a80af08fb8be79f93ae456c6587b3d78190011e8f5da5565237ab9698d"
+    },
+    "handoff/role_handoffs/verifier/verify_account_readonly.py": {
+      "bytes": 3782,
+      "sha256": "50644cfb8f2965a89de8a36c33ce99eaf63bca6b17689e93d3e0f04ef2809953"
+    },
+    "handoff/迁移状态.md": {
+      "bytes": 3334,
+      "sha256": "482e43e1f35f78765f814e5fce3337de71b5a2b1592e1b8cb2f4bdcfd62e87a1"
+    },
+    "handoff/验收与删除条件.md": {
+      "bytes": 1551,
+      "sha256": "c555ed21b1285450b534b7a7c81289306d6a2bb4967832409fd9a904b4080c1a"
+    },
+    "notes/第二任指挥官/开发.md": {
+      "bytes": 16366,
+      "sha256": "ea867b3400f55843c9e9322ccb3ee184d3e606abbb1c8b74614cb0b07ff4f0f0"
+    },
+    "notes/第二任指挥官/接收回执.json": {
+      "bytes": 104741,
+      "sha256": "73eb0540f4441b8dbeadefc8a8a8850132ed51def26c0df15edc86d568f84b7a"
+    },
+    "roles/实操验证员.md": {
+      "bytes": 812,
+      "sha256": "2e707cce72ff085fb6b4d1b89e6b1c3bd7125e10160c77c8b2742ca8022e609c"
+    },
+    "roles/第二任指挥官.md": {
+      "bytes": 941,
+      "sha256": "fcaa69c1aa1551f3d1f7a085cef45d056814c8c126465d0395354d9d5c9c8975"
+    },
+    "roles/预期研究分析员.md": {
+      "bytes": 750,
+      "sha256": "ff5fc6bd0c2df6a7b2abfd46901bbadf935d93ef14817172af2ba1378a5d797f"
+    },
+    "verifier-seed-transfer.json": {
+      "bytes": 9301,
+      "sha256": "df675148d7652f5aff5d41ab998f80bbd485cbb11a10c6766ede6e614425a2ac"
+    }
+  },
+  "repositoryFilesAfter": {
+    ".gitattributes": {
+      "bytes": 230,
+      "sha256": "9fa7c6bf16308c4b775e1a015cc0454771906edd2d7b396b2808aeb8907385c0"
+    },
+    ".gitignore": {
+      "bytes": 192,
+      "sha256": "05331777798958d929889538e67c2a36915cf3539a5883344d0f91b454976a6e"
+    },
+    "AGENTS.md": {
+      "bytes": 1868,
+      "sha256": "eb867c6ac3954ce6dfe0b8c35140aa742e5f67285fd84bf0d340e156605d22d1"
+    },
+    "README.md": {
+      "bytes": 1301,
+      "sha256": "c8f7f442708f9fcc6bad796db63ccdf00639007e35abb49e482a6a32b9c55918"
+    },
+    "cloud_seed/verifier/.gitattributes": {
+      "bytes": 90,
+      "sha256": "5555268e34650a71eb74d8dbefa33c4f55a80b1b82d925f125a6e2dd9fac56bd"
+    },
+    "cloud_seed/verifier/.gitignore": {
+      "bytes": 189,
+      "sha256": "5239c163c66ffebb3a7843ae70e63ade46077e80a74994fd2786bcec9425cd93"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/journal.jsonl": {
+      "bytes": 194740,
+      "sha256": "e4f46bae027b5783a5f9c40bcdf2df3be0cc52bbebabddf93708f382c16fe880"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json": {
+      "bytes": 3970,
+      "sha256": "08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json": {
+      "bytes": 2461,
+      "sha256": "0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json": {
+      "bytes": 4104,
+      "sha256": "1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json": {
+      "bytes": 3651,
+      "sha256": "46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json": {
+      "bytes": 2714,
+      "sha256": "de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/state.json": {
+      "bytes": 33756,
+      "sha256": "0268499a54e90741e9d6d42eac892fe9cbaf83877480b925a38108f190966acc"
+    },
+    "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/writer.lock": {
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/__init__.py": {
+      "bytes": 92,
+      "sha256": "fa9b4c024f65b855c6691228772cdef2fe2bea21b8f982632b8039cecce516c6"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/adapter.py": {
+      "bytes": 4332,
+      "sha256": "674922d535284ddcefa14979830c02df84282b364f4ba15043bd3964a02e9693"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/capture.py": {
+      "bytes": 3812,
+      "sha256": "23b593dde1d09472a5c4c56d8d46e11034e66550aa5b7b2edfc9e8470ad7abb4"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/cli.py": {
+      "bytes": 9620,
+      "sha256": "4fcf025612a8698a2bb45e6960d9c8d31e36ed358d8a6c887de8b6a8dcd986ec"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/forward.py": {
+      "bytes": 25259,
+      "sha256": "c5e55664192e14fcadb70eb04c76665d61310b0d39b0327d9961eb386db7fd99"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/listing_evidence.py": {
+      "bytes": 12321,
+      "sha256": "57aeadfa4fabee6d86f188ef935852a19c3e20cfcd4e86c317c52f952895b03e"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/market_rules.py": {
+      "bytes": 2440,
+      "sha256": "372e9a249e01d2be89dcb5c2036f390b77a65b3f008c610af79067de5456c137"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/native.py": {
+      "bytes": 6089,
+      "sha256": "1c7e70be4285a3392aadbd20fca917fc7dbe9931555a36370a6ca979bfe5b26a"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/replay.py": {
+      "bytes": 33727,
+      "sha256": "192809f7a123b959bc37dcc34b452202ceb6cd341fe422feeac0e6b999baa063"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/source_contracts.py": {
+      "bytes": 6873,
+      "sha256": "34bd5ab86cc899d40a22edcd9f34bc7bc2b7f7e33b99e552f88487a064cf1416"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/source_evidence.py": {
+      "bytes": 7255,
+      "sha256": "d43c8ad00d84a99cfac1f843255c9b6172b34db26b036cd92af65442630b1496"
+    },
+    "cloud_seed/verifier/PaperTradingLab/src/paperlab/storage.py": {
+      "bytes": 14743,
+      "sha256": "d363a89ec473147d116b33b568de1467c218725a80b8b4a87ebba861481cc034"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_chinext.py": {
+      "bytes": 9791,
+      "sha256": "0116f09d9c4a256b1c82f3f285ee6dff630b3b93d46d3e2fc9d50f70f83afad3"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_contract_v2.py": {
+      "bytes": 7467,
+      "sha256": "4cc3af1c0c7ce285dc59077bd1095967c68b12978f50e3c76a7b175ea435a798"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_forward.py": {
+      "bytes": 11499,
+      "sha256": "fb0058741c0e8c7a80e1ae6378911cb335de605e94c46412084eb66794a0aee0"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_lab.py": {
+      "bytes": 18012,
+      "sha256": "a4bc81422dab7eb50fdc38050efb086d52c6558d7fa55c2975050a548daeb7e1"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_listing_evidence.py": {
+      "bytes": 7965,
+      "sha256": "8a30030f4263beb3ffc9699edd9855091732520d7fbe76476727dcc2a06e3a22"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_listing_table.py": {
+      "bytes": 5592,
+      "sha256": "3944dbd0b1abb796e96ec91ee7683c1f79d2971594954cfddbc740892154a299"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_resume.py": {
+      "bytes": 7600,
+      "sha256": "96c28ea94d2347678aa4a34fadc657544f9ad813e1bb15ff1b1db320a70b3d4a"
+    },
+    "cloud_seed/verifier/PaperTradingLab/tests/test_star.py": {
+      "bytes": 13474,
+      "sha256": "18fbdaaa1091da93d7cf820ef18a6ef68ec282d70daf908eceabfe51bc6e46d8"
+    },
+    "cloud_seed/verifier/README.md": {
+      "bytes": 6136,
+      "sha256": "d9237e14ca0f22a5471e17e352769d3638c6b0874b86834753b2b9d065721b53"
+    },
+    "cloud_seed/verifier/acceptance_receipt.json": {
+      "bytes": 1851,
+      "sha256": "9b3b5e7b9d529502968da8c0145eabd96155eda15cb3c7a0736cd116482fdea7"
+    },
+    "cloud_seed/verifier/adaptation/windows_paths.py": {
+      "bytes": 2208,
+      "sha256": "2188dd7a92834ef08aa6dc489e60e209648b70572acbe5031b3413cfde37b450"
+    },
+    "cloud_seed/verifier/baseline/account_and_formal_freezes.json": {
+      "bytes": 13682,
+      "sha256": "a081f08bc4a9f4ed4461eb658a8a578b4d07f39675929ff5d322b627dbe62a8f"
+    },
+    "cloud_seed/verifier/config/requirements-direct-candidate.txt": {
+      "bytes": 202,
+      "sha256": "169da0db1c912a72378764096357d4f14ac80932f506d38712d31cc025485d1d"
+    },
+    "cloud_seed/verifier/licenses/RQAlpha_LICENSE": {
+      "bytes": 1444,
+      "sha256": "0150898c38f6e95b1012b905eafedf580a93974963c9f77f7bfc712b78e64ff2"
+    },
+    "cloud_seed/verifier/needed-originals.json": {
+      "bytes": 36446,
+      "sha256": "1f90f7d30c78edb33ab91ae001af591e5f617caa56fa0a187618cad0bc6bc2d5"
+    },
+    "cloud_seed/verifier/path_mapping.json": {
+      "bytes": 15520,
+      "sha256": "4b2fc53e9522b456d22b1e68592cc8deba712d7c84637a1f7b74f2b204cd7604"
+    },
+    "cloud_seed/verifier/repository_file_list.json": {
+      "bytes": 6086,
+      "sha256": "69c6c197311c776abce33af21bf575addb953e8ff76de381b3101e7880b8d11d"
+    },
+    "cloud_seed/verifier/secret_scan_report.json": {
+      "bytes": 683,
+      "sha256": "7a318d530fffb48715da01e9af355fe1e51e6c709d96d389b5a71e5ac9c376b4"
+    },
+    "cloud_seed/verifier/seed_manifest.json": {
+      "bytes": 22007,
+      "sha256": "36c0887d8ac5ed2165d3551f0110a613f753938822fffa5130dc031a4cca598b"
+    },
+    "cloud_seed/verifier/source_guard.json": {
+      "bytes": 4529,
+      "sha256": "0a543da36cd2ffaec79a15e49d4caa7eb55c2eb01c3331821e64be2fd4d87d57"
+    },
+    "cloud_seed/verifier/tools/audit_seed.py": {
+      "bytes": 5122,
+      "sha256": "03f64d4be48fea3075795f15a3f5f6cf71a6561642818963f4a27c2c0a180c9d"
+    },
+    "cloud_seed/verifier/tools/verify_account_readonly.py": {
+      "bytes": 3782,
+      "sha256": "50644cfb8f2965a89de8a36c33ce99eaf63bca6b17689e93d3e0f04ef2809953"
+    },
+    "cloud_seed/verifier/开发.md": {
+      "bytes": 2146,
+      "sha256": "08131e4fc3958de5208a4ad6053e1ff6a0dbc4cb014c8a864a8e05ce9250e312"
+    },
+    "cloud_seed/verifier_checksums.json": {
+      "bytes": 7904,
+      "sha256": "4d6795423757dcbeea0c99f8e462e44db0bf9ee50acc08c0fcc77ed34cf988cb"
+    },
+    "delivery-manifest.json": {
+      "bytes": 15237,
+      "sha256": "c65e67fb71018648e0874bb41ac8818b0bf84d3cc7a9cf826732320fc280c0e6"
+    },
+    "handoff/original-workspace/AGENTS.md": {
+      "bytes": 13964,
+      "sha256": "545450f6b78b46667314f4a112edc05c4b70f2efe734106ce6f7027c2e69546e"
+    },
+    "handoff/role_handoffs/analyst/README.md": {
+      "bytes": 6725,
+      "sha256": "3623f278617aa9f7119ec53e90124b96abb4f5d5002eebaf087108c7b01190c2"
+    },
+    "handoff/role_handoffs/analyst/SHA256SUMS.json": {
+      "bytes": 4624,
+      "sha256": "3068a3e3628f97b27fdfccb57d564d78b15e3334870f5aec876e6ee2c6bddb9e"
+    },
+    "handoff/role_handoffs/analyst/agent_operation_references.jsonl": {
+      "bytes": 263172,
+      "sha256": "f916a9072cac780cc2364809dbe84c48962119acc5d432b89ad08c59c7b2528c"
+    },
+    "handoff/role_handoffs/analyst/assemble_handoff.py": {
+      "bytes": 23947,
+      "sha256": "52e7f3437b3cab51d8fcb3b39d98b75de788433ecac16cc555d1a9c199e4684f"
+    },
+    "handoff/role_handoffs/analyst/build_inventory.py": {
+      "bytes": 15825,
+      "sha256": "f50e6eb8af80845738a450f81c4392c9af2e5ad9fc0b4bf6dde21873353c19c1"
+    },
+    "handoff/role_handoffs/analyst/completed_batches.jsonl": {
+      "bytes": 525302,
+      "sha256": "2ea164d36af2ad77cb5dc1a59eb8df63822ebc205850fe928dc4f6a01a53fada"
+    },
+    "handoff/role_handoffs/analyst/delivery_QA.json": {
+      "bytes": 3946,
+      "sha256": "1278879f7f50e7e07fe19db4a922c42ab254a61c102fdb72bcb0b8361345813c"
+    },
+    "handoff/role_handoffs/analyst/directory_and_unresolved_references.jsonl": {
+      "bytes": 1360,
+      "sha256": "ea146e95b0739e7712fdbd67d283e7f6d53b8330fc32371dfbd15c1fd925c424"
+    },
+    "handoff/role_handoffs/analyst/files.jsonl": {
+      "bytes": 9011280,
+      "sha256": "eabbc0537df3b253632bcfe79d3e9d02990becdab0ad8d9ca287e53a69396dba"
+    },
+    "handoff/role_handoffs/analyst/frozen_artifacts.jsonl": {
+      "bytes": 263448,
+      "sha256": "a4ba7dc07f6d367c105f709a4c21ae0de692b0ca9212823896e26ab6e9c807a7"
+    },
+    "handoff/role_handoffs/analyst/gaps_and_limits.json": {
+      "bytes": 2122,
+      "sha256": "944a3079dab86e359eb8f7021418b873a39f818bcd9aa9433b56db51d6ed3ae7"
+    },
+    "handoff/role_handoffs/analyst/handoff_manifest.json": {
+      "bytes": 2951,
+      "sha256": "21c90e9ed2d8e7de9a71f225a6cffccc04f04870c3e09bbeabe3b439f8696b90"
+    },
+    "handoff/role_handoffs/analyst/index_original_conversations.py": {
+      "bytes": 7535,
+      "sha256": "2a6461e9fe195534d7018b4af2df5a203d7430abf3cfbeb914e38bf69c86d6e8"
+    },
+    "handoff/role_handoffs/analyst/inventory_roots.json": {
+      "bytes": 2258,
+      "sha256": "a7037f4d391e1ddaa22d9f42f3adeb3a5542c03d5b5a0d6fc022d20d5338da12"
+    },
+    "handoff/role_handoffs/analyst/inventory_statistics.json": {
+      "bytes": 867,
+      "sha256": "d7eac807b0c4829a9fbbdaaacbc0ba2ff12f7b29c81e11ece35e51526a8ee8d5"
+    },
+    "handoff/role_handoffs/analyst/manifest_seed.json": {
+      "bytes": 2377,
+      "sha256": "7482e5e43a9904449e1cec7a0d995c07e4105592f22ebfa790ebb7ad385bea65"
+    },
+    "handoff/role_handoffs/analyst/media_bindings.jsonl": {
+      "bytes": 37744581,
+      "sha256": "e545009b60c09c7f6803ad45a28d8d12f62d9557886323ed71f42feb6ae3f443"
+    },
+    "handoff/role_handoffs/analyst/media_without_local_path.jsonl": {
+      "bytes": 75981,
+      "sha256": "fd9d9c372732353c7fdc8666c4657961cfa0e7fe13ae0dce815ceb60911703df"
+    },
+    "handoff/role_handoffs/analyst/original_task_references.jsonl": {
+      "bytes": 351504,
+      "sha256": "727aa86fcbd574f86dcd9003a9b4d0872a16700644d78922c92b29ac69c76594"
+    },
+    "handoff/role_handoffs/analyst/pending_claims.json": {
+      "bytes": 10871,
+      "sha256": "d7503c3f47de9e9896bc960d42179b030d160ab88d538eb28bc6988552739cbc"
+    },
+    "handoff/role_handoffs/analyst/pending_work_indexes.jsonl": {
+      "bytes": 3902,
+      "sha256": "dd460c3a6e62c34b6bb4c069954118d9cb7ed3c6ed8d0fbff0f24777eaeb4e2c"
+    },
+    "handoff/role_handoffs/analyst/protected_before.json": {
+      "bytes": 1724,
+      "sha256": "023e7c3223a3c65be5fcf0c70eacda47b9d3e3f1a3ca862171f2f4b3e102c30e"
+    },
+    "handoff/role_handoffs/analyst/sources.jsonl": {
+      "bytes": 40094,
+      "sha256": "70986d403ed1e5aa1e18cb8479d022fb8fbbabe8f7b0aa3dae6715c2d3b84d04"
+    },
+    "handoff/role_handoffs/analyst/tasks.jsonl": {
+      "bytes": 23850,
+      "sha256": "1738355e4da55d28f59d90d715fc1d113376a42840e0f38408d99f04f4df2fd6"
+    },
+    "handoff/role_handoffs/analyst/technical_handoff.json": {
+      "bytes": 219423,
+      "sha256": "22f14d064c47c449f9dd868b7ff7be84e8fbfa6ae33741a8fa408267fdd974e0"
+    },
+    "handoff/role_handoffs/analyst/thread_links.json": {
+      "bytes": 8570,
+      "sha256": "dc458691b1f0fe9aa6316f561483a09bbed8c552f8ab1a1ca7e3c6dd8df4528e"
+    },
+    "handoff/role_handoffs/analyst/transcripts_status.json": {
+      "bytes": 5517,
+      "sha256": "8b24a4832c86be790b01c365ae6848f2f5c3c18d70542f691d33bc4087375b18"
+    },
+    "handoff/role_handoffs/analyst/validation.json": {
+      "bytes": 3539,
+      "sha256": "6c8106deb3311cf48ec1d288595ff19cd6ee3a42b7e95d9c72734bbae6bd1177"
+    },
+    "handoff/role_handoffs/analyst/verify_delivery.py": {
+      "bytes": 4766,
+      "sha256": "41a89f4530e2eff19fe9cc12d678d84de140068bff4b6293b9239258fc5f0546"
+    },
+    "handoff/role_handoffs/verifier/README.md": {
+      "bytes": 20623,
+      "sha256": "a023707f21d78cd2a969ca837780323e994ee0b7fb7ed3f51e77f1be355e5cc7"
+    },
+    "handoff/role_handoffs/verifier/account_and_formal_freezes.json": {
+      "bytes": 13682,
+      "sha256": "a081f08bc4a9f4ed4461eb658a8a578b4d07f39675929ff5d322b627dbe62a8f"
+    },
+    "handoff/role_handoffs/verifier/artifact_inventory.json": {
+      "bytes": 582039,
+      "sha256": "738b8c4bcaa8d2e3a7b366c6bc91e601143b10a23637c658e6b22b87b86d7a3a"
+    },
+    "handoff/role_handoffs/verifier/build_inventory.py": {
+      "bytes": 18492,
+      "sha256": "216a276a077ed71bcd22f9191a288ea74ebb8b114b2c548aaf87662777da36d2"
+    },
+    "handoff/role_handoffs/verifier/code_platform_inventory.json": {
+      "bytes": 27040,
+      "sha256": "3648273be1a714f32b540b538e3221a7825c0ebdc9edf30347a83f3c790a901b"
+    },
+    "handoff/role_handoffs/verifier/credential_locations.json": {
+      "bytes": 723,
+      "sha256": "828a9193c5deeb78774700004cf66558ebe369d05fb7a1e71cbba715c6eebd39"
+    },
+    "handoff/role_handoffs/verifier/destination_identity_challenge.json": {
+      "bytes": 1597,
+      "sha256": "a0b39cdfd8e39fa63ad92f0e881c02b86499d2effe0c874637cd1a20718e9fd4"
+    },
+    "handoff/role_handoffs/verifier/external_reference_graph.json": {
+      "bytes": 1227924,
+      "sha256": "551c4c09bf626beb1f8804041a45f03fc121351789926b8e2bf36c9d3e4233f9"
+    },
+    "handoff/role_handoffs/verifier/handoff_file_checksums.json": {
+      "bytes": 2733,
+      "sha256": "f0c1388cc532aa33a9692d7bf18d1a7a1f2beeeff588e6f72755ab29b6906533"
+    },
+    "handoff/role_handoffs/verifier/handoff_manifest.json": {
+      "bytes": 5147,
+      "sha256": "8353fc15986de25567fe5ce7ba1bafdd46b43cc7ca697925a6c3116f501db3cb"
+    },
+    "handoff/role_handoffs/verifier/handoff_validation.json": {
+      "bytes": 2098,
+      "sha256": "d0550731026bd036421308baf1ee4d9fc09bb6aa0e2fafd3c1e16ec3c1493a17"
+    },
+    "handoff/role_handoffs/verifier/isolated_runs_and_freezes.json": {
+      "bytes": 9436,
+      "sha256": "aed0614dd1d16710c4ebab6978831bc7d3fc69560ce66541d6a78e74303c63f1"
+    },
+    "handoff/role_handoffs/verifier/original_chat_registry.json": {
+      "bytes": 4635,
+      "sha256": "65f70d64fdf565694504c0e90fb0c62e1c69f36360f521a63eaf8b6de2c91360"
+    },
+    "handoff/role_handoffs/verifier/requirements-direct-candidate.txt": {
+      "bytes": 202,
+      "sha256": "169da0db1c912a72378764096357d4f14ac80932f506d38712d31cc025485d1d"
+    },
+    "handoff/role_handoffs/verifier/requirements-observed-windows.txt": {
+      "bytes": 1631,
+      "sha256": "24b4804cf49765dba14f0f43ba70e04faefac22968b8e8819ec6afdb38b9f1f1"
+    },
+    "handoff/role_handoffs/verifier/runtime_inventory.json": {
+      "bytes": 49459,
+      "sha256": "c87771fa24c4f35db568165d17c2b0cadd14440ef35b103c9cc5e321a8417c0b"
+    },
+    "handoff/role_handoffs/verifier/test_evidence_inventory.json": {
+      "bytes": 3714,
+      "sha256": "b97a71a80af08fb8be79f93ae456c6587b3d78190011e8f5da5565237ab9698d"
+    },
+    "handoff/role_handoffs/verifier/verify_account_readonly.py": {
+      "bytes": 3782,
+      "sha256": "50644cfb8f2965a89de8a36c33ce99eaf63bca6b17689e93d3e0f04ef2809953"
+    },
+    "handoff/迁移状态.md": {
+      "bytes": 3334,
+      "sha256": "482e43e1f35f78765f814e5fce3337de71b5a2b1592e1b8cb2f4bdcfd62e87a1"
+    },
+    "handoff/验收与删除条件.md": {
+      "bytes": 1551,
+      "sha256": "c555ed21b1285450b534b7a7c81289306d6a2bb4967832409fd9a904b4080c1a"
+    },
+    "notes/第二任指挥官/开发.md": {
+      "bytes": 16366,
+      "sha256": "ea867b3400f55843c9e9322ccb3ee184d3e606abbb1c8b74614cb0b07ff4f0f0"
+    },
+    "notes/第二任指挥官/接收回执.json": {
+      "bytes": 104741,
+      "sha256": "73eb0540f4441b8dbeadefc8a8a8850132ed51def26c0df15edc86d568f84b7a"
+    },
+    "roles/实操验证员.md": {
+      "bytes": 812,
+      "sha256": "2e707cce72ff085fb6b4d1b89e6b1c3bd7125e10160c77c8b2742ca8022e609c"
+    },
+    "roles/第二任指挥官.md": {
+      "bytes": 941,
+      "sha256": "fcaa69c1aa1551f3d1f7a085cef45d056814c8c126465d0395354d9d5c9c8975"
+    },
+    "roles/预期研究分析员.md": {
+      "bytes": 750,
+      "sha256": "ff5fc6bd0c2df6a7b2abfd46901bbadf935d93ef14817172af2ba1378a5d797f"
+    },
+    "verifier-seed-transfer.json": {
+      "bytes": 9301,
+      "sha256": "df675148d7652f5aff5d41ab998f80bbd485cbb11a10c6766ede6e614425a2ac"
+    }
+  },
+  "repository107FilesUnchanged": true,
+  "isolatedSeedBefore": {
+    "acceptance_receipt.json": {
+      "bytes": 1851,
+      "sha256": "9b3b5e7b9d529502968da8c0145eabd96155eda15cb3c7a0736cd116482fdea7"
+    },
+    "repository_file_list.json": {
+      "bytes": 6086,
+      "sha256": "69c6c197311c776abce33af21bf575addb953e8ff76de381b3101e7880b8d11d"
+    },
+    "secret_scan_report.json": {
+      "bytes": 683,
+      "sha256": "7a318d530fffb48715da01e9af355fe1e51e6c709d96d389b5a71e5ac9c376b4"
+    },
+    "source_guard.json": {
+      "bytes": 4529,
+      "sha256": "0a543da36cd2ffaec79a15e49d4caa7eb55c2eb01c3331821e64be2fd4d87d57"
+    },
+    "seed_manifest.json": {
+      "bytes": 22007,
+      "sha256": "36c0887d8ac5ed2165d3551f0110a613f753938822fffa5130dc031a4cca598b"
+    },
+    "needed-originals.json": {
+      "bytes": 36446,
+      "sha256": "1f90f7d30c78edb33ab91ae001af591e5f617caa56fa0a187618cad0bc6bc2d5"
+    },
+    "path_mapping.json": {
+      "bytes": 15520,
+      "sha256": "4b2fc53e9522b456d22b1e68592cc8deba712d7c84637a1f7b74f2b204cd7604"
+    },
+    "开发.md": {
+      "bytes": 2146,
+      "sha256": "08131e4fc3958de5208a4ad6053e1ff6a0dbc4cb014c8a864a8e05ce9250e312"
+    },
+    "README.md": {
+      "bytes": 6136,
+      "sha256": "d9237e14ca0f22a5471e17e352769d3638c6b0874b86834753b2b9d065721b53"
+    },
+    ".gitignore": {
+      "bytes": 189,
+      "sha256": "5239c163c66ffebb3a7843ae70e63ade46077e80a74994fd2786bcec9425cd93"
+    },
+    ".gitattributes": {
+      "bytes": 90,
+      "sha256": "5555268e34650a71eb74d8dbefa33c4f55a80b1b82d925f125a6e2dd9fac56bd"
+    },
+    "baseline/account_and_formal_freezes.json": {
+      "bytes": 13682,
+      "sha256": "a081f08bc4a9f4ed4461eb658a8a578b4d07f39675929ff5d322b627dbe62a8f"
+    },
+    "config/requirements-direct-candidate.txt": {
+      "bytes": 202,
+      "sha256": "169da0db1c912a72378764096357d4f14ac80932f506d38712d31cc025485d1d"
+    },
+    "licenses/RQAlpha_LICENSE": {
+      "bytes": 1444,
+      "sha256": "0150898c38f6e95b1012b905eafedf580a93974963c9f77f7bfc712b78e64ff2"
+    },
+    "tools/audit_seed.py": {
+      "bytes": 5122,
+      "sha256": "03f64d4be48fea3075795f15a3f5f6cf71a6561642818963f4a27c2c0a180c9d"
+    },
+    "tools/verify_account_readonly.py": {
+      "bytes": 3782,
+      "sha256": "50644cfb8f2965a89de8a36c33ce99eaf63bca6b17689e93d3e0f04ef2809953"
+    },
+    "adaptation/windows_paths.py": {
+      "bytes": 2208,
+      "sha256": "2188dd7a92834ef08aa6dc489e60e209648b70572acbe5031b3413cfde37b450"
+    },
+    "PaperTradingLab/tests/test_forward.py": {
+      "bytes": 11499,
+      "sha256": "fb0058741c0e8c7a80e1ae6378911cb335de605e94c46412084eb66794a0aee0"
+    },
+    "PaperTradingLab/tests/test_contract_v2.py": {
+      "bytes": 7467,
+      "sha256": "4cc3af1c0c7ce285dc59077bd1095967c68b12978f50e3c76a7b175ea435a798"
+    },
+    "PaperTradingLab/tests/test_resume.py": {
+      "bytes": 7600,
+      "sha256": "96c28ea94d2347678aa4a34fadc657544f9ad813e1bb15ff1b1db320a70b3d4a"
+    },
+    "PaperTradingLab/tests/test_chinext.py": {
+      "bytes": 9791,
+      "sha256": "0116f09d9c4a256b1c82f3f285ee6dff630b3b93d46d3e2fc9d50f70f83afad3"
+    },
+    "PaperTradingLab/tests/test_lab.py": {
+      "bytes": 18012,
+      "sha256": "a4bc81422dab7eb50fdc38050efb086d52c6558d7fa55c2975050a548daeb7e1"
+    },
+    "PaperTradingLab/tests/test_listing_evidence.py": {
+      "bytes": 7965,
+      "sha256": "8a30030f4263beb3ffc9699edd9855091732520d7fbe76476727dcc2a06e3a22"
+    },
+    "PaperTradingLab/tests/test_star.py": {
+      "bytes": 13474,
+      "sha256": "18fbdaaa1091da93d7cf820ef18a6ef68ec282d70daf908eceabfe51bc6e46d8"
+    },
+    "PaperTradingLab/tests/test_listing_table.py": {
+      "bytes": 5592,
+      "sha256": "3944dbd0b1abb796e96ec91ee7683c1f79d2971594954cfddbc740892154a299"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/state.json": {
+      "bytes": 33756,
+      "sha256": "0268499a54e90741e9d6d42eac892fe9cbaf83877480b925a38108f190966acc"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/journal.jsonl": {
+      "bytes": 194740,
+      "sha256": "e4f46bae027b5783a5f9c40bcdf2df3be0cc52bbebabddf93708f382c16fe880"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/writer.lock": {
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json": {
+      "bytes": 2461,
+      "sha256": "0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json": {
+      "bytes": 2714,
+      "sha256": "de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json": {
+      "bytes": 3970,
+      "sha256": "08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json": {
+      "bytes": 4104,
+      "sha256": "1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json": {
+      "bytes": 3651,
+      "sha256": "46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20"
+    },
+    "PaperTradingLab/src/paperlab/native.py": {
+      "bytes": 6089,
+      "sha256": "1c7e70be4285a3392aadbd20fca917fc7dbe9931555a36370a6ca979bfe5b26a"
+    },
+    "PaperTradingLab/src/paperlab/storage.py": {
+      "bytes": 14743,
+      "sha256": "d363a89ec473147d116b33b568de1467c218725a80b8b4a87ebba861481cc034"
+    },
+    "PaperTradingLab/src/paperlab/capture.py": {
+      "bytes": 3812,
+      "sha256": "23b593dde1d09472a5c4c56d8d46e11034e66550aa5b7b2edfc9e8470ad7abb4"
+    },
+    "PaperTradingLab/src/paperlab/cli.py": {
+      "bytes": 9620,
+      "sha256": "4fcf025612a8698a2bb45e6960d9c8d31e36ed358d8a6c887de8b6a8dcd986ec"
+    },
+    "PaperTradingLab/src/paperlab/forward.py": {
+      "bytes": 25259,
+      "sha256": "c5e55664192e14fcadb70eb04c76665d61310b0d39b0327d9961eb386db7fd99"
+    },
+    "PaperTradingLab/src/paperlab/source_evidence.py": {
+      "bytes": 7255,
+      "sha256": "d43c8ad00d84a99cfac1f843255c9b6172b34db26b036cd92af65442630b1496"
+    },
+    "PaperTradingLab/src/paperlab/market_rules.py": {
+      "bytes": 2440,
+      "sha256": "372e9a249e01d2be89dcb5c2036f390b77a65b3f008c610af79067de5456c137"
+    },
+    "PaperTradingLab/src/paperlab/listing_evidence.py": {
+      "bytes": 12321,
+      "sha256": "57aeadfa4fabee6d86f188ef935852a19c3e20cfcd4e86c317c52f952895b03e"
+    },
+    "PaperTradingLab/src/paperlab/replay.py": {
+      "bytes": 33727,
+      "sha256": "192809f7a123b959bc37dcc34b452202ceb6cd341fe422feeac0e6b999baa063"
+    },
+    "PaperTradingLab/src/paperlab/__init__.py": {
+      "bytes": 92,
+      "sha256": "fa9b4c024f65b855c6691228772cdef2fe2bea21b8f982632b8039cecce516c6"
+    },
+    "PaperTradingLab/src/paperlab/source_contracts.py": {
+      "bytes": 6873,
+      "sha256": "34bd5ab86cc899d40a22edcd9f34bc7bc2b7f7e33b99e552f88487a064cf1416"
+    },
+    "PaperTradingLab/src/paperlab/adapter.py": {
+      "bytes": 4332,
+      "sha256": "674922d535284ddcefa14979830c02df84282b364f4ba15043bd3964a02e9693"
+    }
+  },
+  "isolatedSeedAfter": {
+    "acceptance_receipt.json": {
+      "bytes": 1851,
+      "sha256": "9b3b5e7b9d529502968da8c0145eabd96155eda15cb3c7a0736cd116482fdea7"
+    },
+    "repository_file_list.json": {
+      "bytes": 6086,
+      "sha256": "69c6c197311c776abce33af21bf575addb953e8ff76de381b3101e7880b8d11d"
+    },
+    "secret_scan_report.json": {
+      "bytes": 683,
+      "sha256": "7a318d530fffb48715da01e9af355fe1e51e6c709d96d389b5a71e5ac9c376b4"
+    },
+    "source_guard.json": {
+      "bytes": 4529,
+      "sha256": "0a543da36cd2ffaec79a15e49d4caa7eb55c2eb01c3331821e64be2fd4d87d57"
+    },
+    "seed_manifest.json": {
+      "bytes": 22007,
+      "sha256": "36c0887d8ac5ed2165d3551f0110a613f753938822fffa5130dc031a4cca598b"
+    },
+    "needed-originals.json": {
+      "bytes": 36446,
+      "sha256": "1f90f7d30c78edb33ab91ae001af591e5f617caa56fa0a187618cad0bc6bc2d5"
+    },
+    "path_mapping.json": {
+      "bytes": 15520,
+      "sha256": "4b2fc53e9522b456d22b1e68592cc8deba712d7c84637a1f7b74f2b204cd7604"
+    },
+    "开发.md": {
+      "bytes": 2146,
+      "sha256": "08131e4fc3958de5208a4ad6053e1ff6a0dbc4cb014c8a864a8e05ce9250e312"
+    },
+    "README.md": {
+      "bytes": 6136,
+      "sha256": "d9237e14ca0f22a5471e17e352769d3638c6b0874b86834753b2b9d065721b53"
+    },
+    ".gitignore": {
+      "bytes": 189,
+      "sha256": "5239c163c66ffebb3a7843ae70e63ade46077e80a74994fd2786bcec9425cd93"
+    },
+    ".gitattributes": {
+      "bytes": 90,
+      "sha256": "5555268e34650a71eb74d8dbefa33c4f55a80b1b82d925f125a6e2dd9fac56bd"
+    },
+    "baseline/account_and_formal_freezes.json": {
+      "bytes": 13682,
+      "sha256": "a081f08bc4a9f4ed4461eb658a8a578b4d07f39675929ff5d322b627dbe62a8f"
+    },
+    "config/requirements-direct-candidate.txt": {
+      "bytes": 202,
+      "sha256": "169da0db1c912a72378764096357d4f14ac80932f506d38712d31cc025485d1d"
+    },
+    "licenses/RQAlpha_LICENSE": {
+      "bytes": 1444,
+      "sha256": "0150898c38f6e95b1012b905eafedf580a93974963c9f77f7bfc712b78e64ff2"
+    },
+    "tools/audit_seed.py": {
+      "bytes": 5122,
+      "sha256": "03f64d4be48fea3075795f15a3f5f6cf71a6561642818963f4a27c2c0a180c9d"
+    },
+    "tools/verify_account_readonly.py": {
+      "bytes": 3782,
+      "sha256": "50644cfb8f2965a89de8a36c33ce99eaf63bca6b17689e93d3e0f04ef2809953"
+    },
+    "adaptation/windows_paths.py": {
+      "bytes": 2208,
+      "sha256": "2188dd7a92834ef08aa6dc489e60e209648b70572acbe5031b3413cfde37b450"
+    },
+    "PaperTradingLab/tests/test_forward.py": {
+      "bytes": 11499,
+      "sha256": "fb0058741c0e8c7a80e1ae6378911cb335de605e94c46412084eb66794a0aee0"
+    },
+    "PaperTradingLab/tests/test_contract_v2.py": {
+      "bytes": 7467,
+      "sha256": "4cc3af1c0c7ce285dc59077bd1095967c68b12978f50e3c76a7b175ea435a798"
+    },
+    "PaperTradingLab/tests/test_resume.py": {
+      "bytes": 7600,
+      "sha256": "96c28ea94d2347678aa4a34fadc657544f9ad813e1bb15ff1b1db320a70b3d4a"
+    },
+    "PaperTradingLab/tests/test_chinext.py": {
+      "bytes": 9791,
+      "sha256": "0116f09d9c4a256b1c82f3f285ee6dff630b3b93d46d3e2fc9d50f70f83afad3"
+    },
+    "PaperTradingLab/tests/test_lab.py": {
+      "bytes": 18012,
+      "sha256": "a4bc81422dab7eb50fdc38050efb086d52c6558d7fa55c2975050a548daeb7e1"
+    },
+    "PaperTradingLab/tests/test_listing_evidence.py": {
+      "bytes": 7965,
+      "sha256": "8a30030f4263beb3ffc9699edd9855091732520d7fbe76476727dcc2a06e3a22"
+    },
+    "PaperTradingLab/tests/test_star.py": {
+      "bytes": 13474,
+      "sha256": "18fbdaaa1091da93d7cf820ef18a6ef68ec282d70daf908eceabfe51bc6e46d8"
+    },
+    "PaperTradingLab/tests/test_listing_table.py": {
+      "bytes": 5592,
+      "sha256": "3944dbd0b1abb796e96ec91ee7683c1f79d2971594954cfddbc740892154a299"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/state.json": {
+      "bytes": 33756,
+      "sha256": "0268499a54e90741e9d6d42eac892fe9cbaf83877480b925a38108f190966acc"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/journal.jsonl": {
+      "bytes": 194740,
+      "sha256": "e4f46bae027b5783a5f9c40bcdf2df3be0cc52bbebabddf93708f382c16fe880"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/writer.lock": {
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json": {
+      "bytes": 2461,
+      "sha256": "0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json": {
+      "bytes": 2714,
+      "sha256": "de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json": {
+      "bytes": 3970,
+      "sha256": "08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json": {
+      "bytes": 4104,
+      "sha256": "1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json": {
+      "bytes": 3651,
+      "sha256": "46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20"
+    },
+    "PaperTradingLab/src/paperlab/native.py": {
+      "bytes": 6089,
+      "sha256": "1c7e70be4285a3392aadbd20fca917fc7dbe9931555a36370a6ca979bfe5b26a"
+    },
+    "PaperTradingLab/src/paperlab/storage.py": {
+      "bytes": 14743,
+      "sha256": "d363a89ec473147d116b33b568de1467c218725a80b8b4a87ebba861481cc034"
+    },
+    "PaperTradingLab/src/paperlab/capture.py": {
+      "bytes": 3812,
+      "sha256": "23b593dde1d09472a5c4c56d8d46e11034e66550aa5b7b2edfc9e8470ad7abb4"
+    },
+    "PaperTradingLab/src/paperlab/cli.py": {
+      "bytes": 9620,
+      "sha256": "4fcf025612a8698a2bb45e6960d9c8d31e36ed358d8a6c887de8b6a8dcd986ec"
+    },
+    "PaperTradingLab/src/paperlab/forward.py": {
+      "bytes": 25259,
+      "sha256": "c5e55664192e14fcadb70eb04c76665d61310b0d39b0327d9961eb386db7fd99"
+    },
+    "PaperTradingLab/src/paperlab/source_evidence.py": {
+      "bytes": 7255,
+      "sha256": "d43c8ad00d84a99cfac1f843255c9b6172b34db26b036cd92af65442630b1496"
+    },
+    "PaperTradingLab/src/paperlab/market_rules.py": {
+      "bytes": 2440,
+      "sha256": "372e9a249e01d2be89dcb5c2036f390b77a65b3f008c610af79067de5456c137"
+    },
+    "PaperTradingLab/src/paperlab/listing_evidence.py": {
+      "bytes": 12321,
+      "sha256": "57aeadfa4fabee6d86f188ef935852a19c3e20cfcd4e86c317c52f952895b03e"
+    },
+    "PaperTradingLab/src/paperlab/replay.py": {
+      "bytes": 33727,
+      "sha256": "192809f7a123b959bc37dcc34b452202ceb6cd341fe422feeac0e6b999baa063"
+    },
+    "PaperTradingLab/src/paperlab/__init__.py": {
+      "bytes": 92,
+      "sha256": "fa9b4c024f65b855c6691228772cdef2fe2bea21b8f982632b8039cecce516c6"
+    },
+    "PaperTradingLab/src/paperlab/source_contracts.py": {
+      "bytes": 6873,
+      "sha256": "34bd5ab86cc899d40a22edcd9f34bc7bc2b7f7e33b99e552f88487a064cf1416"
+    },
+    "PaperTradingLab/src/paperlab/adapter.py": {
+      "bytes": 4332,
+      "sha256": "674922d535284ddcefa14979830c02df84282b364f4ba15043bd3964a02e9693"
+    }
+  },
+  "isolated45FilesUnchanged": true,
+  "account8Before": {
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/state.json": {
+      "bytes": 33756,
+      "sha256": "0268499a54e90741e9d6d42eac892fe9cbaf83877480b925a38108f190966acc"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/journal.jsonl": {
+      "bytes": 194740,
+      "sha256": "e4f46bae027b5783a5f9c40bcdf2df3be0cc52bbebabddf93708f382c16fe880"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/writer.lock": {
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json": {
+      "bytes": 2461,
+      "sha256": "0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json": {
+      "bytes": 2714,
+      "sha256": "de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json": {
+      "bytes": 3970,
+      "sha256": "08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json": {
+      "bytes": 4104,
+      "sha256": "1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json": {
+      "bytes": 3651,
+      "sha256": "46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20"
+    }
+  },
+  "account8After": {
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/state.json": {
+      "bytes": 33756,
+      "sha256": "0268499a54e90741e9d6d42eac892fe9cbaf83877480b925a38108f190966acc"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/journal.jsonl": {
+      "bytes": 194740,
+      "sha256": "e4f46bae027b5783a5f9c40bcdf2df3be0cc52bbebabddf93708f382c16fe880"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/writer.lock": {
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json": {
+      "bytes": 2461,
+      "sha256": "0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json": {
+      "bytes": 2714,
+      "sha256": "de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json": {
+      "bytes": 3970,
+      "sha256": "08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json": {
+      "bytes": 4104,
+      "sha256": "1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json": {
+      "bytes": 3651,
+      "sha256": "46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20"
+    }
+  },
+  "accountFilesBeforeAfterEqual": true,
+  "accountFilesCount": 8,
+  "fileSetsEqual": true,
+  "terminalStateObserved": {
+    "summary": {
+      "cash": 10000000.0,
+      "engine": "RQAlpha",
+      "engineVersion": "6.4.2",
+      "nativePortfolioClass": "rqalpha.portfolio.Portfolio",
+      "positions": [],
+      "totalValue": 10000000.0,
+      "unitNetValue": 1.0
+    },
+    "formalPlans": 5,
+    "planIds": [
+      "principal_20261022_p150_robot_probe_v1",
+      "principal_20261022_p153_robot_repair_v1",
+      "principal_20261022_p157_liya_acceptance_v1",
+      "principal_20261022_p161_dapu_acceptance_v1",
+      "principal_20261022_preopen_p126_v1"
+    ],
+    "ordersByStatus": {
+      "CANCELLED": 1
+    },
+    "activeOrders": 0,
+    "trades": 0,
+    "fees": 0.0
+  }
+}

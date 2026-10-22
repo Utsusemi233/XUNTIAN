@@ -1,0 +1,57 @@
+{
+  "createdUTC": "2026-10-22T11:06:28.674665+00:00",
+  "jobId": "supplement-records001",
+  "files": [
+    {
+      "filename": "live-records-and-db-baseline-20261022T104526Z.zip",
+      "bytes": 334533563,
+      "sha256": "b014c3db86f3680a8587f14ba7dff1d33d95f7f12fa4dbec903346dc83556de0"
+    },
+    {
+      "filename": "live-records-and-db-baseline-20261022T104526Z.receipt.json",
+      "bytes": 368,
+      "sha256": "2fe0a1ce6965667f7c7b974f9b70d5611aa5de66d1502dd2a626f80b02b99d11"
+    },
+    {
+      "filename": "recovered-compressed-rollouts-20261022.zip",
+      "bytes": 34773871,
+      "sha256": "92d96210f9447ae2d4f8716a8e1c66d926ae30d23acbaedfb5db13f0b710da34"
+    },
+    {
+      "filename": "recovered-compressed-rollouts-20261022.receipt.json",
+      "bytes": 386,
+      "sha256": "fced59e4cf29a54f7385e49b72d69e45e88757876c0d9b15fde0ff15bb7587ec"
+    },
+    {
+      "filename": "cloud-api-records-20261022.zip",
+      "bytes": 58926,
+      "sha256": "d01e6cfef6470ce17f40864ccd741c9c959ed4c70145db55119a214a04113bbd"
+    },
+    {
+      "filename": "cloud-api-records-20261022.receipt.json",
+      "bytes": 430,
+      "sha256": "0f8317446037deb50e398732f79b601bf66a23853dc642b6220cd253231866c7"
+    }
+  ],
+  "packages": [
+    {
+      "archive": "live-records-and-db-baseline-20261022T104526Z.zip",
+      "extractInto": "E:/XUNTIAN/private_originals/continuation-snapshots-20261022T1045",
+      "scopeReceipt": "live-records-and-db-baseline-20261022T104526Z.receipt.json"
+    },
+    {
+      "archive": "recovered-compressed-rollouts-20261022.zip",
+      "extractInto": "E:/XUNTIAN/private_originals/recovered-compressed-rollouts-20261022",
+      "scopeReceipt": "recovered-compressed-rollouts-20261022.receipt.json"
+    },
+    {
+      "archive": "cloud-api-records-20261022.zip",
+      "extractInto": "E:/XUNTIAN/private_originals/cloud-api-records-20261022",
+      "scopeReceipt": "cloud-api-records-20261022.receipt.json"
+    }
+  ],
+  "full_migration_complete": false,
+  "source_delete_authorized": false,
+  "final_delta_required": true,
+  "notes": "Preserve exact archives. Database baseline is not cutover. 23 compressed historical originals were found and decoded separately. Cloud service records have a 20000-character output cap and are not raw rollout files."
+}

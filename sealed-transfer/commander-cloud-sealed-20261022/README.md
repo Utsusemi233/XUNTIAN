@@ -1,0 +1,19 @@
+# 第二任指挥官云接续包：仅耀世私钥接收的密封运输
+
+经Owner指定，通过同一私人Utsusemi233/XUNTIAN仓库的独立分支migration/commander-cloud-sealed-20261022运输。main保持5d4798a36809d86b711e8f05a9091522cbf7fd57。此目录只有密文JSON与本运输说明；没有私有原文、原ZIP、AES密钥或RSA私钥。
+
+原ZIP：commander-cloud-final-handoff-20261022.zip；707638字节；SHA256 1ac88faaab55833a8574713557bbda53b786084ab9c329acf46b7a721a778adf。范围是已完成的36文件岗位接续小包，含本聊天新增笔记、派生回执及环境结果，不重新打包Owner已传3270或96文件payload。本聊天原始逐轮会话仍无法导出；已有笔记不是原始会话，缺口继续保留。源聊天不归档，学习暂停。
+
+收件keyId：croc-rsa3072-f9b6fc1031ea2ee16d1dd270。接收方RSA公钥为3072bit，DER SubjectPublicKeyInfo SHA256 f9b6fc1031ea2ee16d1dd270de5fcd57dc69a077315f4aec4697712f3201db7d。私钥继续由耀世现有DPAPI保护；无需也不得向云端提供私钥。
+
+密文文件：commander-cloud-final-handoff-20261022.sealed.json；SHA256 5a72933c29e37171eba7aeecf814b55772308b7620fcdb40c0b3616ba4f4d696；944977字节。解码后ciphertext共707654字节，包含末尾16字节GCM tag；SHA256 f89c713d9a0ae6cd67bff49a7a0eac79b904bc480993479970fad09940643bb2。JSON特意使用无CR/LF的单行ASCII，避免Windows Git换行转换影响其文件SHA。
+
+算法：新的随机256bit AES key、新的随机12字节nonce；AES-256-GCM。RSA封装的是32个原始随机密钥字节，不是base64文字；OAEP SHA256、MGF1 SHA256、label=None。所有nonceBase64/aadBase64/ciphertextBase64/wrappedKeyBase64均为RFC4648 base64url、不带padding；解码时补“=”至长度为4的倍数，再urlsafe_b64decode。
+
+AAD必须使用aadBase64解码得到的原始字节，不重排后重新序列化。其UTF-8/ASCII JSON字段为version、originalName、originalZipSHA256，分别对应本外层version、上述原名和原ZIP SHA256。解封前验证这些绑定和keyId/publicSPKI_SHA256；ciphertextSHA256针对ciphertextBase64解码的完整ciphertext+tag，不是base64文本。
+
+耀世接收顺序：正常fetch指定分支，固定实际运输commit；校验密文文件与密文字节SHA；用现有DPAPI保护中的RSA私钥在本地恢复wrappedKey的32原始字节（OAEP/MGF均SHA256、label=None）；AESGCM(key).decrypt(nonce,ciphertext,aad)；只在耀世私有目录写回原名ZIP，校验707638字节及原ZIP SHA后，再由既有移交流程处理。云端不请求私钥、不另开接收角色或恢复服务。
+
+若需确保Windows按提交原字节取密文，可用Python subprocess.check_output调用git show <实际commit>:sealed-transfer/commander-cloud-sealed-20261022/commander-cloud-final-handoff-20261022.sealed.json并以wb写文件，不用可能转换编码的PowerShell Out-File/文本重定向。README的文件SHA定义为Git提交blob原字节；JSON本身无换行，也可正常checkout后核SHA。
+
+本运输只证明密文分支已可fetch；不证明耀世已解封、不证明全量迁移或本聊天原始会话已导出，不建议删除源文件。既有结果存在时先核对沿用，不重复加密或覆盖。运输commit及两文件blob SHA在云端包外回执与最终回复中给出，避免将提交hash自引用写入同一提交。

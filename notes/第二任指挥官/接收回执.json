@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "recorded_at": "2026-10-22T16:24:22+08:00",
+  "recorded_at": "2026-10-22T16:26:37+08:00",
   "timezone": "Asia/Singapore",
   "project": "巡天金融研究所",
   "role": "第二任指挥官",
@@ -14,7 +14,7 @@
     "verifier": "01a162a9-2079-713e-b2dd-f34e1461d099",
     "evidence": "Owner本轮指定；本聊天不代其签收"
   },
-  "acceptance_state": "第二批实物字节接收通过；岗位独立验收、全量迁移和私有供数未完成",
+  "acceptance_state": "第二批96文件原字节接收、提交和正常push已完成；独立岗位验收、约346GB全量迁移和私有供数未完成",
   "initial_batch_receipt_snapshot": {
     "schema_version": 1,
     "recorded_at": "2026-10-22T16:12:36+08:00",
@@ -370,7 +370,8 @@
           "index_blob_sha1": "4c86267047f2687b0e6591dff8dacd246398a1c7",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/.gitignore",
@@ -387,7 +388,8 @@
           "index_blob_sha1": "1ae3ef735b7310d4466c6b76642f32130c699958",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/journal.jsonl",
@@ -405,7 +407,8 @@
           "index_blob_sha1": "84102fca1e9654c5c6fd9a44631f41afb316ba13",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json",
@@ -423,7 +426,8 @@
           "index_blob_sha1": "95e20672d39c10da54444916028c7926ee102408",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json",
@@ -441,7 +445,8 @@
           "index_blob_sha1": "11f280679ee97f69cdcf07eb43f25392591675a0",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json",
@@ -459,7 +464,8 @@
           "index_blob_sha1": "989567e6e78ea065691f1e599a6766067d11ad2d",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json",
@@ -477,7 +483,8 @@
           "index_blob_sha1": "2a18cf1a2d0ef619d1f5278cb925b522d9987495",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json",
@@ -495,7 +502,8 @@
           "index_blob_sha1": "2e2b4fb8ad88d70435932f97a766fea15b1a45b2",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/state.json",
@@ -513,7 +521,8 @@
           "index_blob_sha1": "94eb64f1c06461c89d941adc1f9325ac0a935e20",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/writer.lock",
@@ -531,7 +540,8 @@
           "index_blob_sha1": "0519ecba6ea913e21689ec692e81e9e4973fbf73",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/__init__.py",
@@ -549,7 +559,8 @@
           "index_blob_sha1": "54352ed18a06f33b780deedc21236dc01e8c36bb",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/adapter.py",
@@ -567,7 +578,8 @@
           "index_blob_sha1": "07abe2fdad51fe978703d61528528b6a3f5150c0",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/capture.py",
@@ -585,7 +597,8 @@
           "index_blob_sha1": "c4aa4265ad209385137c9518386fa2e412b263a7",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/cli.py",
@@ -603,7 +616,8 @@
           "index_blob_sha1": "fd56fb19d8144d0ddb6ffb94077d25968f73fad7",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/forward.py",
@@ -621,7 +635,8 @@
           "index_blob_sha1": "b826a3b4aa07d62f5e47c6cfb831b0a285c9822c",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/listing_evidence.py",
@@ -639,7 +654,8 @@
           "index_blob_sha1": "2471612e1dcbfff3439c89856c52f3d227d304ac",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/market_rules.py",
@@ -657,7 +673,8 @@
           "index_blob_sha1": "42bc3a112948873b04d4504b7f634f10e384234d",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/native.py",
@@ -675,7 +692,8 @@
           "index_blob_sha1": "7d48d43022aa3e8a14ff42572fb630cc252e474b",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/replay.py",
@@ -693,7 +711,8 @@
           "index_blob_sha1": "a67c3bf08616a8bd73c8adacf442063cb8bc2e83",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/source_contracts.py",
@@ -711,7 +730,8 @@
           "index_blob_sha1": "194c0a08e2ff1f971e7d5d719df7481113a30ace",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/source_evidence.py",
@@ -729,7 +749,8 @@
           "index_blob_sha1": "592af03a517e4694b7a75d34bb5ebde04689ce98",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/storage.py",
@@ -747,7 +768,8 @@
           "index_blob_sha1": "a24aa9c3ac6d992e8e7e99290aba1d812b2c67a4",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/tests/test_chinext.py",
@@ -765,7 +787,8 @@
           "index_blob_sha1": "a64d01fc06361aae0db4509a767b3dd8c051210f",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/tests/test_contract_v2.py",
@@ -783,7 +806,8 @@
           "index_blob_sha1": "f5d29eb84db8bbd4d8f26281249745dff3eeff45",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/tests/test_forward.py",
@@ -801,7 +825,8 @@
           "index_blob_sha1": "7a7a6f4e4f5a275af80df24ab6b6c3cfffcaca1b",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/tests/test_lab.py",
@@ -819,7 +844,8 @@
           "index_blob_sha1": "99d3d0801e78cfec9a31a541b5735a8d01246349",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/tests/test_listing_evidence.py",
@@ -837,7 +863,8 @@
           "index_blob_sha1": "54bf0da3a9c9836715fc44820f60991663557535",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/tests/test_listing_table.py",
@@ -855,7 +882,8 @@
           "index_blob_sha1": "2eacb3c2aae723aca6bb4acb6a307a1f8978cbe8",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/tests/test_resume.py",
@@ -873,7 +901,8 @@
           "index_blob_sha1": "69f56d4c936f6d7f8a38721b3ca627119cf61e12",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/PaperTradingLab/tests/test_star.py",
@@ -891,7 +920,8 @@
           "index_blob_sha1": "e47cdb8dcd258eb0f6aac11d1924190914bcd499",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/README.md",
@@ -908,7 +938,8 @@
           "index_blob_sha1": "1e642bfca6d3140c3bd6c462aba0a3d77e29979c",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/acceptance_receipt.json",
@@ -924,7 +955,8 @@
           "index_blob_sha1": "0cc32c44e75537a127476e49dd04aa7a01a4291c",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/adaptation/windows_paths.py",
@@ -941,7 +973,8 @@
           "index_blob_sha1": "ae063bdafdc5e0033418c306002705bf1fb3f17c",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/baseline/account_and_formal_freezes.json",
@@ -959,7 +992,8 @@
           "index_blob_sha1": "b46a91a2d418012a11250e00eb978625ed19db61",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/config/requirements-direct-candidate.txt",
@@ -977,7 +1011,8 @@
           "index_blob_sha1": "d79ddc4472ca8f153ad03bd71bdd0fdff6b33217",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/licenses/RQAlpha_LICENSE",
@@ -995,7 +1030,8 @@
           "index_blob_sha1": "22a99058b3ae4655d971fedafe076cca43ca3632",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/needed-originals.json",
@@ -1012,7 +1048,8 @@
           "index_blob_sha1": "426382e2ae5dd80a4078305e2dd0d5abd2d6ef01",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/path_mapping.json",
@@ -1029,7 +1066,8 @@
           "index_blob_sha1": "cc0f40fe1b2a7d7bd3f0229c04131a114022ceb2",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/repository_file_list.json",
@@ -1045,7 +1083,8 @@
           "index_blob_sha1": "98efecec5f997d3563546068e850e77534eaa829",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/secret_scan_report.json",
@@ -1061,7 +1100,8 @@
           "index_blob_sha1": "c6c9dfbea8af54aaecd73ac0403c4a451e6781a7",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/seed_manifest.json",
@@ -1077,7 +1117,8 @@
           "index_blob_sha1": "4bc6eab4924d3ad20dbb0b34b8cf59fc5efeb535",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/source_guard.json",
@@ -1094,7 +1135,8 @@
           "index_blob_sha1": "42f806427c04a49c2c59cdb1b4d46ea5dfbec409",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/tools/audit_seed.py",
@@ -1111,7 +1153,8 @@
           "index_blob_sha1": "9fe77d36b5770944cc3d70514e1d90f6b4ca50ac",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/tools/verify_account_readonly.py",
@@ -1129,7 +1172,8 @@
           "index_blob_sha1": "918644cb229e6b47d285b37a0464f9517e94e1fb",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier/开发.md",
@@ -1146,7 +1190,8 @@
           "index_blob_sha1": "6facd05330960a81822c65b99f335832548d0822",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "cloud_seed/verifier_checksums.json",
@@ -1161,7 +1206,8 @@
           "index_blob_sha1": "8b4ed897c53cd65dbfc407dcb8205b815e880a40",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "delivery-manifest.json",
@@ -1176,7 +1222,8 @@
           "index_blob_sha1": "bd6fa0abd6acc7f0137859c3e6efe858577bb728",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/original-workspace/AGENTS.md",
@@ -1191,7 +1238,8 @@
           "index_blob_sha1": "78f696399df6ead155283d52b4a99e9763a7bf6a",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/README.md",
@@ -1207,7 +1255,8 @@
           "index_blob_sha1": "56df54cad528060aa21f64e517214debe3d346e8",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/SHA256SUMS.json",
@@ -1222,7 +1271,8 @@
           "index_blob_sha1": "d42a7a15bbd3a290b3b6dabb810cd0e5b49342ac",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/agent_operation_references.jsonl",
@@ -1238,7 +1288,8 @@
           "index_blob_sha1": "403e469c92a4cc9569218b9d941f7b59063de04b",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/assemble_handoff.py",
@@ -1254,7 +1305,8 @@
           "index_blob_sha1": "63611a64679c7737cdb28c27578e7338302aebb4",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/build_inventory.py",
@@ -1270,7 +1322,8 @@
           "index_blob_sha1": "844f938ded07ce7ce7f7694896593ef48bb2543b",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/completed_batches.jsonl",
@@ -1286,7 +1339,8 @@
           "index_blob_sha1": "cd3c8ccaa383deceff2084a138ab0052908c8efb",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/delivery_QA.json",
@@ -1302,7 +1356,8 @@
           "index_blob_sha1": "153d2581d9d0e156e257b7ee23e421366301ade6",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/directory_and_unresolved_references.jsonl",
@@ -1318,7 +1373,8 @@
           "index_blob_sha1": "80db647aa52e369e29586865dd4e2986333df266",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/files.jsonl",
@@ -1334,7 +1390,8 @@
           "index_blob_sha1": "c6673668448620b235b1a4c03f30118d278c2300",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/frozen_artifacts.jsonl",
@@ -1350,7 +1407,8 @@
           "index_blob_sha1": "972659023451fcf86679522656f33637ba288c66",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/gaps_and_limits.json",
@@ -1366,7 +1424,8 @@
           "index_blob_sha1": "464346a84a073a342847dd22561437b718dcbd90",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/handoff_manifest.json",
@@ -1382,7 +1441,8 @@
           "index_blob_sha1": "f9c2c67de41119b002db7a118beedb8afd1855ef",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/index_original_conversations.py",
@@ -1398,7 +1458,8 @@
           "index_blob_sha1": "4a3d1c49215cdb516504ffe379c245571cba6c2a",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/inventory_roots.json",
@@ -1414,7 +1475,8 @@
           "index_blob_sha1": "6135f2bcbea8389a54549a0bd9556795b7d1ba9b",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/inventory_statistics.json",
@@ -1430,7 +1492,8 @@
           "index_blob_sha1": "004a77aeb8aa1b4f9b703867ae21ba41da8c0170",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/manifest_seed.json",
@@ -1446,7 +1509,8 @@
           "index_blob_sha1": "32fb206a36f3368b749fefd38c281b02ea99b63e",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/media_bindings.jsonl",
@@ -1462,7 +1526,8 @@
           "index_blob_sha1": "29f5f9e4617d867af61cebfa70e7bf136c7d3bb4",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/media_without_local_path.jsonl",
@@ -1478,7 +1543,8 @@
           "index_blob_sha1": "999786e8dfeaeabdd53d8225534f9dea033d1015",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/original_task_references.jsonl",
@@ -1494,7 +1560,8 @@
           "index_blob_sha1": "4310b09f83b62871b3d70743754a131e0302abf6",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/pending_claims.json",
@@ -1510,7 +1577,8 @@
           "index_blob_sha1": "20bbd35295d903f6036b3c6c9663e1840ebb5c02",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/pending_work_indexes.jsonl",
@@ -1526,7 +1594,8 @@
           "index_blob_sha1": "2a525d6e5bc073680de15e56b20256e9eb17eca3",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/protected_before.json",
@@ -1542,7 +1611,8 @@
           "index_blob_sha1": "e9086813b60437647c986af81607ca90ce9a9fd7",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/sources.jsonl",
@@ -1558,7 +1628,8 @@
           "index_blob_sha1": "e4f25b30128ba8cf79d518218ab2ada346a2c627",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/tasks.jsonl",
@@ -1574,7 +1645,8 @@
           "index_blob_sha1": "dc1ac76bfb14d0197634499b39eedb1fb28d0cce",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/technical_handoff.json",
@@ -1590,7 +1662,8 @@
           "index_blob_sha1": "4975cf2c88ae4213c618df49ee0b927bd32b1c04",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/thread_links.json",
@@ -1606,7 +1679,8 @@
           "index_blob_sha1": "a0b820ebf6fa879df070fd4bacfc08dbb34f2cb9",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/transcripts_status.json",
@@ -1622,7 +1696,8 @@
           "index_blob_sha1": "a34c0e66b63edd1621a4336966e56d6c51f0bf3b",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/validation.json",
@@ -1638,7 +1713,8 @@
           "index_blob_sha1": "a49caba72be5980872af87b04d86e5d0f8468d3e",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/analyst/verify_delivery.py",
@@ -1654,7 +1730,8 @@
           "index_blob_sha1": "d2e808c60c6d1c4e566f47f7c081a5e22e0f8057",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/README.md",
@@ -1670,7 +1747,8 @@
           "index_blob_sha1": "b2f8c35afc78f1ff5f9cf12460a4212a98ff6780",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/account_and_formal_freezes.json",
@@ -1686,7 +1764,8 @@
           "index_blob_sha1": "b46a91a2d418012a11250e00eb978625ed19db61",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/artifact_inventory.json",
@@ -1702,7 +1781,8 @@
           "index_blob_sha1": "8db45d01531f6f315a9371aec3e327ee3acbc6d9",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/build_inventory.py",
@@ -1718,7 +1798,8 @@
           "index_blob_sha1": "5a185b0a58f5ebcf8aa87e643a4700493c34d7bf",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/code_platform_inventory.json",
@@ -1734,7 +1815,8 @@
           "index_blob_sha1": "17e5c3ff76e0a84a4ea3c01ead7735a716d0ea2d",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/credential_locations.json",
@@ -1750,7 +1832,8 @@
           "index_blob_sha1": "783f0103c7b3d9006c5cec106202da5ddfc3a0bb",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/destination_identity_challenge.json",
@@ -1766,7 +1849,8 @@
           "index_blob_sha1": "ede2ce46dee9e7b7ede6bd1b50c0af8d92f68b3a",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/external_reference_graph.json",
@@ -1782,7 +1866,8 @@
           "index_blob_sha1": "a47da8bbeba2a5e2012ba8abcaf370d82bba575d",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/handoff_file_checksums.json",
@@ -1797,7 +1882,8 @@
           "index_blob_sha1": "6383028c6b9036d4489f2d04602023491f1a5c48",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/handoff_manifest.json",
@@ -1813,7 +1899,8 @@
           "index_blob_sha1": "1f9aa869a0b3df12da3ffa51a09fc227d6f57042",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/handoff_validation.json",
@@ -1829,7 +1916,8 @@
           "index_blob_sha1": "a4a7995958dbc1b71a20c7cecd055d194a15e56a",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/isolated_runs_and_freezes.json",
@@ -1845,7 +1933,8 @@
           "index_blob_sha1": "4f4a7bfb3a653bcd7412a12fe28cc3607dca6065",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/original_chat_registry.json",
@@ -1861,7 +1950,8 @@
           "index_blob_sha1": "e6f79ab3c64ae6b0f85018a08494a4048492e1aa",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/requirements-direct-candidate.txt",
@@ -1877,7 +1967,8 @@
           "index_blob_sha1": "d79ddc4472ca8f153ad03bd71bdd0fdff6b33217",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/requirements-observed-windows.txt",
@@ -1893,7 +1984,8 @@
           "index_blob_sha1": "b658d1ffdf81312ccb09e719e03720e886fe66cb",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/runtime_inventory.json",
@@ -1909,7 +2001,8 @@
           "index_blob_sha1": "b54197608238b4dbd26c59f459f152c663a9405c",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/test_evidence_inventory.json",
@@ -1925,7 +2018,8 @@
           "index_blob_sha1": "2b18dd4022e0048663e82a4e0601664a17224b2f",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "handoff/role_handoffs/verifier/verify_account_readonly.py",
@@ -1941,7 +2035,8 @@
           "index_blob_sha1": "918644cb229e6b47d285b37a0464f9517e94e1fb",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         },
         {
           "path": "verifier-seed-transfer.json",
@@ -1956,7 +2051,8 @@
           "index_blob_sha1": "48c5d1b40b5479c1bf271cd6375063da72e6ffed",
           "index_sha256_verified": true,
           "effective_text_attribute": "unset",
-          "autocrlf_true_hash_unchanged": true
+          "autocrlf_true_hash_unchanged": true,
+          "delivery_commit_sha256_verified": true
         }
       ],
       "destination_conflicts": 0,
@@ -1972,7 +2068,8 @@
         "bytes": 230,
         "sha256": "9fa7c6bf16308c4b775e1a015cc0454771906edd2d7b396b2808aeb8907385c0",
         "purpose": "仅对本批交付路径禁用换行转换；seed内原.gitattributes不修改"
-      }
+      },
+      "all_delivery_commit_blob_bytes_match": true
     },
     "source_read_scope": "96文件全字节读取和manifest字段校验；不等于全历史语义研读或Linux运行验收",
     "expected_repository_changes": 99,
@@ -1981,12 +2078,29 @@
       "remote_main_at_fetch": "1b5c3e2819277c76cbdb3147e0a030a77ee026b2",
       "remote_diff_since_prior_batch": [],
       "branch": "main",
-      "delivery_commit": null,
-      "push_result": "待本批发布；成功后追加实际commit与远端main证据",
+      "delivery_commit": "69f0c0d79c49714134941ae3e09587583023481a",
+      "push_result": "正常push成功，远端main实际读回与交付commit相同",
       "force_push": false,
       "reset": false,
-      "sole_writer_authorization": "Owner本轮指定本聊天为唯一Git写入方，第一任停止该分支写入"
-    }
+      "sole_writer_authorization": "Owner本轮指定本聊天为唯一Git写入方，第一任停止该分支写入",
+      "delivery_commit_payload_blobs_verified": 96,
+      "delivery_commit_changed_files": 99,
+      "delivery_commit_worktree_clean": true,
+      "push_verification": {
+        "verified_at": "2026-10-22T16:25:48+08:00",
+        "delivery_commit": "69f0c0d79c49714134941ae3e09587583023481a",
+        "remote_main": "69f0c0d79c49714134941ae3e09587583023481a",
+        "remote_ref": "refs/heads/main",
+        "matches_delivery_commit": true,
+        "normal_push_exit_code": 0,
+        "force": false,
+        "remote_url": "https://github.com/Utsusemi233/XUNTIAN.git"
+      },
+      "receipt_followup_scope": "交付已发布后，只提交本角色开发笔记和本接收回执；最终main以本轮最终回复及远端为准",
+      "receipt_commit_resolution_command": "git log -1 --format=%H -- notes/第二任指挥官/接收回执.json",
+      "receipt_commit_hash_not_self_embedded": true
+    },
+    "completed_at": "2026-10-22T16:26:37+08:00"
   },
   "fetch_paths": {
     "repository": "Utsusemi233/XUNTIAN",
@@ -2009,7 +2123,9 @@
       "notes/第二任指挥官/接收回执.json"
     ],
     "reading_other_roles_not_performed": true,
-    "independent_role_receipts_pending": true
+    "independent_role_receipts_pending": true,
+    "delivery_commit": "69f0c0d79c49714134941ae3e09587583023481a",
+    "receipt_latest_ref": "origin/main"
   },
   "primary_original_storage": {
     "designated_windows_path": "E:/XUNTIAN",
@@ -2088,13 +2204,14 @@
   "locally_saved_outputs": [
     {
       "path": "/workspace/XUNTIAN/notes/第二任指挥官/开发.md",
-      "sha256": "c4bbdcdc24030b6bd47b0d7c52a7002643a36564cd84bb4262269ae67da3c1f1",
-      "bytes": 14940
+      "sha256": "ea867b3400f55843c9e9322ccb3ee184d3e606abbb1c8b74614cb0b07ff4f0f0",
+      "bytes": 16366
     },
     {
       "path": "/workspace/XUNTIAN/notes/第二任指挥官/接收回执.json",
       "self_hash": "不嵌入自身hash；由Git commit及终端核验定位"
     }
   ],
-  "next_exact_step": "本批正常push与回执完成后停止；另两个独立云角色自行fetch、实读并登记回执，验证员自己在真实Linux执行只读验账；全量原件与耀世私有供数保持缺口，不启动自动化或研究"
+  "next_exact_step": "本批正常push与回执完成后停止；另两个独立云角色自行fetch、实读并登记回执，验证员自己在真实Linux执行只读验账；全量原件与耀世私有供数保持缺口，不启动自动化或研究",
+  "handoff_visibility": "交付commit已在远端main；原件可固定delivery_commit fetch/读取；本角色发布回执随后仅两文件提交推送，不代称其他云角色已收到"
 }

@@ -1,0 +1,294 @@
+{
+  "scope": "role handoff metadata and original AGENTS; not full original payload",
+  "files": [
+    {
+      "path": "handoff/role_handoffs/analyst/agent_operation_references.jsonl",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\agent_operation_references.jsonl",
+      "bytes": 263172,
+      "sha256": "f916a9072cac780cc2364809dbe84c48962119acc5d432b89ad08c59c7b2528c"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/assemble_handoff.py",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\assemble_handoff.py",
+      "bytes": 23947,
+      "sha256": "52e7f3437b3cab51d8fcb3b39d98b75de788433ecac16cc555d1a9c199e4684f"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/build_inventory.py",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\build_inventory.py",
+      "bytes": 15825,
+      "sha256": "f50e6eb8af80845738a450f81c4392c9af2e5ad9fc0b4bf6dde21873353c19c1"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/completed_batches.jsonl",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\completed_batches.jsonl",
+      "bytes": 525302,
+      "sha256": "2ea164d36af2ad77cb5dc1a59eb8df63822ebc205850fe928dc4f6a01a53fada"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/delivery_QA.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\delivery_QA.json",
+      "bytes": 3946,
+      "sha256": "1278879f7f50e7e07fe19db4a922c42ab254a61c102fdb72bcb0b8361345813c"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/directory_and_unresolved_references.jsonl",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\directory_and_unresolved_references.jsonl",
+      "bytes": 1360,
+      "sha256": "ea146e95b0739e7712fdbd67d283e7f6d53b8330fc32371dfbd15c1fd925c424"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/files.jsonl",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\files.jsonl",
+      "bytes": 9011280,
+      "sha256": "eabbc0537df3b253632bcfe79d3e9d02990becdab0ad8d9ca287e53a69396dba"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/frozen_artifacts.jsonl",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\frozen_artifacts.jsonl",
+      "bytes": 263448,
+      "sha256": "a4ba7dc07f6d367c105f709a4c21ae0de692b0ca9212823896e26ab6e9c807a7"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/gaps_and_limits.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\gaps_and_limits.json",
+      "bytes": 2122,
+      "sha256": "944a3079dab86e359eb8f7021418b873a39f818bcd9aa9433b56db51d6ed3ae7"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/handoff_manifest.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\handoff_manifest.json",
+      "bytes": 2951,
+      "sha256": "21c90e9ed2d8e7de9a71f225a6cffccc04f04870c3e09bbeabe3b439f8696b90"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/index_original_conversations.py",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\index_original_conversations.py",
+      "bytes": 7535,
+      "sha256": "2a6461e9fe195534d7018b4af2df5a203d7430abf3cfbeb914e38bf69c86d6e8"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/inventory_roots.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\inventory_roots.json",
+      "bytes": 2258,
+      "sha256": "a7037f4d391e1ddaa22d9f42f3adeb3a5542c03d5b5a0d6fc022d20d5338da12"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/inventory_statistics.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\inventory_statistics.json",
+      "bytes": 867,
+      "sha256": "d7eac807b0c4829a9fbbdaaacbc0ba2ff12f7b29c81e11ece35e51526a8ee8d5"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/manifest_seed.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\manifest_seed.json",
+      "bytes": 2377,
+      "sha256": "7482e5e43a9904449e1cec7a0d995c07e4105592f22ebfa790ebb7ad385bea65"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/media_bindings.jsonl",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\media_bindings.jsonl",
+      "bytes": 37744581,
+      "sha256": "e545009b60c09c7f6803ad45a28d8d12f62d9557886323ed71f42feb6ae3f443"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/media_without_local_path.jsonl",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\media_without_local_path.jsonl",
+      "bytes": 75981,
+      "sha256": "fd9d9c372732353c7fdc8666c4657961cfa0e7fe13ae0dce815ceb60911703df"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/original_task_references.jsonl",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\original_task_references.jsonl",
+      "bytes": 351504,
+      "sha256": "727aa86fcbd574f86dcd9003a9b4d0872a16700644d78922c92b29ac69c76594"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/pending_claims.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\pending_claims.json",
+      "bytes": 10871,
+      "sha256": "d7503c3f47de9e9896bc960d42179b030d160ab88d538eb28bc6988552739cbc"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/pending_work_indexes.jsonl",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\pending_work_indexes.jsonl",
+      "bytes": 3902,
+      "sha256": "dd460c3a6e62c34b6bb4c069954118d9cb7ed3c6ed8d0fbff0f24777eaeb4e2c"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/protected_before.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\protected_before.json",
+      "bytes": 1724,
+      "sha256": "023e7c3223a3c65be5fcf0c70eacda47b9d3e3f1a3ca862171f2f4b3e102c30e"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/README.md",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\README.md",
+      "bytes": 6725,
+      "sha256": "3623f278617aa9f7119ec53e90124b96abb4f5d5002eebaf087108c7b01190c2"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/SHA256SUMS.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\SHA256SUMS.json",
+      "bytes": 4624,
+      "sha256": "3068a3e3628f97b27fdfccb57d564d78b15e3334870f5aec876e6ee2c6bddb9e"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/sources.jsonl",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\sources.jsonl",
+      "bytes": 40094,
+      "sha256": "70986d403ed1e5aa1e18cb8479d022fb8fbbabe8f7b0aa3dae6715c2d3b84d04"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/tasks.jsonl",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\tasks.jsonl",
+      "bytes": 23850,
+      "sha256": "1738355e4da55d28f59d90d715fc1d113376a42840e0f38408d99f04f4df2fd6"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/technical_handoff.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\technical_handoff.json",
+      "bytes": 219423,
+      "sha256": "22f14d064c47c449f9dd868b7ff7be84e8fbfa6ae33741a8fa408267fdd974e0"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/thread_links.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\thread_links.json",
+      "bytes": 8570,
+      "sha256": "dc458691b1f0fe9aa6316f561483a09bbed8c552f8ab1a1ca7e3c6dd8df4528e"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/transcripts_status.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\transcripts_status.json",
+      "bytes": 5517,
+      "sha256": "8b24a4832c86be790b01c365ae6848f2f5c3c18d70542f691d33bc4087375b18"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/validation.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\validation.json",
+      "bytes": 3539,
+      "sha256": "6c8106deb3311cf48ec1d288595ff19cd6ee3a42b7e95d9c72734bbae6bd1177"
+    },
+    {
+      "path": "handoff/role_handoffs/analyst/verify_delivery.py",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\analyst\\verify_delivery.py",
+      "bytes": 4766,
+      "sha256": "41a89f4530e2eff19fe9cc12d678d84de140068bff4b6293b9239258fc5f0546"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/account_and_formal_freezes.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\account_and_formal_freezes.json",
+      "bytes": 13682,
+      "sha256": "a081f08bc4a9f4ed4461eb658a8a578b4d07f39675929ff5d322b627dbe62a8f"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/artifact_inventory.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\artifact_inventory.json",
+      "bytes": 582039,
+      "sha256": "738b8c4bcaa8d2e3a7b366c6bc91e601143b10a23637c658e6b22b87b86d7a3a"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/build_inventory.py",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\build_inventory.py",
+      "bytes": 18492,
+      "sha256": "216a276a077ed71bcd22f9191a288ea74ebb8b114b2c548aaf87662777da36d2"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/code_platform_inventory.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\code_platform_inventory.json",
+      "bytes": 27040,
+      "sha256": "3648273be1a714f32b540b538e3221a7825c0ebdc9edf30347a83f3c790a901b"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/credential_locations.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\credential_locations.json",
+      "bytes": 723,
+      "sha256": "828a9193c5deeb78774700004cf66558ebe369d05fb7a1e71cbba715c6eebd39"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/destination_identity_challenge.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\destination_identity_challenge.json",
+      "bytes": 1597,
+      "sha256": "a0b39cdfd8e39fa63ad92f0e881c02b86499d2effe0c874637cd1a20718e9fd4"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/external_reference_graph.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\external_reference_graph.json",
+      "bytes": 1227924,
+      "sha256": "551c4c09bf626beb1f8804041a45f03fc121351789926b8e2bf36c9d3e4233f9"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/handoff_file_checksums.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\handoff_file_checksums.json",
+      "bytes": 2733,
+      "sha256": "f0c1388cc532aa33a9692d7bf18d1a7a1f2beeeff588e6f72755ab29b6906533"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/handoff_manifest.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\handoff_manifest.json",
+      "bytes": 5147,
+      "sha256": "8353fc15986de25567fe5ce7ba1bafdd46b43cc7ca697925a6c3116f501db3cb"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/handoff_validation.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\handoff_validation.json",
+      "bytes": 2098,
+      "sha256": "d0550731026bd036421308baf1ee4d9fc09bb6aa0e2fafd3c1e16ec3c1493a17"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/isolated_runs_and_freezes.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\isolated_runs_and_freezes.json",
+      "bytes": 9436,
+      "sha256": "aed0614dd1d16710c4ebab6978831bc7d3fc69560ce66541d6a78e74303c63f1"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/original_chat_registry.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\original_chat_registry.json",
+      "bytes": 4635,
+      "sha256": "65f70d64fdf565694504c0e90fb0c62e1c69f36360f521a63eaf8b6de2c91360"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/README.md",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\README.md",
+      "bytes": 20623,
+      "sha256": "a023707f21d78cd2a969ca837780323e994ee0b7fb7ed3f51e77f1be355e5cc7"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/requirements-direct-candidate.txt",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\requirements-direct-candidate.txt",
+      "bytes": 202,
+      "sha256": "169da0db1c912a72378764096357d4f14ac80932f506d38712d31cc025485d1d"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/requirements-observed-windows.txt",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\requirements-observed-windows.txt",
+      "bytes": 1631,
+      "sha256": "24b4804cf49765dba14f0f43ba70e04faefac22968b8e8819ec6afdb38b9f1f1"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/runtime_inventory.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\runtime_inventory.json",
+      "bytes": 49459,
+      "sha256": "c87771fa24c4f35db568165d17c2b0cadd14440ef35b103c9cc5e321a8417c0b"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/test_evidence_inventory.json",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\test_evidence_inventory.json",
+      "bytes": 3714,
+      "sha256": "b97a71a80af08fb8be79f93ae456c6587b3d78190011e8f5da5565237ab9698d"
+    },
+    {
+      "path": "handoff/role_handoffs/verifier/verify_account_readonly.py",
+      "source": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\verify_account_readonly.py",
+      "bytes": 3782,
+      "sha256": "50644cfb8f2965a89de8a36c33ce99eaf63bca6b17689e93d3e0f04ef2809953"
+    },
+    {
+      "path": "handoff/original-workspace/AGENTS.md",
+      "source": "D:\\17835\\Documents\\证券比赛\\AGENTS.md",
+      "bytes": 13964,
+      "sha256": "545450f6b78b46667314f4a112edc05c4b70f2efe734106ce6f7027c2e69546e"
+    }
+  ],
+  "withheld_from_repo": []
+}

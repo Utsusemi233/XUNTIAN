@@ -1,0 +1,74 @@
+{
+  "createdAt": "2026-10-22T15:48:02.112195+08:00",
+  "scope": "handoff directory direct files; this checksum index excludes itself",
+  "files": {
+    "account_and_formal_freezes.json": {
+      "bytes": 13682,
+      "sha256": "a081f08bc4a9f4ed4461eb658a8a578b4d07f39675929ff5d322b627dbe62a8f"
+    },
+    "artifact_inventory.json": {
+      "bytes": 582039,
+      "sha256": "738b8c4bcaa8d2e3a7b366c6bc91e601143b10a23637c658e6b22b87b86d7a3a"
+    },
+    "build_inventory.py": {
+      "bytes": 18492,
+      "sha256": "216a276a077ed71bcd22f9191a288ea74ebb8b114b2c548aaf87662777da36d2"
+    },
+    "code_platform_inventory.json": {
+      "bytes": 27040,
+      "sha256": "3648273be1a714f32b540b538e3221a7825c0ebdc9edf30347a83f3c790a901b"
+    },
+    "credential_locations.json": {
+      "bytes": 723,
+      "sha256": "828a9193c5deeb78774700004cf66558ebe369d05fb7a1e71cbba715c6eebd39"
+    },
+    "destination_identity_challenge.json": {
+      "bytes": 1597,
+      "sha256": "a0b39cdfd8e39fa63ad92f0e881c02b86499d2effe0c874637cd1a20718e9fd4"
+    },
+    "external_reference_graph.json": {
+      "bytes": 1227924,
+      "sha256": "551c4c09bf626beb1f8804041a45f03fc121351789926b8e2bf36c9d3e4233f9"
+    },
+    "handoff_manifest.json": {
+      "bytes": 5147,
+      "sha256": "8353fc15986de25567fe5ce7ba1bafdd46b43cc7ca697925a6c3116f501db3cb"
+    },
+    "handoff_validation.json": {
+      "bytes": 2098,
+      "sha256": "d0550731026bd036421308baf1ee4d9fc09bb6aa0e2fafd3c1e16ec3c1493a17"
+    },
+    "isolated_runs_and_freezes.json": {
+      "bytes": 9436,
+      "sha256": "aed0614dd1d16710c4ebab6978831bc7d3fc69560ce66541d6a78e74303c63f1"
+    },
+    "original_chat_registry.json": {
+      "bytes": 4635,
+      "sha256": "65f70d64fdf565694504c0e90fb0c62e1c69f36360f521a63eaf8b6de2c91360"
+    },
+    "README.md": {
+      "bytes": 20623,
+      "sha256": "a023707f21d78cd2a969ca837780323e994ee0b7fb7ed3f51e77f1be355e5cc7"
+    },
+    "requirements-direct-candidate.txt": {
+      "bytes": 202,
+      "sha256": "169da0db1c912a72378764096357d4f14ac80932f506d38712d31cc025485d1d"
+    },
+    "requirements-observed-windows.txt": {
+      "bytes": 1631,
+      "sha256": "24b4804cf49765dba14f0f43ba70e04faefac22968b8e8819ec6afdb38b9f1f1"
+    },
+    "runtime_inventory.json": {
+      "bytes": 49459,
+      "sha256": "c87771fa24c4f35db568165d17c2b0cadd14440ef35b103c9cc5e321a8417c0b"
+    },
+    "test_evidence_inventory.json": {
+      "bytes": 3714,
+      "sha256": "b97a71a80af08fb8be79f93ae456c6587b3d78190011e8f5da5565237ab9698d"
+    },
+    "verify_account_readonly.py": {
+      "bytes": 3782,
+      "sha256": "50644cfb8f2965a89de8a36c33ce99eaf63bca6b17689e93d3e0f04ef2809953"
+    }
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "capturedAt": "2026-10-22T15:46:37.466828+08:00",
+  "accountId": "paper_cny_10000000_v1",
+  "sourceDirectory": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1",
+  "authority": "journal.jsonl; state.json is a cache",
+  "journalEvents": 13,
+  "journalTip": "8728ac3e30f55ff9d8c79b239053ac5370c328f7168c14f5b26d603159b75c88",
+  "journalSha256": "e4f46bae027b5783a5f9c40bcdf2df3be0cc52bbebabddf93708f382c16fe880",
+  "summary": {
+    "cash": 10000000.0,
+    "engine": "RQAlpha",
+    "engineVersion": "6.4.2",
+    "nativePortfolioClass": "rqalpha.portfolio.Portfolio",
+    "positions": [],
+    "totalValue": 10000000.0,
+    "unitNetValue": 1.0
+  },
+  "initialCapital": 10000000.0,
+  "createdAt": "2026-10-22T01:43:00.091891+08:00",
+  "performanceStartNotBefore": "2026-10-22T01:43:00.091891+08:00",
+  "fees": 0.0,
+  "trades": [],
+  "orders": [
+    {
+      "authorTrack": "PRINCIPAL",
+      "closedAt": "2026-10-22T14:30:08.793027+08:00",
+      "costAssumptions": {
+        "commissionIncludesExchangeHandling": true,
+        "commissionRate": 0.0003,
+        "maximumBarParticipation": 0.01,
+        "minimumCommission": 5.0,
+        "model": "LATER_COMPLETE_BAR_CLOSE_ADVERSE_TICK_V1",
+        "partialFills": false,
+        "rates": "SH_SZ_A_SHARE_ONLY_2022_07_01_ONWARD",
+        "slippageBps": 5.0
+      },
+      "expiresAt": "2026-10-22T14:30:00+08:00",
+      "id": "p161_301666_buy300_limit350_v1",
+      "latencySeconds": 1,
+      "limitPrice": 350.0,
+      "planId": "principal_20261022_p161_dapu_acceptance_v1",
+      "quantity": 300,
+      "reason": "PRINCIPAL_MANUAL_CANCEL",
+      "requestHash": "14a5ce5ca2b8ca1323955ba42be55fd8c78a215599a582195f6e385a0b9bcea5",
+      "reservedCash": 0.0,
+      "rulePolicyVersion": "NORMAL_MAIN_STAR_CHINEXT_LIMIT_V2_20261022",
+      "side": "BUY",
+      "signalPrice": 357.17,
+      "stagedAt": "2026-10-22T14:16:25.565891+08:00",
+      "status": "CANCELLED",
+      "symbol": "301666.XSHE"
+    }
+  ],
+  "formalPlans": [
+    {
+      "id": "principal_20261022_preopen_p126_v1",
+      "decisionSavedAt": "2026-10-22T02:31:16.344667+08:00",
+      "importedAt": "2026-10-22T02:32:59.976504+08:00",
+      "decisionScopeExpiresAt": "2026-10-22T14:40:00+08:00",
+      "fileSha256": "de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e",
+      "sourcePath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\126_盘前表达与执行计划\\模拟负责人盘前计划.json",
+      "sourceBytesArchive": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\plan_sources\\de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json",
+      "orders": []
+    },
+    {
+      "id": "principal_20261022_p150_robot_probe_v1",
+      "decisionSavedAt": "2026-10-22T10:12:26.973055+08:00",
+      "importedAt": "2026-10-22T10:13:35.443335+08:00",
+      "decisionScopeExpiresAt": "2026-10-22T10:35:00+08:00",
+      "fileSha256": "0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417",
+      "sourcePath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\150_0940市场复核与新模拟计划\\模拟负责人新计划_绿的有限试探.json",
+      "sourceBytesArchive": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\plan_sources\\0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json",
+      "orders": [
+        {
+          "expiresAt": "2026-10-22T10:35:00+08:00",
+          "id": "p150_688017_buy_400_limit267_v1",
+          "latencySeconds": 1,
+          "limitPrice": 267.0,
+          "planId": "principal_20261022_p150_robot_probe_v1",
+          "quantity": 400,
+          "side": "BUY",
+          "signalPrice": 266.11,
+          "symbol": "688017.XSHG"
+        }
+      ],
+      "preStageResearchCondition": {
+        "ifNotMet": "DO_NOT_STAGE_NO_REPRICE",
+        "maximumLastInclusive": 267.0,
+        "minimumLastInclusive": 264.0,
+        "note": "research decision; does not bypass engine source, market or execution constraints",
+        "positiveAskRequired": true,
+        "requiresFreshAcceptanceQuote": true
+      }
+    },
+    {
+      "id": "principal_20261022_p153_robot_repair_v1",
+      "decisionSavedAt": "2026-10-22T11:22:44.528155+08:00",
+      "importedAt": "2026-10-22T11:23:32.142553+08:00",
+      "decisionScopeExpiresAt": "2026-10-22T11:29:00+08:00",
+      "fileSha256": "08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c",
+      "sourcePath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\153_午前修复与买方变化\\模拟负责人新计划_修复后绿的有限试探.json",
+      "sourceBytesArchive": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\plan_sources\\08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json",
+      "orders": [
+        {
+          "expiresAt": "2026-10-22T11:29:00+08:00",
+          "id": "p153_688017_buy_400_limit267_v1",
+          "latencySeconds": 1,
+          "limitPrice": 267.0,
+          "planId": "principal_20261022_p153_robot_repair_v1",
+          "quantity": 400,
+          "side": "BUY",
+          "signalPrice": 265.95,
+          "symbol": "688017.XSHG"
+        }
+      ],
+      "preStageResearchCondition": {
+        "ifNotMet": "DO_NOT_STAGE_NO_REPRICE",
+        "maximumLastInclusive": 267.0,
+        "minimumLastInclusive": 265.0,
+        "note": "new finite research decision, no bypass of engine source or market constraints",
+        "positiveAskRequired": true,
+        "requiresFreshAcceptanceQuote": true
+      }
+    },
+    {
+      "id": "principal_20261022_p157_liya_acceptance_v1",
+      "decisionSavedAt": "2026-10-22T12:39:53.563445+08:00",
+      "importedAt": "2026-10-22T12:40:54.260174+08:00",
+      "decisionScopeExpiresAt": "2026-10-22T13:15:00+08:00",
+      "fileSha256": "46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20",
+      "sourcePath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\157_午后执行前推演与来源学习\\模拟负责人新计划_利亚德午后承接.json",
+      "sourceBytesArchive": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\plan_sources\\46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json",
+      "orders": [
+        {
+          "expiresAt": "2026-10-22T13:15:00+08:00",
+          "id": "p157_300296_buy_16000_limit625_v1",
+          "latencySeconds": 1,
+          "limitPrice": 6.25,
+          "planId": "principal_20261022_p157_liya_acceptance_v1",
+          "quantity": 16000,
+          "side": "BUY",
+          "signalPrice": 6.2,
+          "symbol": "300296.XSHE"
+        }
+      ],
+      "preStageResearchCondition": {
+        "ifNotMet": "DO_NOT_STAGE_NO_REPRICE",
+        "maximumLastInclusive": 6.25,
+        "minimumLastInclusive": 6.12,
+        "note": "one acceptance capture only after root follow-up and 13:01; current engine must actually support ordinary ChiNext with qualified evidence; no retrofill",
+        "positiveAskRequired": true,
+        "requiresFreshAcceptanceQuote": true
+      }
+    },
+    {
+      "id": "principal_20261022_p161_dapu_acceptance_v1",
+      "decisionSavedAt": "2026-10-22T14:13:07.822285+08:00",
+      "importedAt": "2026-10-22T14:15:47.257743+08:00",
+      "decisionScopeExpiresAt": "2026-10-22T14:30:00+08:00",
+      "fileSha256": "1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41",
+      "sourcePath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\新模拟计划_大普微限价承接.json",
+      "sourceBytesArchive": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\plan_sources\\1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json",
+      "orders": [
+        {
+          "expiresAt": "2026-10-22T14:30:00+08:00",
+          "id": "p161_301666_buy300_limit350_v1",
+          "latencySeconds": 1,
+          "limitPrice": 350.0,
+          "planId": "principal_20261022_p161_dapu_acceptance_v1",
+          "quantity": 300,
+          "side": "BUY",
+          "signalPrice": 357.17,
+          "symbol": "301666.XSHE"
+        }
+      ],
+      "preStageResearchCondition": {
+        "ifNotMet": "DO_NOT_STAGE_NO_REPRICE",
+        "minimumLastInclusive": 340.0,
+        "note": "First qualified fresh quote after actual plan freeze and preparation completion only. No upper-last condition: ask above350 may stage a resting limit intent. If last below340, do not stage or wait for recovery. No reuse of14:01 readiness quote.",
+        "positiveAskRequired": true,
+        "requiresFreshAcceptanceQuote": true
+      }
+    }
+  ],
+  "observations": [
+    {
+      "id": "p126_empty_plan_observe_20261022_1",
+      "status": "NO_ACTIVE_ORDERS",
+      "observedAt": "2026-10-22T02:43:47.624293+08:00",
+      "sourceGaps": []
+    },
+    {
+      "id": "p161_dapu_observe_1_20261022",
+      "status": "NO_FILL",
+      "observedAt": "2026-10-22T14:18:56.592034+08:00",
+      "sourceGaps": [
+        {
+          "reason": "RAW_SOURCE_RESPONSE_REQUIRED",
+          "symbol": "301666.XSHE"
+        }
+      ]
+    },
+    {
+      "id": "p161_dapu_observe_2_20261022",
+      "status": "NO_FILL",
+      "observedAt": "2026-10-22T14:23:43.638880+08:00",
+      "sourceGaps": [
+        {
+          "reason": "REQUEST_MODE0_RAW_EXECUTION_REFERENCE_MISMATCH",
+          "symbol": "301666.XSHE"
+        }
+      ]
+    },
+    {
+      "id": "p161_dapu_observe_3_20261022",
+      "status": "NO_FILL",
+      "observedAt": "2026-10-22T14:28:53.142380+08:00",
+      "sourceGaps": [
+        {
+          "reason": "REQUEST_MODE0_RAW_EXECUTION_REFERENCE_MISMATCH",
+          "symbol": "301666.XSHE"
+        }
+      ]
+    }
+  ],
+  "calendarStatus": "BOOTSTRAP_ONLY_NOT_TRADING_AUTHORITY",
+  "accountCalendar": [
+    "2026-10-21",
+    "2026-10-22"
+  ],
+  "noNativeEngineRestoreRunThisTask": true,
+  "validationThisTask": "pure JSON hash-chain/nativeState-digest/cache consistency; no engine invocation, no experiment",
+  "accountFiles": [
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl",
+      "category": "authoritative_account_original",
+      "bytes": 194740,
+      "sha256": "e4f46bae027b5783a5f9c40bcdf2df3be0cc52bbebabddf93708f382c16fe880",
+      "mtimeNsAtRead": 1792650608794025100,
+      "stableDuringRead": true,
+      "copiedToHandoff": false
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\plan_sources\\08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json",
+      "category": "authoritative_account_original",
+      "bytes": 3970,
+      "sha256": "08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c",
+      "mtimeNsAtRead": 1792639412143549600,
+      "stableDuringRead": true,
+      "copiedToHandoff": false
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\plan_sources\\0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json",
+      "category": "authoritative_account_original",
+      "bytes": 2461,
+      "sha256": "0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417",
+      "mtimeNsAtRead": 1792635215444339600,
+      "stableDuringRead": true,
+      "copiedToHandoff": false
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\plan_sources\\1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json",
+      "category": "authoritative_account_original",
+      "bytes": 4104,
+      "sha256": "1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41",
+      "mtimeNsAtRead": 1792649747258807600,
+      "stableDuringRead": true,
+      "copiedToHandoff": false
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\plan_sources\\46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json",
+      "category": "authoritative_account_original",
+      "bytes": 3651,
+      "sha256": "46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20",
+      "mtimeNsAtRead": 1792644054265246200,
+      "stableDuringRead": true,
+      "copiedToHandoff": false
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\plan_sources\\de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json",
+      "category": "authoritative_account_original",
+      "bytes": 2714,
+      "sha256": "de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e",
+      "mtimeNsAtRead": 1792607750165680700,
+      "stableDuringRead": true,
+      "copiedToHandoff": false
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\state.json",
+      "category": "authoritative_account_original",
+      "bytes": 33756,
+      "sha256": "0268499a54e90741e9d6d42eac892fe9cbaf83877480b925a38108f190966acc",
+      "mtimeNsAtRead": 1792650608800360300,
+      "stableDuringRead": true,
+      "copiedToHandoff": false
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\writer.lock",
+      "category": "authoritative_account_original",
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+      "mtimeNsAtRead": 1792607579974508100,
+      "stableDuringRead": true,
+      "copiedToHandoff": false
+    }
+  ]
+}

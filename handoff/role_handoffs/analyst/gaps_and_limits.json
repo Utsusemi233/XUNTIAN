@@ -1,0 +1,50 @@
+{
+  "file_reference_missing_count": 109,
+  "missing_files_index": "files.jsonl filter exists=false",
+  "media_reference_checks": {
+    "EXISTS_MD5_NOT_VERIFIED": 780,
+    "EXISTS_NO_EXPECTED_MD5": 23920,
+    "MD5_MISMATCH": 5510,
+    "MD5_MATCH": 18721,
+    "MISSING_FILE": 430
+  },
+  "media_counts_are_references_not_unique_messages": true,
+  "media_without_local_path_count": 173,
+  "large_files_not_fresh_hashed": 196,
+  "full_server_history_complete": false,
+  "local_corpus_only": 98913,
+  "static_views_not_full_media_complete": true,
+  "known_learning_limits": {
+    "static_container_views": 1545,
+    "full_animations_pending": 105,
+    "transcripts_text_read": 3,
+    "transcripts_total": 11,
+    "original_audio_listened": 0,
+    "old_sequence_slots_not_proven_server_missing": 286,
+    "H977_wrong_MD5_parent_seqs": [
+      34903,
+      34944,
+      34969,
+      34970,
+      34976
+    ]
+  },
+  "source_aliases_and_variants": "源文件清单.json保留35同字节别名、历史56正文变体；实际分母以SQLite canonical messages为准，不相加成全服务器。",
+  "archived_log_compressed_segment": "一个原始.jsonl.zst完整路径/字节数/哈希保留，当前Python无zstandard，未解压逐条索引，不安装新运行库。",
+  "current_chat_log": "持续增长，thread_links.json记录截止字节与前缀SHA；最终尾部应由总迁移方在停窗时复核。",
+  "price_limits": [
+    "银之杰全天240行HTTP响应仍远端，本地只保留31行切片",
+    "分钟单位/复权/时间标签定义未核，图时钟冲突和0量不删",
+    "所有涨跌比较是价格情景，不是账户收益"
+  ],
+  "blocked_sources": [
+    "8/23公众号正文站点安全策略阻断，禁止绕过",
+    "原始力量等视频未看，不能用标题当内容"
+  ],
+  "role_limits": [
+    "未上传XUNTIAN/耀世，云仓库URL未核",
+    "未创建三角色云聊天",
+    "实时账户、API健康、GPU执行状态本分支未核",
+    "本目录不包含其他角色全部源码/账本；共享依赖不等接管任务"
+  ]
+}

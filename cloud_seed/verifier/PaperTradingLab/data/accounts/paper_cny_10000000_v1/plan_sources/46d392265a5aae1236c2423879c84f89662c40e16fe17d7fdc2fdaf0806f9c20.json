@@ -1,0 +1,44 @@
+{
+  "id": "principal_20261022_p157_liya_acceptance_v1",
+  "classification": "FORWARD_PLAN",
+  "authorTrack": "PRINCIPAL",
+  "decisionSavedAt": "2026-10-22T12:39:53.563445+08:00",
+  "inputKnownAt": "2026-10-22T12:39:53.563445+08:00",
+  "text": "我在12:38冻结的独立判断基础上，决定以利亚德300296测试局部强者承接能否跨到下一交易日。已知最近实际行情仍为11:30午收6.20，此后未使用午后价格。上午5.91→6.08→6.20比英维克的弱位微修复更有主动性；昨日涨停和当日已上涨使本次属于强势接力试探，并非低估值、低位置或盈利反转。公司收入利润承压，AI与空间计算业务规模不足以直接解释全部市值预期。\n\n在唯一1000万元模拟账户，BUY16000股，限价6.25元，最大名义10万元加费。13:01或之后取得的一次合格新鲜双边报价，last在6.12—6.25含端点且卖一为正，才可提交；报价低于下界/越过上界/身份状态不合格则本次不提交、不等回区间、不追价改价。6.12/6.25来自当前愿承担承接回吐与愿付价边界，没有量化最优证明。有效至13:15，不复活上午绿的两计划。\n\n今日新买T+1不可卖，愿承担隔夜及不可按止损价退出风险。若成交，14:40评估强者相对承接与整体风险；下一交易日09:40优先根据可卖库存和实际报价形成精确退出/续持决定；13:15前剩余未成交取消释放，不能推迟到14:40再追。若下午回落损伤原假说，保留失败不改成长线故事。下一交易日14:40仍须明确选择，不让日内注意力试探无期限延长。\n\n当前引擎README只支持主板/科创，本计划不因此获得创业板执行资格。先由验证员检查；如需补接普通存续创业板，必须有官方规则与真实来源、隔离检查通过且新接单和完整bar均在修复完成以后，才能按本次精确计划执行，未就绪则不提交不倒填。根后续显式发出本计划进入执行的接续消息后才请求接单行情。\n\n这是负责人独立决定，已读JJ，非盲测；与P151旧新版评分及P155两组未来相对预期分开，旧冻结不改。不把J大洋买入或名字联想写为利亚德买入背书。",
+  "accountId": "paper_cny_10000000_v1",
+  "decisionScopeExpiresAt": "2026-10-22T13:15:00+08:00",
+  "inputMarketSourceTimeRange": [
+    "2026-10-22T10:54:00+08:00",
+    "2026-10-22T11:30:00+08:00"
+  ],
+  "inputReference": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\157_午后执行前推演与来源学习\\00_新增材料前独立判断.md",
+  "executionNotBefore": "2026-10-22T13:01:00+08:00",
+  "rootExecutionFollowUpRequired": true,
+  "preStageResearchCondition": {
+    "requiresFreshAcceptanceQuote": true,
+    "minimumLastInclusive": 6.12,
+    "maximumLastInclusive": 6.25,
+    "positiveAskRequired": true,
+    "ifNotMet": "DO_NOT_STAGE_NO_REPRICE",
+    "note": "one acceptance capture only after root follow-up and 13:01; current engine must actually support ordinary ChiNext with qualified evidence; no retrofill"
+  },
+  "reviewWindows": [
+    "2026-10-22T14:40:00+08:00",
+    "2026-10-23T09:40:00+08:00",
+    "2026-10-23T14:40:00+08:00"
+  ],
+  "maxNotionalCny": 100000,
+  "orders": [
+    {
+      "id": "p157_300296_buy_16000_limit625_v1",
+      "planId": "principal_20261022_p157_liya_acceptance_v1",
+      "symbol": "300296.XSHE",
+      "side": "BUY",
+      "quantity": 16000,
+      "limitPrice": 6.25,
+      "signalPrice": 6.2,
+      "expiresAt": "2026-10-22T13:15:00+08:00",
+      "latencySeconds": 1
+    }
+  ]
+}

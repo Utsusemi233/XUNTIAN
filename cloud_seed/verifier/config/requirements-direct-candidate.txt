@@ -1,0 +1,4 @@
+# Candidate direct dependencies only; Linux installation/build/lock NOT tested.
+# Existing Windows versions; resolve transitives in an isolated destination environment.
+rqalpha==6.4.2
+pypdf==6.10.0

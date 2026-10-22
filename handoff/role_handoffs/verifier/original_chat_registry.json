@@ -1,0 +1,127 @@
+{
+  "capturedAt": "2026-10-22T15:46:37.466828+08:00",
+  "verifiedVisibleRoleThreads": [
+    {
+      "threadId": "01a15f8b-b0d9-7b70-a3b8-9844f42e2d53",
+      "title": "千万投资实操验证员",
+      "role": "verifier",
+      "hostId": "local",
+      "path": "C:\\Users\\17835\\.codex\\sessions\\2026\\10\\22\\rollout-2026-10-22T01-39-12-01a15f8b-b0d9-7b70-a3b8-9844f42e2d53.jsonl",
+      "category": "original_chat_append_only",
+      "bytes": 13462831,
+      "sha256": "035aeeab275c6579b950023d573fb78745f8277e6fae9e4e689b53983dec463a",
+      "mtimeNsAtRead": 1792655197027254600,
+      "stableDuringRead": true,
+      "copiedToHandoff": false
+    },
+    {
+      "threadId": "01a1548d-9822-7e01-8860-c56df3551eb1",
+      "title": "第一任指挥官",
+      "role": "commander",
+      "hostId": "local",
+      "path": "C:\\Users\\17835\\.codex\\sessions\\2026\\10\\19\\rollout-2026-10-19T22-25-28-01a1548d-9822-7e01-8860-c56df3551eb1.jsonl",
+      "category": "original_chat_append_only",
+      "bytes": 518271466,
+      "sha256": "5ecc7f5b1478c5604524c22f5920a57c93f5a9d25a048b78973c8206e858e55e",
+      "mtimeNsAtRead": 1792655183444706600,
+      "stableDuringRead": true,
+      "copiedToHandoff": false
+    },
+    {
+      "threadId": "01a15c73-f03f-7533-a046-1164fe65b28e",
+      "title": "预期研究分析员接续",
+      "role": "research_peer",
+      "hostId": "local",
+      "path": "C:\\Users\\17835\\.codex\\sessions\\2026\\10\\21\\rollout-2026-10-21T11-14-24-01a15c73-f03f-7533-a046-1164fe65b28e.jsonl",
+      "category": "original_chat_append_only",
+      "bytes": 242619660,
+      "sha256": "304d2784124ef1e7e1f8a83edf08d5563f65ea8ae02f0e1829f67b49b8e3160e",
+      "mtimeNsAtRead": 1792655097028378100,
+      "stableDuringRead": true,
+      "copiedToHandoff": false
+    }
+  ],
+  "otherProjectPeerVisible": {
+    "threadId": "01a16160-18ee-7000-82c1-2ca550a3c732",
+    "title": "寻找微信接入与群聊读取方案",
+    "relation": "same project peer, not this verifier's child"
+  },
+  "migrationSetupThreadVisible": {
+    "threadId": "01a1627d-7020-7694-8a71-eea1f6e1e097",
+    "title": "设置 XUNTIAN",
+    "hostId": "durable",
+    "relation": "visible setup chat; not verified destination identity binding"
+  },
+  "ownRuntimeActualSpawnCallsFound": [],
+  "ownRuntimeMessageTargets": [
+    {
+      "sourceLine": 196,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    },
+    {
+      "sourceLine": 526,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    },
+    {
+      "sourceLine": 715,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    },
+    {
+      "sourceLine": 980,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    },
+    {
+      "sourceLine": 1164,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    },
+    {
+      "sourceLine": 1262,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    },
+    {
+      "sourceLine": 1340,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    },
+    {
+      "sourceLine": 1508,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    },
+    {
+      "sourceLine": 1578,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    },
+    {
+      "sourceLine": 1753,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    },
+    {
+      "sourceLine": 1811,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    },
+    {
+      "sourceLine": 2040,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    },
+    {
+      "sourceLine": 2103,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    },
+    {
+      "sourceLine": 2196,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    },
+    {
+      "sourceLine": 2352,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    },
+    {
+      "sourceLine": 2546,
+      "targetThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1"
+    }
+  ],
+  "subagentConclusion": "no spawn_agent/create_thread/fork_thread call observed as a direct tool call in this verifier original runtime; commander-level children not exhaustively audited",
+  "originalChatContentsCopied": false,
+  "credentialPolicy": "locations and captured byte hashes only; do not commit raw runtime transcripts without separate secret review",
+  "destinationIndependentIdentityValidated": false,
+  "destinationHost": "耀世汐绪 (remote-control:env_e_6ad5f27da5ec832d8a06509bf37636d6); target availability/runtime not probed by this role"
+}

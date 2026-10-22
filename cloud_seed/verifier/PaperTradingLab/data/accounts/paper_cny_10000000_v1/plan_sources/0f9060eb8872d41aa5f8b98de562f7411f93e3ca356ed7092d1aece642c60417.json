@@ -1,0 +1,40 @@
+{
+  "id": "principal_20261022_p150_robot_probe_v1",
+  "classification": "FORWARD_PLAN",
+  "authorTrack": "PRINCIPAL",
+  "decisionSavedAt": "2026-10-22T10:12:26.973055+08:00",
+  "inputKnownAt": "2026-10-22T10:12:26.973055+08:00",
+  "text": "10:02源钟新事实后，亨通回落至51且低于今开，取消当前对其承接的积极排序；两光更早连续走弱。机器人三个候选当前仍相对今开为正，鸣志报价强但卖一0，选择仍有双边报价的绿的谐波小额试探。不是基本面盈利兑现判断，是弱市中注意力切换可能延续到下一交易日的有限假说。绿的已从高点回落约2.3%，这是真实风险；若接单前新鲜报价仍在264至267之间且有效卖一为正，才提交400股267元限价意图。超出区间不提交、不追价、不改本计划。最多约10.68万元加费用，占1000万模拟本金约1.07%，不映射真人资金。今日新买T+1不可卖，接受隔夜跳空风险；14:40先复核方向，不能假造今日止损。若实际成交，下一交易日既有09:40节点复核，价格持续低于264或机器人同伴转弱则优先提出退出精确新计划；以上是观察条件，不自动生成卖单。未来完整分钟和源证据才可估算成交，10:02价格不作成交价。",
+  "accountId": "paper_cny_10000000_v1",
+  "decisionScopeExpiresAt": "2026-10-22T10:35:00+08:00",
+  "inputMarketSourceTimeRange": [
+    "2026-10-22T09:39:49+08:00",
+    "2026-10-22T10:02:49+08:00"
+  ],
+  "inputReference": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\150_0940市场复核与新模拟计划\\计划前新时点核价\\一页新时点核价.md",
+  "preStageResearchCondition": {
+    "requiresFreshAcceptanceQuote": true,
+    "minimumLastInclusive": 264.0,
+    "maximumLastInclusive": 267.0,
+    "positiveAskRequired": true,
+    "ifNotMet": "DO_NOT_STAGE_NO_REPRICE",
+    "note": "research decision; does not bypass engine source, market or execution constraints"
+  },
+  "reviewWindows": [
+    "2026-10-22T14:40:00+08:00"
+  ],
+  "maxNotionalCny": 106800,
+  "orders": [
+    {
+      "id": "p150_688017_buy_400_limit267_v1",
+      "planId": "principal_20261022_p150_robot_probe_v1",
+      "symbol": "688017.XSHG",
+      "side": "BUY",
+      "quantity": 400,
+      "limitPrice": 267.0,
+      "signalPrice": 266.11,
+      "expiresAt": "2026-10-22T10:35:00+08:00",
+      "latencySeconds": 1
+    }
+  ]
+}

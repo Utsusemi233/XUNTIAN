@@ -1,0 +1,62 @@
+{
+  "id": "principal_20261022_preopen_p126_v1",
+  "classification": "FORWARD_PLAN",
+  "authorTrack": "PRINCIPAL",
+  "decisionSavedAt": "2026-10-22T02:31:16.344667+08:00",
+  "inputKnownAt": "2026-10-22T02:31:16.344667+08:00",
+  "text": "10/22盘前计划：主想法为弱广度中的选择性修复，线缆先研究亨通恢复能否续上并与长飞昨日强势比较；传媒/IT及养殖/名字传播是竞争方向。09:40原复核窗取得当时信息后再决定是否新进入，14:40复核方向与已有风险。首轮每对象预算上限20万元，最多两个、合计不超过40万元，具体量价需当时另冻不可变计划。当前尚无满足条件的可执行订单，本文件orders为空，只冻结真实盘前选择。不能把text中的未来条件自动翻译为订单，也不能用已有历史价格补成交。T+1新买最早次日退出，未成交和缺数据须分别记录。",
+  "independentReference": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\126_盘前表达与执行计划\\独立_盘前判断.md",
+  "jjReference": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\126_盘前表达与执行计划\\JJ_盘前判断.md",
+  "researchReference": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\126_盘前表达与执行计划\\本轮研究.md",
+  "accountId": "paper_cny_10000000_v1",
+  "reviewWindows": [
+    "2026-10-22T09:40:00+08:00",
+    "2026-10-22T14:40:00+08:00"
+  ],
+  "decisionScopeExpiresAt": "2026-10-22T14:40:00+08:00",
+  "researchCandidates": [
+    {
+      "symbol": "600487.XSHG",
+      "name": "亨通光电",
+      "role": "近期恢复与光通信利润，优先再研究"
+    },
+    {
+      "symbol": "601869.XSHG",
+      "name": "长飞光纤",
+      "role": "昨日强势的持续性比较"
+    },
+    {
+      "symbol": "600522.XSHG",
+      "name": "中天科技",
+      "role": "同行结构与价格对照"
+    },
+    {
+      "symbol": "603721.XSHG",
+      "name": "中广天择",
+      "role": "传媒/AI语料标签，次日接力比较"
+    },
+    {
+      "symbol": "601999.XSHG",
+      "name": "出版传媒",
+      "role": "传媒早板与可参与成本比较"
+    },
+    {
+      "symbol": "001201.XSHE",
+      "name": "东瑞股份",
+      "role": "养殖自身驱动候选"
+    },
+    {
+      "symbol": "002696.XSHE",
+      "name": "百洋股份",
+      "role": "水产饲料与名字传播混合"
+    },
+    {
+      "symbol": "002086.XSHE",
+      "name": "东方海洋",
+      "role": "诊断/养殖与名字传播混合"
+    }
+  ],
+  "initialResearchBudgetPerPositionCny": 200000,
+  "initialMaxNewPositions": 2,
+  "orders": []
+}

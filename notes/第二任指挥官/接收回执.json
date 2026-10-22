@@ -1,0 +1,2100 @@
+{
+  "schema_version": 2,
+  "recorded_at": "2026-10-22T16:24:22+08:00",
+  "timezone": "Asia/Singapore",
+  "project": "巡天金融研究所",
+  "role": "第二任指挥官",
+  "current_chat": {
+    "id": "01a162a7-0bd3-7464-ae08-d45668ad7081",
+    "status": "已确认",
+    "evidence": "Owner本轮明确转告应用侧已确认；非由目录名推断"
+  },
+  "related_cloud_chats": {
+    "analyst": "01a162a8-4639-71c8-89cf-752db790608b",
+    "verifier": "01a162a9-2079-713e-b2dd-f34e1461d099",
+    "evidence": "Owner本轮指定；本聊天不代其签收"
+  },
+  "acceptance_state": "第二批实物字节接收通过；岗位独立验收、全量迁移和私有供数未完成",
+  "initial_batch_receipt_snapshot": {
+    "schema_version": 1,
+    "recorded_at": "2026-10-22T16:12:36+08:00",
+    "timezone": "Asia/Singapore",
+    "project": "巡天金融研究所",
+    "role": "第二任指挥官",
+    "scope": "Owner授权的单一有限批：身份/环境/仓库/入口核查与本地接收记录",
+    "acceptance_state": "协调职责已认领；仅入口接收，全量原件未接收，迁移未完成",
+    "current_chat": {
+      "id": null,
+      "status": "无法取得",
+      "reason": "当前上下文及可用工具未提供当前聊天权威ID；未使用目录名或环境ID推断",
+      "independent_successor_chat": "按Owner当前明确指定；内部聊天ID尚无法技术核验"
+    },
+    "predecessor": {
+      "chat_id": "01a1548d-9822-7e01-8860-c56df3551eb1",
+      "environment": "local",
+      "provenance": "Owner指令与handoff/迁移状态.md"
+    },
+    "environment": {
+      "selected_environment_id": "ccarenv_b64_Y2NhcmVudl9kOWMwMTFhYjNmNzg4MTkxOWQwNjhiMGJjN2JiNTg4ZA",
+      "hostname": "64639299ed31",
+      "os": "Linux",
+      "distribution": "Debian GNU/Linux 13 (trixie)",
+      "kernel": "6.18.55",
+      "architecture": "x86_64",
+      "repo_root": "/workspace/XUNTIAN",
+      "disk_available_bytes_at_recording": 32034451456,
+      "disk_total_bytes": 33770192896,
+      "windows_yaoshi_is_separate": true,
+      "network": {
+        "vpn_configured": false,
+        "policy_mode": "restricted",
+        "environment_status_connectivity": "connected",
+        "environment_status_observed_phase": "running",
+        "environment_status_observations_current": true,
+        "environment_status_network_policy_state": "unknown",
+        "git_fetch_observed_result": "成功；不据此推断其余网络端点可用"
+      }
+    },
+    "repository": {
+      "full_name": "Utsusemi233/XUNTIAN",
+      "visibility": "private",
+      "visibility_evidence": "本轮GitHub get_repo连接器实读",
+      "origin": "https://github.com/Utsusemi233/XUNTIAN.git",
+      "default_branch": "main",
+      "initial_head": "1177c0265916af7b55690562190a14d79cf18eba",
+      "initial_branch": "work",
+      "initial_worktree_clean": true,
+      "fetch_command": "git fetch origin main",
+      "fetch_success": true,
+      "head_commit": "1b5c3e2819277c76cbdb3147e0a030a77ee026b2",
+      "fetched_origin_main": "1b5c3e2819277c76cbdb3147e0a030a77ee026b2",
+      "checkout_state": "detached HEAD",
+      "work_branch_unchanged": true,
+      "tracked_file_count": 8,
+      "clean_before_notes": true
+    },
+    "read_order": [
+      "AGENTS.md",
+      "handoff/迁移状态.md",
+      "查找本角色既有笔记：notes/不存在",
+      "roles/第二任指挥官.md",
+      "handoff/验收与删除条件.md",
+      "README.md",
+      ".gitignore"
+    ],
+    "prior_work_notes": {
+      "found": false,
+      "observation": "写入前notes/不存在",
+      "compressed_context_used_as_evidence": false,
+      "future_order": "先handoff状态与本工作笔记，再新原件，后压缩上下文"
+    },
+    "actually_read_repository_files": [
+      {
+        "path": "AGENTS.md",
+        "absolute_path": "/workspace/XUNTIAN/AGENTS.md",
+        "bytes": 1868,
+        "sha256": "eb867c6ac3954ce6dfe0b8c35140aa742e5f67285fd84bf0d340e156605d22d1",
+        "git_blob_sha1": "070757068907157768ff602c8c4ad7b2dc4715b3",
+        "matches_HEAD": true,
+        "read_scope": "完整文件；本轮已实际读取正文"
+      },
+      {
+        "path": "handoff/迁移状态.md",
+        "absolute_path": "/workspace/XUNTIAN/handoff/迁移状态.md",
+        "bytes": 3334,
+        "sha256": "482e43e1f35f78765f814e5fce3337de71b5a2b1592e1b8cb2f4bdcfd62e87a1",
+        "git_blob_sha1": "2f946dd3430d79e810163b93eae28cf31f47385b",
+        "matches_HEAD": true,
+        "read_scope": "完整文件；本轮已实际读取正文"
+      },
+      {
+        "path": "handoff/验收与删除条件.md",
+        "absolute_path": "/workspace/XUNTIAN/handoff/验收与删除条件.md",
+        "bytes": 1551,
+        "sha256": "c555ed21b1285450b534b7a7c81289306d6a2bb4967832409fd9a904b4080c1a",
+        "git_blob_sha1": "92da522ebe2af78fa60ad057c606e763af130f52",
+        "matches_HEAD": true,
+        "read_scope": "完整文件；本轮已实际读取正文"
+      },
+      {
+        "path": "roles/第二任指挥官.md",
+        "absolute_path": "/workspace/XUNTIAN/roles/第二任指挥官.md",
+        "bytes": 941,
+        "sha256": "fcaa69c1aa1551f3d1f7a085cef45d056814c8c126465d0395354d9d5c9c8975",
+        "git_blob_sha1": "ad0e2bb1e9259b576484d982b339dbb66d1163a8",
+        "matches_HEAD": true,
+        "read_scope": "完整文件；本轮已实际读取正文"
+      },
+      {
+        "path": "README.md",
+        "absolute_path": "/workspace/XUNTIAN/README.md",
+        "bytes": 1301,
+        "sha256": "c8f7f442708f9fcc6bad796db63ccdf00639007e35abb49e482a6a32b9c55918",
+        "git_blob_sha1": "bf27f702e65551311f8b7a37723f35e21aa4e2b2",
+        "matches_HEAD": true,
+        "read_scope": "完整文件；本轮已实际读取正文"
+      },
+      {
+        "path": ".gitignore",
+        "absolute_path": "/workspace/XUNTIAN/.gitignore",
+        "bytes": 192,
+        "sha256": "05331777798958d929889538e67c2a36915cf3539a5883344d0f91b454976a6e",
+        "git_blob_sha1": "4fe1449c53fd26604b1c6300e7b9a808b1666d9b",
+        "matches_HEAD": true,
+        "read_scope": "完整文件；本轮已实际读取正文"
+      }
+    ],
+    "actually_read_environment_files": [
+      {
+        "path": "/etc/os-release",
+        "bytes": 286,
+        "sha256": "14c430da04c2d571793fc68a8f5e17fce3d7a746e316c3f23192590861b18bd7",
+        "read_scope": "完整文件；本轮已实际读取正文"
+      },
+      {
+        "path": "/etc/codex/network-policy.json",
+        "bytes": 7994,
+        "sha256": "30f2ede0cbbeec2304389d374bab11bf356191d6899a460ad332815774b844e2",
+        "read_scope": "完整文件；本轮已实际读取正文"
+      }
+    ],
+    "primary_original_storage": {
+      "designated_windows_path": "E:/XUNTIAN",
+      "designation_provenance": "Owner当前指令与handoff/迁移状态.md",
+      "actually_read_paths": [],
+      "actual_read_root": null,
+      "actual_access_status": "未提供当前Linux可读入口；本轮未实际访问耀世原件",
+      "cloud_mount_or_endpoint": null,
+      "over_30GB_kept_on_yaoshi": true,
+      "full_originals_received": false,
+      "originals_downloaded_this_batch": false
+    },
+    "missing_materials": [
+      {
+        "id": "M01",
+        "material": "第一任指挥官完整持续工作笔记、完整负责人交接及索引",
+        "state": "当前检出的8个受跟踪文件中未提供",
+        "need": "保持原件与截止，提供来源、目标位置、大小、SHA256和可读入口"
+      },
+      {
+        "id": "M02",
+        "material": "原用户原话、助手回复、完整聊天/子智能体JSONL与父子身份关系、投影及活跃最终增量",
+        "state": "仅收到迁移状态中的统计；未取得原件或逐文件清单",
+        "need": "分清348原始JSONL和23条缺失rollout；保留缺失及1713投影项身份，不以投影替代原rollout"
+      },
+      {
+        "id": "M03",
+        "material": "初始聊天ZIP及耀世验收证据",
+        "state": "入口报告1854614386字节、仍在笔记本；本环境未读取ZIP",
+        "need": "目标端实际路径、读回SHA256与原件截止；入口所载SHA不是本轮实测"
+      },
+      {
+        "id": "M04",
+        "material": "源E:/Xuntian、D:/17835/Documents/证券比赛及C盘QQ安装/导出等全量原件",
+        "state": "当前Git未包含全量；第一轮规模和失败数字仅来自入口",
+        "need": "最终长路径清单、7773首轮异常复核、1083目录链接及实体覆盖、逐文件大小/SHA256、图片/音频/实验/代码/模型/供应商输入/配置版本锁；敏感原件仅私有存储"
+      },
+      {
+        "id": "M05",
+        "material": "预期研究分析员、实操验证员、耀世技术员的完整岗位交接和关键原件",
+        "state": "本轮未读取完整岗位原件；入口报告18份验证员交接完成、1348原件/203408780字节待复制及技术原件10.45GB",
+        "need": "各角色独立聊天实际读取的回执与SHA；H977/H978边界保留；不新建重复角色或派发研究"
+      },
+      {
+        "id": "M06",
+        "material": "耀世E:/XUNTIAN逐批目标清单、源目标映射、复制/读回回执及云端私有只读供数入口",
+        "state": "仅有Windows目标路径；未提供本Linux可读的挂载或服务端点；目标原件实读路径为null",
+        "need": "第一任协调已授权传输与可读入口，随后在独立有限批测试实际读取；本轮未验证跨机传输或目标原件存在"
+      },
+      {
+        "id": "M07",
+        "material": "活跃Codex与QQ/微信一致快照、最终增量、来源身份/群/账户、连续游标和单写入方证据",
+        "state": "入口/验收条件列为待验；本轮未运行登录、采集或行情",
+        "need": "由原协调链提供已有证据；真实采集验收与恢复另批处理"
+      },
+      {
+        "id": "M08",
+        "material": "Linux岗位依赖与只读可用性证据、旧分钟数据契约、唯一模拟账户冻结原件及历史链",
+        "state": "未提供完整依赖/数据/账本原件；本轮未验Linux运行能力或账户事件链",
+        "need": "保留paper_cny_10000000_v1单一账户、冻结/错误/未验证项；仅接收已有P162/P163证据，不重跑"
+      }
+    ],
+    "cannot_yet_independently_complete": [
+      "全历史与原用户上下文复核",
+      "耀世原件逐文件目标读回/完整性及链接覆盖验收",
+      "云至耀世私有供数可用性验收",
+      "QQ/微信来源身份、连续游标、单写入方和真实增量验收",
+      "Linux岗位依赖及分钟数据契约只读验收",
+      "唯一模拟账户原账本与冻结链复核",
+      "任何完整接管声明或源删除候选评估"
+    ],
+    "retained_entry_claims_not_reverified": {
+      "source_record_cutoff": "2026-10-22T16:00:00+08:00",
+      "original_jsonl_files": 348,
+      "original_jsonl_bytes": 2832034952,
+      "missing_rollout_paths": 23,
+      "projection_items_for_missing_rollouts": 1713,
+      "chat_zip_bytes": 1854614386,
+      "chat_zip_sha256_reported": "39F37E043643C585EE5F8C90FB0665E3DD98A99E6AC8F2EE1F69B7814AA277B9",
+      "source_E_files_initial": 3273582,
+      "source_E_bytes_initial": 324674081150,
+      "source_D_files_initial": 91030,
+      "source_D_bytes_initial": 20120167635,
+      "initial_FileNotFoundError_count": 7773,
+      "unexpanded_directory_links": 1083,
+      "validation_role_handoff_documents_reported_complete": 18,
+      "validation_original_files_pending": 1348,
+      "validation_original_bytes_pending": 203408780,
+      "technical_originals_reported_GB": 10.45,
+      "P162": "已完成；禁止重跑",
+      "P163": "已完成；禁止重跑",
+      "analyst_boundary": "H977；H978未派",
+      "paper_account_id": "paper_cny_10000000_v1",
+      "paper_events_reported": 13,
+      "paper_tip_reported": "8728ac3e30f55ff9d8c79b239053ac5370c328f7168c14f5b26d603159b75c88",
+      "not_target_evidence": true
+    },
+    "paused": {
+      "learning": true,
+      "market_data": true,
+      "prediction": true,
+      "simulated_execution": true
+    },
+    "actions_not_taken": {
+      "stage": false,
+      "commit": false,
+      "push": false,
+      "modify_other_role_files": false,
+      "create_duplicate_roles": false,
+      "spawn_agents": false,
+      "rerun_P162_P163": false,
+      "reset_or_replay_simulation": false,
+      "restart_collection_or_research": false,
+      "delete_sources": false,
+      "recommend_source_deletion": false,
+      "claim_full_history_takeover": false
+    },
+    "locally_saved_outputs": [
+      {
+        "path": "/workspace/XUNTIAN/notes/第二任指挥官/开发.md",
+        "relative_path": "notes/第二任指挥官/开发.md",
+        "bytes": 8528,
+        "sha256": "d8ac9ad5c409c0f1947c969496923cf00a99fe53f13a216f42d0f150f3df0946"
+      },
+      {
+        "path": "/workspace/XUNTIAN/notes/第二任指挥官/接收回执.json",
+        "relative_path": "notes/第二任指挥官/接收回执.json",
+        "self_hash": "不内嵌自身hash；写后另行打印校验"
+      }
+    ],
+    "handoff_visibility": "两文件仅在当前工作区，未commit/push；其他聊天或机器需访问同一工作区或由Owner显式传递，不能声称已送达第一任",
+    "next_exact_step": "下一批先读本笔记与回执，再接收第一任追加的完整负责人笔记、原件/逐文件清单和耀世私有只读入口；按实际新增材料记录SHA与缺失，保持暂停，不重复P162/P163，不并发覆盖main"
+  },
+  "environment_evidence": {
+    "source": "沿用上批实测；本批未重复host/OS/repo身份调查",
+    "environment": {
+      "selected_environment_id": "ccarenv_b64_Y2NhcmVudl9kOWMwMTFhYjNmNzg4MTkxOWQwNjhiMGJjN2JiNTg4ZA",
+      "hostname": "64639299ed31",
+      "os": "Linux",
+      "distribution": "Debian GNU/Linux 13 (trixie)",
+      "kernel": "6.18.55",
+      "architecture": "x86_64",
+      "repo_root": "/workspace/XUNTIAN",
+      "disk_available_bytes_at_recording": 32034451456,
+      "disk_total_bytes": 33770192896,
+      "windows_yaoshi_is_separate": true,
+      "network": {
+        "vpn_configured": false,
+        "policy_mode": "restricted",
+        "environment_status_connectivity": "connected",
+        "environment_status_observed_phase": "running",
+        "environment_status_observations_current": true,
+        "environment_status_network_policy_state": "unknown",
+        "git_fetch_observed_result": "成功；不据此推断其余网络端点可用"
+      }
+    }
+  },
+  "instruction_precedence": {
+    "owner_current_request_authoritative": true,
+    "historical_AGENTS_path": "handoff/original-workspace/AGENTS.md",
+    "historical_AGENTS_applied_as_current_instructions": false,
+    "current_root_AGENTS_unchanged": true,
+    "archive_scripts_executed": false,
+    "source_windows_paths_or_hashes_rewritten": false
+  },
+  "batch_2": {
+    "recorded_at": "2026-10-22T16:24:22+08:00",
+    "scope": "下载、核SHA、安全解压、两manifest逐项核验、原字节入Git及正常push；不执行验证员验账",
+    "package": {
+      "archive_path": "/workspace/attachments/9e6c3c21-d522-4fe2-bcec-bba5ce947822/cloud-handoffs-and-verifier-seed.zip",
+      "archive_bytes": 4252873,
+      "archive_sha256": "761271cc5fef4753fd0de41a4a227e96ad44e283ad3c73233ff746caa03792fb",
+      "staging_root": "/workspace/work/cloud-delivery-761271cc5fef",
+      "zip_entry_count": 117,
+      "file_count": 96,
+      "file_bytes": 51228907,
+      "zip_crc_checked_during_full_read": true
+    },
+    "file_verification": {
+      "archive_file_count": 96,
+      "archive_uncompressed_bytes": 51228907,
+      "delivery_manifest_entries": 48,
+      "analyst_handoff_files": 29,
+      "verifier_handoff_files": 18,
+      "historical_workspace_AGENTS_files": 1,
+      "verifier_seed_entries": 45,
+      "verifier_seed_bytes": 575483,
+      "manifest_field_checks": 256,
+      "repository_file_list_exact_match": true,
+      "seed_attributes_bytes_preserved": true,
+      "nested_analyst_checksums": 28,
+      "nested_verifier_checksums": 17,
+      "seed_immutable_files": 41,
+      "seed_copied_originals": 32,
+      "package_linuxValidated": false,
+      "ledger_semantic_audit_performed": false,
+      "archive_code_executed": false,
+      "files": [
+        {
+          "path": "cloud_seed/verifier/.gitattributes",
+          "bytes": 90,
+          "sha256": "5555268e34650a71eb74d8dbefa33c4f55a80b1b82d925f125a6e2dd9fac56bd",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/.gitattributes",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "4c86267047f2687b0e6591dff8dacd246398a1c7",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/.gitignore",
+          "bytes": 189,
+          "sha256": "5239c163c66ffebb3a7843ae70e63ade46077e80a74994fd2786bcec9425cd93",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/.gitignore",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "1ae3ef735b7310d4466c6b76642f32130c699958",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/journal.jsonl",
+          "bytes": 194740,
+          "sha256": "e4f46bae027b5783a5f9c40bcdf2df3be0cc52bbebabddf93708f382c16fe880",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/journal.jsonl",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "84102fca1e9654c5c6fd9a44631f41afb316ba13",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json",
+          "bytes": 3970,
+          "sha256": "08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "95e20672d39c10da54444916028c7926ee102408",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json",
+          "bytes": 2461,
+          "sha256": "0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "11f280679ee97f69cdcf07eb43f25392591675a0",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json",
+          "bytes": 4104,
+          "sha256": "1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "989567e6e78ea065691f1e599a6766067d11ad2d",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json",
+          "bytes": 3651,
+          "sha256": "46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "2a18cf1a2d0ef619d1f5278cb925b522d9987495",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json",
+          "bytes": 2714,
+          "sha256": "de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "2e2b4fb8ad88d70435932f97a766fea15b1a45b2",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/state.json",
+          "bytes": 33756,
+          "sha256": "0268499a54e90741e9d6d42eac892fe9cbaf83877480b925a38108f190966acc",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/state.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "94eb64f1c06461c89d941adc1f9325ac0a935e20",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/writer.lock",
+          "bytes": 1,
+          "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/data/accounts/paper_cny_10000000_v1/writer.lock",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "0519ecba6ea913e21689ec692e81e9e4973fbf73",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/__init__.py",
+          "bytes": 92,
+          "sha256": "fa9b4c024f65b855c6691228772cdef2fe2bea21b8f982632b8039cecce516c6",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/__init__.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "54352ed18a06f33b780deedc21236dc01e8c36bb",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/adapter.py",
+          "bytes": 4332,
+          "sha256": "674922d535284ddcefa14979830c02df84282b364f4ba15043bd3964a02e9693",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/adapter.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "07abe2fdad51fe978703d61528528b6a3f5150c0",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/capture.py",
+          "bytes": 3812,
+          "sha256": "23b593dde1d09472a5c4c56d8d46e11034e66550aa5b7b2edfc9e8470ad7abb4",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/capture.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "c4aa4265ad209385137c9518386fa2e412b263a7",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/cli.py",
+          "bytes": 9620,
+          "sha256": "4fcf025612a8698a2bb45e6960d9c8d31e36ed358d8a6c887de8b6a8dcd986ec",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/cli.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "fd56fb19d8144d0ddb6ffb94077d25968f73fad7",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/forward.py",
+          "bytes": 25259,
+          "sha256": "c5e55664192e14fcadb70eb04c76665d61310b0d39b0327d9961eb386db7fd99",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/forward.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "b826a3b4aa07d62f5e47c6cfb831b0a285c9822c",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/listing_evidence.py",
+          "bytes": 12321,
+          "sha256": "57aeadfa4fabee6d86f188ef935852a19c3e20cfcd4e86c317c52f952895b03e",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/listing_evidence.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "2471612e1dcbfff3439c89856c52f3d227d304ac",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/market_rules.py",
+          "bytes": 2440,
+          "sha256": "372e9a249e01d2be89dcb5c2036f390b77a65b3f008c610af79067de5456c137",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/market_rules.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "42bc3a112948873b04d4504b7f634f10e384234d",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/native.py",
+          "bytes": 6089,
+          "sha256": "1c7e70be4285a3392aadbd20fca917fc7dbe9931555a36370a6ca979bfe5b26a",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/native.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "7d48d43022aa3e8a14ff42572fb630cc252e474b",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/replay.py",
+          "bytes": 33727,
+          "sha256": "192809f7a123b959bc37dcc34b452202ceb6cd341fe422feeac0e6b999baa063",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/replay.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "a67c3bf08616a8bd73c8adacf442063cb8bc2e83",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/source_contracts.py",
+          "bytes": 6873,
+          "sha256": "34bd5ab86cc899d40a22edcd9f34bc7bc2b7f7e33b99e552f88487a064cf1416",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/source_contracts.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "194c0a08e2ff1f971e7d5d719df7481113a30ace",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/source_evidence.py",
+          "bytes": 7255,
+          "sha256": "d43c8ad00d84a99cfac1f843255c9b6172b34db26b036cd92af65442630b1496",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/source_evidence.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "592af03a517e4694b7a75d34bb5ebde04689ce98",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/storage.py",
+          "bytes": 14743,
+          "sha256": "d363a89ec473147d116b33b568de1467c218725a80b8b4a87ebba861481cc034",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/src/paperlab/storage.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "a24aa9c3ac6d992e8e7e99290aba1d812b2c67a4",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/tests/test_chinext.py",
+          "bytes": 9791,
+          "sha256": "0116f09d9c4a256b1c82f3f285ee6dff630b3b93d46d3e2fc9d50f70f83afad3",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/tests/test_chinext.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "a64d01fc06361aae0db4509a767b3dd8c051210f",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/tests/test_contract_v2.py",
+          "bytes": 7467,
+          "sha256": "4cc3af1c0c7ce285dc59077bd1095967c68b12978f50e3c76a7b175ea435a798",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/tests/test_contract_v2.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "f5d29eb84db8bbd4d8f26281249745dff3eeff45",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/tests/test_forward.py",
+          "bytes": 11499,
+          "sha256": "fb0058741c0e8c7a80e1ae6378911cb335de605e94c46412084eb66794a0aee0",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/tests/test_forward.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "7a7a6f4e4f5a275af80df24ab6b6c3cfffcaca1b",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/tests/test_lab.py",
+          "bytes": 18012,
+          "sha256": "a4bc81422dab7eb50fdc38050efb086d52c6558d7fa55c2975050a548daeb7e1",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/tests/test_lab.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "99d3d0801e78cfec9a31a541b5735a8d01246349",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/tests/test_listing_evidence.py",
+          "bytes": 7965,
+          "sha256": "8a30030f4263beb3ffc9699edd9855091732520d7fbe76476727dcc2a06e3a22",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/tests/test_listing_evidence.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "54bf0da3a9c9836715fc44820f60991663557535",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/tests/test_listing_table.py",
+          "bytes": 5592,
+          "sha256": "3944dbd0b1abb796e96ec91ee7683c1f79d2971594954cfddbc740892154a299",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/tests/test_listing_table.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "2eacb3c2aae723aca6bb4acb6a307a1f8978cbe8",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/tests/test_resume.py",
+          "bytes": 7600,
+          "sha256": "96c28ea94d2347678aa4a34fadc657544f9ad813e1bb15ff1b1db320a70b3d4a",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/tests/test_resume.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "69f56d4c936f6d7f8a38721b3ca627119cf61e12",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/PaperTradingLab/tests/test_star.py",
+          "bytes": 13474,
+          "sha256": "18fbdaaa1091da93d7cf820ef18a6ef68ec282d70daf908eceabfe51bc6e46d8",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/PaperTradingLab/tests/test_star.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "e47cdb8dcd258eb0f6aac11d1924190914bcd499",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/README.md",
+          "bytes": 6136,
+          "sha256": "d9237e14ca0f22a5471e17e352769d3638c6b0874b86834753b2b9d065721b53",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/README.md",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "1e642bfca6d3140c3bd6c462aba0a3d77e29979c",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/acceptance_receipt.json",
+          "bytes": 1851,
+          "sha256": "9b3b5e7b9d529502968da8c0145eabd96155eda15cb3c7a0736cd116482fdea7",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/acceptance_receipt.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "0cc32c44e75537a127476e49dd04aa7a01a4291c",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/adaptation/windows_paths.py",
+          "bytes": 2208,
+          "sha256": "2188dd7a92834ef08aa6dc489e60e209648b70572acbe5031b3413cfde37b450",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/adaptation/windows_paths.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "ae063bdafdc5e0033418c306002705bf1fb3f17c",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/baseline/account_and_formal_freezes.json",
+          "bytes": 13682,
+          "sha256": "a081f08bc4a9f4ed4461eb658a8a578b4d07f39675929ff5d322b627dbe62a8f",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/baseline/account_and_formal_freezes.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "b46a91a2d418012a11250e00eb978625ed19db61",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/config/requirements-direct-candidate.txt",
+          "bytes": 202,
+          "sha256": "169da0db1c912a72378764096357d4f14ac80932f506d38712d31cc025485d1d",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/config/requirements-direct-candidate.txt",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "d79ddc4472ca8f153ad03bd71bdd0fdff6b33217",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/licenses/RQAlpha_LICENSE",
+          "bytes": 1444,
+          "sha256": "0150898c38f6e95b1012b905eafedf580a93974963c9f77f7bfc712b78e64ff2",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/licenses/RQAlpha_LICENSE",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "22a99058b3ae4655d971fedafe076cca43ca3632",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/needed-originals.json",
+          "bytes": 36446,
+          "sha256": "1f90f7d30c78edb33ab91ae001af591e5f617caa56fa0a187618cad0bc6bc2d5",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/needed-originals.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "426382e2ae5dd80a4078305e2dd0d5abd2d6ef01",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/path_mapping.json",
+          "bytes": 15520,
+          "sha256": "4b2fc53e9522b456d22b1e68592cc8deba712d7c84637a1f7b74f2b204cd7604",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/path_mapping.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "cc0f40fe1b2a7d7bd3f0229c04131a114022ceb2",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/repository_file_list.json",
+          "bytes": 6086,
+          "sha256": "69c6c197311c776abce33af21bf575addb953e8ff76de381b3101e7880b8d11d",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/repository_file_list.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "98efecec5f997d3563546068e850e77534eaa829",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/secret_scan_report.json",
+          "bytes": 683,
+          "sha256": "7a318d530fffb48715da01e9af355fe1e51e6c709d96d389b5a71e5ac9c376b4",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/secret_scan_report.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "c6c9dfbea8af54aaecd73ac0403c4a451e6781a7",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/seed_manifest.json",
+          "bytes": 22007,
+          "sha256": "36c0887d8ac5ed2165d3551f0110a613f753938822fffa5130dc031a4cca598b",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/seed_manifest.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "4bc6eab4924d3ad20dbb0b34b8cf59fc5efeb535",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/source_guard.json",
+          "bytes": 4529,
+          "sha256": "0a543da36cd2ffaec79a15e49d4caa7eb55c2eb01c3331821e64be2fd4d87d57",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/source_guard.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "42f806427c04a49c2c59cdb1b4d46ea5dfbec409",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/tools/audit_seed.py",
+          "bytes": 5122,
+          "sha256": "03f64d4be48fea3075795f15a3f5f6cf71a6561642818963f4a27c2c0a180c9d",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/tools/audit_seed.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "9fe77d36b5770944cc3d70514e1d90f6b4ca50ac",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/tools/verify_account_readonly.py",
+          "bytes": 3782,
+          "sha256": "50644cfb8f2965a89de8a36c33ce99eaf63bca6b17689e93d3e0f04ef2809953",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles",
+            "cloud_seed/verifier/seed_manifest.json:copiedOriginals"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/tools/verify_account_readonly.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "918644cb229e6b47d285b37a0464f9517e94e1fb",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier/开发.md",
+          "bytes": 2146,
+          "sha256": "08131e4fc3958de5208a4ad6053e1ff6a0dbc4cb014c8a864a8e05ce9250e312",
+          "verification_sources": [
+            "verifier-seed-transfer.json",
+            "cloud_seed/verifier_checksums.json",
+            "cloud_seed/verifier/seed_manifest.json:immutableFiles"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier/开发.md",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "6facd05330960a81822c65b99f335832548d0822",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "cloud_seed/verifier_checksums.json",
+          "bytes": 7904,
+          "sha256": "4d6795423757dcbeea0c99f8e462e44db0bf9ee50acc08c0fcc77ed34cf988cb",
+          "verification_sources": [
+            "经Owner给定SHA256验证的完整ZIP"
+          ],
+          "staging_verified": true,
+          "repo_path": "cloud_seed/verifier_checksums.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "8b4ed897c53cd65dbfc407dcb8205b815e880a40",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "delivery-manifest.json",
+          "bytes": 15237,
+          "sha256": "c65e67fb71018648e0874bb41ac8818b0bf84d3cc7a9cf826732320fc280c0e6",
+          "verification_sources": [
+            "经Owner给定SHA256验证的完整ZIP"
+          ],
+          "staging_verified": true,
+          "repo_path": "delivery-manifest.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "bd6fa0abd6acc7f0137859c3e6efe858577bb728",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/original-workspace/AGENTS.md",
+          "bytes": 13964,
+          "sha256": "545450f6b78b46667314f4a112edc05c4b70f2efe734106ce6f7027c2e69546e",
+          "verification_sources": [
+            "delivery-manifest.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/original-workspace/AGENTS.md",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "78f696399df6ead155283d52b4a99e9763a7bf6a",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/README.md",
+          "bytes": 6725,
+          "sha256": "3623f278617aa9f7119ec53e90124b96abb4f5d5002eebaf087108c7b01190c2",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/README.md",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "56df54cad528060aa21f64e517214debe3d346e8",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/SHA256SUMS.json",
+          "bytes": 4624,
+          "sha256": "3068a3e3628f97b27fdfccb57d564d78b15e3334870f5aec876e6ee2c6bddb9e",
+          "verification_sources": [
+            "delivery-manifest.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/SHA256SUMS.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "d42a7a15bbd3a290b3b6dabb810cd0e5b49342ac",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/agent_operation_references.jsonl",
+          "bytes": 263172,
+          "sha256": "f916a9072cac780cc2364809dbe84c48962119acc5d432b89ad08c59c7b2528c",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/agent_operation_references.jsonl",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "403e469c92a4cc9569218b9d941f7b59063de04b",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/assemble_handoff.py",
+          "bytes": 23947,
+          "sha256": "52e7f3437b3cab51d8fcb3b39d98b75de788433ecac16cc555d1a9c199e4684f",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/assemble_handoff.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "63611a64679c7737cdb28c27578e7338302aebb4",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/build_inventory.py",
+          "bytes": 15825,
+          "sha256": "f50e6eb8af80845738a450f81c4392c9af2e5ad9fc0b4bf6dde21873353c19c1",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/build_inventory.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "844f938ded07ce7ce7f7694896593ef48bb2543b",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/completed_batches.jsonl",
+          "bytes": 525302,
+          "sha256": "2ea164d36af2ad77cb5dc1a59eb8df63822ebc205850fe928dc4f6a01a53fada",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/completed_batches.jsonl",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "cd3c8ccaa383deceff2084a138ab0052908c8efb",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/delivery_QA.json",
+          "bytes": 3946,
+          "sha256": "1278879f7f50e7e07fe19db4a922c42ab254a61c102fdb72bcb0b8361345813c",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/delivery_QA.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "153d2581d9d0e156e257b7ee23e421366301ade6",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/directory_and_unresolved_references.jsonl",
+          "bytes": 1360,
+          "sha256": "ea146e95b0739e7712fdbd67d283e7f6d53b8330fc32371dfbd15c1fd925c424",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/directory_and_unresolved_references.jsonl",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "80db647aa52e369e29586865dd4e2986333df266",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/files.jsonl",
+          "bytes": 9011280,
+          "sha256": "eabbc0537df3b253632bcfe79d3e9d02990becdab0ad8d9ca287e53a69396dba",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/files.jsonl",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "c6673668448620b235b1a4c03f30118d278c2300",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/frozen_artifacts.jsonl",
+          "bytes": 263448,
+          "sha256": "a4ba7dc07f6d367c105f709a4c21ae0de692b0ca9212823896e26ab6e9c807a7",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/frozen_artifacts.jsonl",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "972659023451fcf86679522656f33637ba288c66",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/gaps_and_limits.json",
+          "bytes": 2122,
+          "sha256": "944a3079dab86e359eb8f7021418b873a39f818bcd9aa9433b56db51d6ed3ae7",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/gaps_and_limits.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "464346a84a073a342847dd22561437b718dcbd90",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/handoff_manifest.json",
+          "bytes": 2951,
+          "sha256": "21c90e9ed2d8e7de9a71f225a6cffccc04f04870c3e09bbeabe3b439f8696b90",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/handoff_manifest.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "f9c2c67de41119b002db7a118beedb8afd1855ef",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/index_original_conversations.py",
+          "bytes": 7535,
+          "sha256": "2a6461e9fe195534d7018b4af2df5a203d7430abf3cfbeb914e38bf69c86d6e8",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/index_original_conversations.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "4a3d1c49215cdb516504ffe379c245571cba6c2a",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/inventory_roots.json",
+          "bytes": 2258,
+          "sha256": "a7037f4d391e1ddaa22d9f42f3adeb3a5542c03d5b5a0d6fc022d20d5338da12",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/inventory_roots.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "6135f2bcbea8389a54549a0bd9556795b7d1ba9b",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/inventory_statistics.json",
+          "bytes": 867,
+          "sha256": "d7eac807b0c4829a9fbbdaaacbc0ba2ff12f7b29c81e11ece35e51526a8ee8d5",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/inventory_statistics.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "004a77aeb8aa1b4f9b703867ae21ba41da8c0170",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/manifest_seed.json",
+          "bytes": 2377,
+          "sha256": "7482e5e43a9904449e1cec7a0d995c07e4105592f22ebfa790ebb7ad385bea65",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/manifest_seed.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "32fb206a36f3368b749fefd38c281b02ea99b63e",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/media_bindings.jsonl",
+          "bytes": 37744581,
+          "sha256": "e545009b60c09c7f6803ad45a28d8d12f62d9557886323ed71f42feb6ae3f443",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/media_bindings.jsonl",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "29f5f9e4617d867af61cebfa70e7bf136c7d3bb4",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/media_without_local_path.jsonl",
+          "bytes": 75981,
+          "sha256": "fd9d9c372732353c7fdc8666c4657961cfa0e7fe13ae0dce815ceb60911703df",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/media_without_local_path.jsonl",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "999786e8dfeaeabdd53d8225534f9dea033d1015",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/original_task_references.jsonl",
+          "bytes": 351504,
+          "sha256": "727aa86fcbd574f86dcd9003a9b4d0872a16700644d78922c92b29ac69c76594",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/original_task_references.jsonl",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "4310b09f83b62871b3d70743754a131e0302abf6",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/pending_claims.json",
+          "bytes": 10871,
+          "sha256": "d7503c3f47de9e9896bc960d42179b030d160ab88d538eb28bc6988552739cbc",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/pending_claims.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "20bbd35295d903f6036b3c6c9663e1840ebb5c02",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/pending_work_indexes.jsonl",
+          "bytes": 3902,
+          "sha256": "dd460c3a6e62c34b6bb4c069954118d9cb7ed3c6ed8d0fbff0f24777eaeb4e2c",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/pending_work_indexes.jsonl",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "2a525d6e5bc073680de15e56b20256e9eb17eca3",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/protected_before.json",
+          "bytes": 1724,
+          "sha256": "023e7c3223a3c65be5fcf0c70eacda47b9d3e3f1a3ca862171f2f4b3e102c30e",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/protected_before.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "e9086813b60437647c986af81607ca90ce9a9fd7",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/sources.jsonl",
+          "bytes": 40094,
+          "sha256": "70986d403ed1e5aa1e18cb8479d022fb8fbbabe8f7b0aa3dae6715c2d3b84d04",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/sources.jsonl",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "e4f25b30128ba8cf79d518218ab2ada346a2c627",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/tasks.jsonl",
+          "bytes": 23850,
+          "sha256": "1738355e4da55d28f59d90d715fc1d113376a42840e0f38408d99f04f4df2fd6",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/tasks.jsonl",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "dc1ac76bfb14d0197634499b39eedb1fb28d0cce",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/technical_handoff.json",
+          "bytes": 219423,
+          "sha256": "22f14d064c47c449f9dd868b7ff7be84e8fbfa6ae33741a8fa408267fdd974e0",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/technical_handoff.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "4975cf2c88ae4213c618df49ee0b927bd32b1c04",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/thread_links.json",
+          "bytes": 8570,
+          "sha256": "dc458691b1f0fe9aa6316f561483a09bbed8c552f8ab1a1ca7e3c6dd8df4528e",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/thread_links.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "a0b820ebf6fa879df070fd4bacfc08dbb34f2cb9",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/transcripts_status.json",
+          "bytes": 5517,
+          "sha256": "8b24a4832c86be790b01c365ae6848f2f5c3c18d70542f691d33bc4087375b18",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/transcripts_status.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "a34c0e66b63edd1621a4336966e56d6c51f0bf3b",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/validation.json",
+          "bytes": 3539,
+          "sha256": "6c8106deb3311cf48ec1d288595ff19cd6ee3a42b7e95d9c72734bbae6bd1177",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/validation.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "a49caba72be5980872af87b04d86e5d0f8468d3e",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/analyst/verify_delivery.py",
+          "bytes": 4766,
+          "sha256": "41a89f4530e2eff19fe9cc12d678d84de140068bff4b6293b9239258fc5f0546",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/analyst/SHA256SUMS.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/analyst/verify_delivery.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "d2e808c60c6d1c4e566f47f7c081a5e22e0f8057",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/README.md",
+          "bytes": 20623,
+          "sha256": "a023707f21d78cd2a969ca837780323e994ee0b7fb7ed3f51e77f1be355e5cc7",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/README.md",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "b2f8c35afc78f1ff5f9cf12460a4212a98ff6780",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/account_and_formal_freezes.json",
+          "bytes": 13682,
+          "sha256": "a081f08bc4a9f4ed4461eb658a8a578b4d07f39675929ff5d322b627dbe62a8f",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/account_and_formal_freezes.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "b46a91a2d418012a11250e00eb978625ed19db61",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/artifact_inventory.json",
+          "bytes": 582039,
+          "sha256": "738b8c4bcaa8d2e3a7b366c6bc91e601143b10a23637c658e6b22b87b86d7a3a",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/artifact_inventory.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "8db45d01531f6f315a9371aec3e327ee3acbc6d9",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/build_inventory.py",
+          "bytes": 18492,
+          "sha256": "216a276a077ed71bcd22f9191a288ea74ebb8b114b2c548aaf87662777da36d2",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/build_inventory.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "5a185b0a58f5ebcf8aa87e643a4700493c34d7bf",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/code_platform_inventory.json",
+          "bytes": 27040,
+          "sha256": "3648273be1a714f32b540b538e3221a7825c0ebdc9edf30347a83f3c790a901b",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/code_platform_inventory.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "17e5c3ff76e0a84a4ea3c01ead7735a716d0ea2d",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/credential_locations.json",
+          "bytes": 723,
+          "sha256": "828a9193c5deeb78774700004cf66558ebe369d05fb7a1e71cbba715c6eebd39",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/credential_locations.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "783f0103c7b3d9006c5cec106202da5ddfc3a0bb",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/destination_identity_challenge.json",
+          "bytes": 1597,
+          "sha256": "a0b39cdfd8e39fa63ad92f0e881c02b86499d2effe0c874637cd1a20718e9fd4",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/destination_identity_challenge.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "ede2ce46dee9e7b7ede6bd1b50c0af8d92f68b3a",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/external_reference_graph.json",
+          "bytes": 1227924,
+          "sha256": "551c4c09bf626beb1f8804041a45f03fc121351789926b8e2bf36c9d3e4233f9",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/external_reference_graph.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "a47da8bbeba2a5e2012ba8abcaf370d82bba575d",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/handoff_file_checksums.json",
+          "bytes": 2733,
+          "sha256": "f0c1388cc532aa33a9692d7bf18d1a7a1f2beeeff588e6f72755ab29b6906533",
+          "verification_sources": [
+            "delivery-manifest.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/handoff_file_checksums.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "6383028c6b9036d4489f2d04602023491f1a5c48",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/handoff_manifest.json",
+          "bytes": 5147,
+          "sha256": "8353fc15986de25567fe5ce7ba1bafdd46b43cc7ca697925a6c3116f501db3cb",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/handoff_manifest.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "1f9aa869a0b3df12da3ffa51a09fc227d6f57042",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/handoff_validation.json",
+          "bytes": 2098,
+          "sha256": "d0550731026bd036421308baf1ee4d9fc09bb6aa0e2fafd3c1e16ec3c1493a17",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/handoff_validation.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "a4a7995958dbc1b71a20c7cecd055d194a15e56a",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/isolated_runs_and_freezes.json",
+          "bytes": 9436,
+          "sha256": "aed0614dd1d16710c4ebab6978831bc7d3fc69560ce66541d6a78e74303c63f1",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/isolated_runs_and_freezes.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "4f4a7bfb3a653bcd7412a12fe28cc3607dca6065",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/original_chat_registry.json",
+          "bytes": 4635,
+          "sha256": "65f70d64fdf565694504c0e90fb0c62e1c69f36360f521a63eaf8b6de2c91360",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/original_chat_registry.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "e6f79ab3c64ae6b0f85018a08494a4048492e1aa",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/requirements-direct-candidate.txt",
+          "bytes": 202,
+          "sha256": "169da0db1c912a72378764096357d4f14ac80932f506d38712d31cc025485d1d",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/requirements-direct-candidate.txt",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "d79ddc4472ca8f153ad03bd71bdd0fdff6b33217",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/requirements-observed-windows.txt",
+          "bytes": 1631,
+          "sha256": "24b4804cf49765dba14f0f43ba70e04faefac22968b8e8819ec6afdb38b9f1f1",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/requirements-observed-windows.txt",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "b658d1ffdf81312ccb09e719e03720e886fe66cb",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/runtime_inventory.json",
+          "bytes": 49459,
+          "sha256": "c87771fa24c4f35db568165d17c2b0cadd14440ef35b103c9cc5e321a8417c0b",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/runtime_inventory.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "b54197608238b4dbd26c59f459f152c663a9405c",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/test_evidence_inventory.json",
+          "bytes": 3714,
+          "sha256": "b97a71a80af08fb8be79f93ae456c6587b3d78190011e8f5da5565237ab9698d",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/test_evidence_inventory.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "2b18dd4022e0048663e82a4e0601664a17224b2f",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "handoff/role_handoffs/verifier/verify_account_readonly.py",
+          "bytes": 3782,
+          "sha256": "50644cfb8f2965a89de8a36c33ce99eaf63bca6b17689e93d3e0f04ef2809953",
+          "verification_sources": [
+            "delivery-manifest.json",
+            "handoff/role_handoffs/verifier/handoff_file_checksums.json"
+          ],
+          "staging_verified": true,
+          "repo_path": "handoff/role_handoffs/verifier/verify_account_readonly.py",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "918644cb229e6b47d285b37a0464f9517e94e1fb",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        },
+        {
+          "path": "verifier-seed-transfer.json",
+          "bytes": 9301,
+          "sha256": "df675148d7652f5aff5d41ab998f80bbd485cbb11a10c6766ede6e614425a2ac",
+          "verification_sources": [
+            "经Owner给定SHA256验证的完整ZIP"
+          ],
+          "staging_verified": true,
+          "repo_path": "verifier-seed-transfer.json",
+          "worktree_sha256_verified": true,
+          "index_blob_sha1": "48c5d1b40b5479c1bf271cd6375063da72e6ffed",
+          "index_sha256_verified": true,
+          "effective_text_attribute": "unset",
+          "autocrlf_true_hash_unchanged": true
+        }
+      ],
+      "destination_conflicts": 0,
+      "overwritten_payload_files": 0,
+      "copied_payload_files": 96,
+      "all_worktree_and_index_bytes_match": true,
+      "all_text_attributes_unset": true,
+      "all_autocrlf_true_hashes_unchanged": true,
+      "archive_scripts_executed": false,
+      "verifier_ledger_audit_executed": false,
+      "additional_repository_file": {
+        "path": ".gitattributes",
+        "bytes": 230,
+        "sha256": "9fa7c6bf16308c4b775e1a015cc0454771906edd2d7b396b2808aeb8907385c0",
+        "purpose": "仅对本批交付路径禁用换行转换；seed内原.gitattributes不修改"
+      }
+    },
+    "source_read_scope": "96文件全字节读取和manifest字段校验；不等于全历史语义研读或Linux运行验收",
+    "expected_repository_changes": 99,
+    "git": {
+      "base_commit": "1b5c3e2819277c76cbdb3147e0a030a77ee026b2",
+      "remote_main_at_fetch": "1b5c3e2819277c76cbdb3147e0a030a77ee026b2",
+      "remote_diff_since_prior_batch": [],
+      "branch": "main",
+      "delivery_commit": null,
+      "push_result": "待本批发布；成功后追加实际commit与远端main证据",
+      "force_push": false,
+      "reset": false,
+      "sole_writer_authorization": "Owner本轮指定本聊天为唯一Git写入方，第一任停止该分支写入"
+    }
+  },
+  "fetch_paths": {
+    "repository": "Utsusemi233/XUNTIAN",
+    "branch": "main",
+    "fetch_command": "git fetch origin main",
+    "read_ref": "origin/main",
+    "analyst": [
+      "handoff/role_handoffs/analyst/"
+    ],
+    "verifier": [
+      "handoff/role_handoffs/verifier/",
+      "cloud_seed/verifier/",
+      "cloud_seed/verifier_checksums.json"
+    ],
+    "common": [
+      "delivery-manifest.json",
+      "verifier-seed-transfer.json",
+      "handoff/original-workspace/AGENTS.md",
+      "notes/第二任指挥官/开发.md",
+      "notes/第二任指挥官/接收回执.json"
+    ],
+    "reading_other_roles_not_performed": true,
+    "independent_role_receipts_pending": true
+  },
+  "primary_original_storage": {
+    "designated_windows_path": "E:/XUNTIAN",
+    "actual_read_root": null,
+    "actually_read_paths": [],
+    "cloud_mount_or_endpoint": null,
+    "full_originals_received": false,
+    "this_batch_cloud_copy_source": "Owner附件；非耀世目标读回",
+    "this_batch_cloud_received_bytes": 51228907,
+    "full_original_store_scale_reported_by_Owner": "约346GB",
+    "over_30GB_originals_remain_on_yaoshi": true
+  },
+  "missing_materials": [
+    {
+      "id": "M01",
+      "material": "第一任指挥官完整持续工作笔记、完整负责人交接及索引",
+      "state": "第一任完整负责人持续笔记/原始交接仍未提供；仅接收了历史AGENTS与两岗位交接",
+      "need": "保持原件与截止，提供来源、目标位置、大小、SHA256和可读入口"
+    },
+    {
+      "id": "M02",
+      "material": "原用户原话、助手回复、完整聊天/子智能体JSONL与父子身份关系、投影及活跃最终增量",
+      "state": "已取得分析员聊天/任务/媒体引用索引；完整聊天JSONL、原音/图片及活跃最终增量仍未取得，23条历史缺失未补造",
+      "need": "分清348原始JSONL和23条缺失rollout；保留缺失及1713投影项身份，不以投影替代原rollout"
+    },
+    {
+      "id": "M03",
+      "material": "初始聊天ZIP及耀世验收证据",
+      "state": "本轮4252873字节小包已核验；原1854614386字节聊天ZIP及耀世验收仍未取得",
+      "need": "目标端实际路径、读回SHA256与原件截止；入口所载SHA不是本轮实测"
+    },
+    {
+      "id": "M04",
+      "material": "源E:/Xuntian、D:/17835/Documents/证券比赛及C盘QQ安装/导出等全量原件",
+      "state": "本批96文件51228907字节已入库；约346GB全量原库、长路径/目录链接最终清单及耀世目标读回未闭合",
+      "need": "最终长路径清单、7773首轮异常复核、1083目录链接及实体覆盖、逐文件大小/SHA256、图片/音频/实验/代码/模型/供应商输入/配置版本锁；敏感原件仅私有存储"
+    },
+    {
+      "id": "M05",
+      "material": "预期研究分析员、实操验证员、耀世技术员的完整岗位交接和关键原件",
+      "state": "分析员29文件、验证员原18文件及45文件seed已收到且SHA通过；其他角色独立云回执及耀世技术全量原件仍未取得",
+      "need": "各角色独立聊天实际读取的回执与SHA；H977/H978边界保留；不新建重复角色或派发研究"
+    },
+    {
+      "id": "M06",
+      "material": "耀世E:/XUNTIAN逐批目标清单、源目标映射、复制/读回回执及云端私有只读供数入口",
+      "state": "附件文件在本Linux可读；不代表耀世供数可读，耀世E:/XUNTIAN实际读回路径仍为null",
+      "need": "第一任协调已授权传输与可读入口，随后在独立有限批测试实际读取；本轮未验证跨机传输或目标原件存在"
+    },
+    {
+      "id": "M07",
+      "material": "活跃Codex与QQ/微信一致快照、最终增量、来源身份/群/账户、连续游标和单写入方证据",
+      "state": "本轮未运行QQ/微信登录、采集、行情或增量验收；来源身份、连续游标及单写入方证据仍待补",
+      "need": "由原协调链提供已有证据；真实采集验收与恢复另批处理"
+    },
+    {
+      "id": "M08",
+      "material": "Linux岗位依赖与只读可用性证据、旧分钟数据契约、唯一模拟账户冻结原件及历史链",
+      "state": "已取得seed中8账户文件、12源代码等32个原文件及baseline；仅字节核验，未代跑账本链/引擎/Linux验收，旧分钟契约缺口保留",
+      "need": "保留paper_cny_10000000_v1单一账户、冻结/错误/未验证项；仅接收已有P162/P163证据，不重跑"
+    }
+  ],
+  "paused": {
+    "learning": true,
+    "market_data": true,
+    "prediction": true,
+    "simulated_execution": true
+  },
+  "linuxValidated": false,
+  "verifier_audit_executed_by_commander": false,
+  "new_automations_created": false,
+  "duplicate_roles_created": false,
+  "P162_P163_rerun": false,
+  "source_deletion_recommended": false,
+  "full_history_takeover_claimed": false,
+  "locally_saved_outputs": [
+    {
+      "path": "/workspace/XUNTIAN/notes/第二任指挥官/开发.md",
+      "sha256": "c4bbdcdc24030b6bd47b0d7c52a7002643a36564cd84bb4262269ae67da3c1f1",
+      "bytes": 14940
+    },
+    {
+      "path": "/workspace/XUNTIAN/notes/第二任指挥官/接收回执.json",
+      "self_hash": "不嵌入自身hash；由Git commit及终端核验定位"
+    }
+  ],
+  "next_exact_step": "本批正常push与回执完成后停止；另两个独立云角色自行fetch、实读并登记回执，验证员自己在真实Linux执行只读验账；全量原件与耀世私有供数保持缺口，不启动自动化或研究"
+}

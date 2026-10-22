@@ -1,0 +1,96 @@
+{
+  "source": "E:\\Xuntian\\Research\\2026-10-19_J全历史重学\\录音转写本轮清单.json",
+  "entries_as_recorded": [
+    {
+      "path": "D:\\17835\\Documents\\证券比赛\\J神认知链研究库\\01_原始资料\\03_语音转写与行情验证\\01_逐段转写_高精度\\关于量化的思考25年底.转写.md",
+      "sha256": "76f4ed36021044409952fca2cd17a64f3018fdab74ad162dadf97d98e0c87312",
+      "segments": 164,
+      "state": "TEXT_READ_AUDIO_PENDING",
+      "audioListenedThisPass": false
+    },
+    {
+      "path": "D:\\17835\\Documents\\证券比赛\\J神认知链研究库\\01_原始资料\\03_语音转写与行情验证\\01_逐段转写_高精度\\量化时代 3.4 升腾和油气.转写.md",
+      "sha256": "c348f38d2fefe623ae6bd70b2732d7dfa777f468c73009e586a537bff49e6bb3",
+      "segments": 166,
+      "state": "TEXT_READ_AUDIO_PENDING",
+      "audioListenedThisPass": false,
+      "readSegmentsThisPass": 166,
+      "totalSegments": 166,
+      "readUntil": "00:08:27.000",
+      "nextSegmentOrdinal": null,
+      "actualReadReceipt": "E:\\Xuntian\\Research\\2026-10-20_主动学习\\0347_强度排序与持有理由\\T003_3月4日_完整转写实际阅读回执.json",
+      "textReadCompletedAt": "2026-10-20T04:59:41.480053+08:00"
+    },
+    {
+      "path": "D:\\17835\\Documents\\证券比赛\\J神认知链研究库\\01_原始资料\\03_语音转写与行情验证\\01_逐段转写_高精度\\量化时代 油气和化工的反核.转写.md",
+      "sha256": "54bdb9e9cda04a05bcb381db67716f54983fba67e483b72673fbb8fccaabc4de",
+      "segments": 93,
+      "state": "PENDING_RELEARN",
+      "audioListenedThisPass": false
+    },
+    {
+      "path": "D:\\17835\\Documents\\证券比赛\\J神认知链研究库\\01_原始资料\\03_语音转写与行情验证\\01_逐段转写_高精度\\量化时代2 3月3日 bs策略.转写.md",
+      "sha256": "829deabde0eac993927dd6007d796d7c1d2f8886ec9d0ffddb74cb314f5e8fbf",
+      "segments": 401,
+      "state": "PENDING_RELEARN",
+      "audioListenedThisPass": false
+    },
+    {
+      "path": "D:\\17835\\Documents\\证券比赛\\J神认知链研究库\\01_原始资料\\03_语音转写与行情验证\\01_逐段转写_高精度\\量化时代三.转写.md",
+      "sha256": "bf486f65417e8474195e7be6f0e75e0ff9b3a4733e3ad6f5a58dad2d2df652a7",
+      "segments": 304,
+      "state": "TEXT_READ_AUDIO_PENDING",
+      "audioListenedThisPass": false,
+      "readSegmentsThisPass": 304,
+      "totalSegments": 304,
+      "readUntil": "00:15:08.340",
+      "nextSegmentOrdinal": null,
+      "actualReadReceipt": "E:\\Xuntian\\Research\\2026-10-20_主动学习\\0224_原课口径与历史接续\\T002_量化三_完整转写实际阅读回执.json",
+      "textReadCompletedAt": "2026-10-20T02:32:29.351734+08:00"
+    },
+    {
+      "path": "D:\\17835\\Documents\\证券比赛\\J神认知链研究库\\01_原始资料\\03_语音转写与行情验证\\01_逐段转写_高精度\\量化时代序 2-24.转写.md",
+      "sha256": "64b2c97b8ea36be1043a1a8eeaf51e452d04b68cc12c62d9053464430fbeb682",
+      "segments": 315,
+      "state": "PENDING_RELEARN",
+      "audioListenedThisPass": false
+    },
+    {
+      "path": "D:\\17835\\Documents\\证券比赛\\J神认知链研究库\\01_原始资料\\03_语音转写与行情验证\\08_新增五份_逐段转写_高精度\\量化时代——仓位选择（序）_哔哩哔哩_bilibili.转写.md",
+      "sha256": "dffde84a63743c39e73360f13ada61fcdf3953221357b49b0bccb9a0a786be4e",
+      "segments": 502,
+      "state": "PENDING_RELEARN",
+      "audioListenedThisPass": false
+    },
+    {
+      "path": "D:\\17835\\Documents\\证券比赛\\J神认知链研究库\\01_原始资料\\03_语音转写与行情验证\\08_新增五份_逐段转写_高精度\\量化时代——案例3（以为的主线转2次分歧怎么应对）.转写.md",
+      "sha256": "73f480c39bc60805adf81fc8729f0cd1af0e5e0590ead4d637e6f63d53c10283",
+      "segments": 490,
+      "state": "PENDING_RELEARN",
+      "audioListenedThisPass": false
+    },
+    {
+      "path": "D:\\17835\\Documents\\证券比赛\\J神认知链研究库\\01_原始资料\\03_语音转写与行情验证\\08_新增五份_逐段转写_高精度\\量化时代——（五）bs点进阶（5-1）_哔哩哔哩_bilibili.转写.md",
+      "sha256": "3fa6820e8abd1bf1e9cf331a5e276a8859206c16eb1dd34409f875f432e525ff",
+      "segments": 768,
+      "state": "PENDING_RELEARN",
+      "audioListenedThisPass": false
+    },
+    {
+      "path": "D:\\17835\\Documents\\证券比赛\\J神认知链研究库\\01_原始资料\\03_语音转写与行情验证\\08_新增五份_逐段转写_高精度\\量化时代——（五）BS的本质是什么_哔哩哔哩_bilibili.转写.md",
+      "sha256": "cd28c081c2c6867489209f49a393eee6b5167ab31d8d2c8a91da3a0cd4c15a31",
+      "segments": 442,
+      "state": "PENDING_RELEARN",
+      "audioListenedThisPass": false
+    },
+    {
+      "path": "D:\\17835\\Documents\\证券比赛\\J神认知链研究库\\01_原始资料\\03_语音转写与行情验证\\08_新增五份_逐段转写_高精度\\量化时代——（四）周期末期预期如何做_哔哩哔哩_bilibili.转写.md",
+      "sha256": "547c8c3f62a186c93ae932c85fa7614b0f6771892bfd61b8eb59a1774087b39d",
+      "segments": 287,
+      "state": "PENDING_RELEARN",
+      "audioListenedThisPass": false
+    }
+  ],
+  "original_audio_listened": 0,
+  "migration_reading_claim": false
+}

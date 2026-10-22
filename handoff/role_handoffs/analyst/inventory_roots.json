@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-10-22T16:02:15.317108+08:00",
+  "recursive_roots": [
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-19_J全历史重学",
+      "scope": "HISTORY_PACKETS_RECEIPTS_AND_SOURCE_INDEX"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习",
+      "scope": "ANALYST_CURRENT_AND_PREDECESSOR_RESEARCH"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-20_主动学习",
+      "scope": "INHERITED_ANALYST_RESEARCH"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_历史研究接班",
+      "scope": "ACCEPTANCE_RECORDS"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_历史学习换窗交接_111020",
+      "scope": "PREDECESSOR_STOP_HANDOFF"
+    },
+    {
+      "path": "E:\\Xuntian\\Knowledge\\J认知笔记",
+      "scope": "SHARED_KNOWLEDGE_DEPENDENCY_METADATA_ONLY"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\91_日本贸易与承接再选择\\JJ研究新副本_1.2.11\\jj-skill",
+      "scope": "ISOLATED_HISTORICAL_JJ_1_2_11"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\107_旧主备补价与资金表达",
+      "scope": "LATE_PRICE_SHARED_DEPENDENCY"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\09_量化排序的实际含义",
+      "scope": "QUANT_INTERPRETATION_DEPENDENCY"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-19_Kronos_KiT历史对照",
+      "scope": "FROZEN_MODEL_COMPARISON_DEPENDENCY"
+    },
+    {
+      "path": "D:\\17835\\Documents\\证券比赛\\J神认知链研究库\\01_原始资料\\02_语音原文件",
+      "scope": "INHERITED_ORIGINAL_LECTURE_MEDIA_METADATA_ONLY"
+    },
+    {
+      "path": "D:\\17835\\Documents\\证券比赛\\J神认知链研究库\\01_原始资料\\03_语音转写与行情验证",
+      "scope": "INHERITED_TRANSCRIPTS_AND_VALIDATION_DEPENDENCIES"
+    }
+  ],
+  "metadata_scan_is_semantic_learning": false,
+  "excluded": [
+    "整个.codex运行目录/凭据/缓存",
+    "整个QQ resources未引用文件",
+    "当前市场账户和服务配置",
+    "其他角色未引用完整研究根目录"
+  ]
+}

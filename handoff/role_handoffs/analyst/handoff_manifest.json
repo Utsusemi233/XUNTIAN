@@ -1,0 +1,89 @@
+{
+  "format_version": 1,
+  "role": "analyst",
+  "title": "预期研究分析员接续迁移交接",
+  "assembled_at": "2026-10-22T16:05:48.301382+08:00",
+  "status": "LOCAL_READ_ONLY_HANDOFF_READY_LEARNING_PAUSED",
+  "authority_source": "manifest_seed.json",
+  "cloud_transfer_performed": false,
+  "cloud_chats_created": false,
+  "learning_stop": {
+    "completed_batch": "H977",
+    "next_batch": "H978",
+    "next_prepared": false,
+    "next_key": {
+      "day": "2026-09-10",
+      "gid": "928263807",
+      "id": "7683802372467799696",
+      "seq": 35031,
+      "sourceTime": "2026-09-10T07:01:06.000Z",
+      "offset": 1200
+    },
+    "historical_total": 59834,
+    "local_denominator": 98913,
+    "day_prefix": 1200,
+    "day_total": 1674,
+    "remaining_day": 474
+  },
+  "roles_and_original_chat_segments": "thread_links.json",
+  "statistics": {
+    "files": 20185,
+    "existing_files": 20076,
+    "missing_file_references": 109,
+    "bytes_existing": 3896516995,
+    "fresh_sha256_files": 19880,
+    "changed_while_inventoried": 0,
+    "source_files": 89,
+    "source_bytes": 108991071,
+    "source_hash_results": {
+      "MATCH": 89
+    },
+    "media_binding_references": 49361,
+    "media_binding_checks": {
+      "EXISTS_MD5_NOT_VERIFIED": 780,
+      "EXISTS_NO_EXPECTED_MD5": 23920,
+      "MD5_MISMATCH": 5510,
+      "MD5_MATCH": 18721,
+      "MISSING_FILE": 430
+    },
+    "media_without_local_path": 173,
+    "frozen_certificate_entries": 429,
+    "frozen_certificate_checks": {
+      "MATCH": 429
+    },
+    "predecessor_81_checks": {
+      "MATCH": 81
+    },
+    "completed_batch_session_groups": 977,
+    "current_chat_batches": 325,
+    "canonical_parents": 98913,
+    "actual_reads": 59834,
+    "current_session_reads": 22548
+  },
+  "task_count": 29,
+  "pending_claim_count": 21,
+  "inventory_membership_and_hashes": "files.jsonl",
+  "canonical_original_sources": "sources.jsonl",
+  "media_bindings": "media_bindings.jsonl",
+  "missing_local_media_paths": "media_without_local_path.jsonl",
+  "immutable_and_old_certificates": "frozen_artifacts.jsonl",
+  "actual_read_batches": "completed_batches.jsonl",
+  "tasks": "tasks.jsonl",
+  "claims": "pending_claims.json",
+  "pending_problem_indexes": "pending_work_indexes.jsonl",
+  "transcripts": "transcripts_status.json",
+  "technical_details": "technical_handoff.json",
+  "original_task_verbatim_locators": "original_task_references.jsonl",
+  "agent_operation_locators": "agent_operation_references.jsonl",
+  "directory_references": "directory_and_unresolved_references.jsonl",
+  "inventory_roots": "inventory_roots.json",
+  "limits": "gaps_and_limits.json",
+  "validation": "validation.json",
+  "delivery_qa": "delivery_QA.json",
+  "delivery_checksums": "SHA256SUMS.json",
+  "readme": "README.md",
+  "source_writes": 0,
+  "source_library_copies": 0,
+  "new_learning": 0,
+  "account_calls": 0
+}

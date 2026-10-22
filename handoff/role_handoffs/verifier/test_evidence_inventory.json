@@ -1,0 +1,105 @@
+{
+  "capturedAt": "2026-10-22T15:46:37.466828+08:00",
+  "executedThisTask": false,
+  "meaning": "saved historical Windows results by batch; not a fresh all-tests pass or Linux acceptance",
+  "testFiles": [
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\tests\\test_chinext.py",
+      "sha256": "0116f09d9c4a256b1c82f3f285ee6dff630b3b93d46d3e2fc9d50f70f83afad3",
+      "declaredTestMethods": 8
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\tests\\test_contract_v2.py",
+      "sha256": "4cc3af1c0c7ce285dc59077bd1095967c68b12978f50e3c76a7b175ea435a798",
+      "declaredTestMethods": 5
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\tests\\test_forward.py",
+      "sha256": "fb0058741c0e8c7a80e1ae6378911cb335de605e94c46412084eb66794a0aee0",
+      "declaredTestMethods": 8
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\tests\\test_lab.py",
+      "sha256": "a4bc81422dab7eb50fdc38050efb086d52c6558d7fa55c2975050a548daeb7e1",
+      "declaredTestMethods": 25
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\tests\\test_listing_evidence.py",
+      "sha256": "8a30030f4263beb3ffc9699edd9855091732520d7fbe76476727dcc2a06e3a22",
+      "declaredTestMethods": 8
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\tests\\test_listing_table.py",
+      "sha256": "3944dbd0b1abb796e96ec91ee7683c1f79d2971594954cfddbc740892154a299",
+      "declaredTestMethods": 6
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\tests\\test_resume.py",
+      "sha256": "96c28ea94d2347678aa4a34fadc657544f9ad813e1bb15ff1b1db320a70b3d4a",
+      "declaredTestMethods": 9
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\tests\\test_star.py",
+      "sha256": "18fbdaaa1091da93d7cf820ef18a6ef68ec282d70daf908eceabfe51bc6e46d8",
+      "declaredTestMethods": 8
+    }
+  ],
+  "historicalReports": [
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\data\\test_results.json",
+      "sha256": "0b2e39fdaafa883648f710fd48d80a4e3df472af1003a41539e419a54b49fc33",
+      "testsRun": 34,
+      "passed": true,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\data\\forward_tests.json",
+      "sha256": "7aade2a80d9f93b7da50c0329b91a98cfaa09c9b991a245651f467ec4a3514fa",
+      "testsRun": 8,
+      "passed": true,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\data\\contract_v2_tests.json",
+      "sha256": "311e99fd4465c1e3cafd13d88316c3936c39501a2391b94ede44ede0af4a91b1",
+      "testsRun": 5,
+      "passed": true,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\data\\star_tests.json",
+      "sha256": "0adee66cc673c807ecf637ade9e263bb4f4e85e382a468e498121a51429cc629",
+      "testsRun": 8,
+      "passed": true,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\data\\listing_evidence_tests.json",
+      "sha256": "a5a6e533a812707a392295299fcdd4f455e5e1412e2a3e4c8dc8e1c67f93998c",
+      "testsRun": 8,
+      "passed": true,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\data\\chinext_tests.json",
+      "sha256": "dbe5cd5578f4d9274cd5645e131b7c540d05c9ed278783cfe7633d5520d076b6",
+      "testsRun": 8,
+      "passed": true,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "path": "E:\\Xuntian\\PaperTradingLab\\data\\listing_table_tests.json",
+      "sha256": "0fdbcafdd5fe9650b2171fe5b1eecd320a40e4e66fa7e1fba71303296d8ce56f",
+      "testsRun": 6,
+      "passed": true,
+      "failures": 0,
+      "errors": 0
+    }
+  ]
+}

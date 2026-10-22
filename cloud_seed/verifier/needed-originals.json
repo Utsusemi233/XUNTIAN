@@ -1,0 +1,757 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-10-22T16:11:18.359194+08:00",
+  "currentReadOnlyAuditExternalDependencies": [],
+  "notNeededForCurrentAudit": true,
+  "futureChecksBlockedWithoutListedOriginalsAndPathIntegration": true,
+  "entries": [
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\source_contract_20261022\\sina_sdk.js",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "existing_mechanism_tests_or_source_policy"
+      ],
+      "referencedBy": [
+        "original tests and source_contracts.py"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 131643,
+      "sha256": "804645b741da7969c3f4fb1a4f5f9608d50b312f8efb1a6523d389441eae40b6",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\source_contract_20261022\\sina_stock.js",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "existing_mechanism_tests_or_source_policy"
+      ],
+      "referencedBy": [
+        "original tests and source_contracts.py"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 161793,
+      "sha256": "13d48344ae5612ab4601876552c067bde0a246f56073a347121154af2a3632cb",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\source_evidence_20261022\\calendar_safe_response.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 89118,
+      "sha256": "b01cfa10400a314bed26ae1ff1f801dc34411e657221e073740eaa77e6c667fd",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\source_evidence_20261022\\listing_300296_fixture_ref.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "existing_mechanism_tests_or_source_policy"
+      ],
+      "referencedBy": [
+        "original tests and source_contracts.py"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 261,
+      "sha256": "ba24e1e3f191b160ff7861a1fe0355bf9ef7f23650062291b35973102cc0f9ff",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\source_evidence_20261022\\listing_301666_fixture_ref.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "existing_mechanism_tests_or_source_policy"
+      ],
+      "referencedBy": [
+        "original tests and source_contracts.py"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 264,
+      "sha256": "585f3945bd2c12cc3b19845e9bb130be3ff3e59f1bcfc57ae526c22a0a1539a9",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\source_evidence_20261022\\listing_688017_fixture_ref.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "existing_mechanism_tests_or_source_policy"
+      ],
+      "referencedBy": [
+        "original tests and source_contracts.py"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 267,
+      "sha256": "fae2f273d7f3fabfa30586e9f138e59dfca5afaf39470faafeaaff1a7d39e819",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\source_evidence_20261022\\zzshare_client.py",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "existing_mechanism_tests_or_source_policy"
+      ],
+      "referencedBy": [
+        "original tests and source_contracts.py"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 40830,
+      "sha256": "8be0d8058066e648b26640e79f541b7b3e9af25e5d8cb9b8c3f719553bdf5cc2",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\source_evidence_20261022\\zzshare_client.py_receipt.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "existing_mechanism_tests_or_source_policy"
+      ],
+      "referencedBy": [
+        "original tests and source_contracts.py"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 364,
+      "sha256": "12f6bd7a555fc8f1a17383a5bfb835fad133055ede607b226835df70648148d0",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\vendor\\rqalpha-6.4.2.tar.gz",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "optional_offline_engine_install_original_not_in_seed"
+      ],
+      "referencedBy": [
+        "runtime dependency; current read-only audit needs no engine"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 4840088,
+      "sha256": "deb2fda12e36d3ea04ad0abea1b2306857e897515d496f67c6d18e760da064b9",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\126_盘前表达与执行计划\\JJ_盘前判断.md",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 1561,
+      "sha256": "5f370e03aeb3fc86f8d6257835fb0c2e16bf7f5dd6f86b930eb8bd9c917cf652",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\126_盘前表达与执行计划\\本轮研究.md",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 11525,
+      "sha256": "af0813edec5eacfdb99419d09abbe9db390441e1f60ed9646eaf541e0239ac34",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\126_盘前表达与执行计划\\独立_盘前判断.md",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 2251,
+      "sha256": "96c1b91acdda994e4115737cbab91a254f15cb84545780c10773f75a25ab58bc",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\150_0940市场复核与新模拟计划\\计划前新时点核价\\一页新时点核价.md",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 3513,
+      "sha256": "3d36240359e5cf1485a24504733afc76a0cae04d584d76cee52df6f4c6d7431c",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\151_新旧JJ同输入前瞻与当前反馈\\上市资格缺口修复\\SSE保荐书_原始.pdf",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "existing_mechanism_tests_or_source_policy"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\151_新旧JJ同输入前瞻与当前反馈\\上市资格缺口修复\\上市日期补充原件回执.json"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 1238153,
+      "sha256": "c25cea1769a391976aa6eb2e7562a84f9e3432beb30de584ec61faef5365caa4",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\151_新旧JJ同输入前瞻与当前反馈\\上市资格缺口修复\\上市日期补充原件回执.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "existing_mechanism_tests_or_source_policy"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\source_evidence_20261022\\listing_688017_fixture_ref.json"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 772,
+      "sha256": "a772dabe58f6f99c8be08672a47acfec3a2b9aece803380fe71d7ec41c19437c",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\153_午前修复与买方变化\\全A反馈\\原八股加三股重点.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 6780,
+      "sha256": "31269f34303dd3be3c193f4a9d981ca133099493b7f7d0fe5914b4d2da1e75ea",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\157_午后执行前推演与来源学习\\00_新增材料前独立判断.md",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 2324,
+      "sha256": "e33e593f75c6d2d89546a56c5bb7a2fb8b33c4a27e8a9fba3373441b885e7cc9",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\157_午后执行前推演与来源学习\\利亚德执行资料\\SZSE_利亚德上市公告_20120313.html",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "existing_mechanism_tests_or_source_policy"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\157_午后执行前推演与来源学习\\模拟执行准备\\SZSE上市日期补充原件回执.json"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 13739,
+      "sha256": "d200cd73492cc1dee3dfba1aeb1255c47e89230c4ca0661d3de7d6302ac44df4",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\157_午后执行前推演与来源学习\\模拟执行准备\\SZSE上市日期补充原件回执.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "existing_mechanism_tests_or_source_policy"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\source_evidence_20261022\\listing_300296_fixture_ref.json"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 657,
+      "sha256": "77272ba94a75d079f89d82c5c9f6c9c8f93e487e95b17914b1908feb5a472cdd",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\04_独立第二反应与JJ并列.md",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 2393,
+      "sha256": "0e12978b1e81ad8ca1a927cabbcfc1a2c7d1a40f2a978311ab264842202dafe5",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察1_来源一次采集\\2026-10-22T141830.305733_0800\\minute.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 753,
+      "sha256": "4705eb46e0694e87ebbf4d283faee6c891e86696a8395219ec3302d2a12f44f3",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察2_来源一次采集\\2026-10-22T142312.906576_0800\\bands.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 2037,
+      "sha256": "137ea715e70106611bdf4d6477b42d325ec25db96799bb7b33e6fa3bfbd4a18c",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察2_来源一次采集\\2026-10-22T142312.906576_0800\\bands_raw.bin",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察2_来源一次采集\\2026-10-22T142312.906576_0800\\bands.json"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 673,
+      "sha256": "6d63b3c99c5c8358f726d2cc058c3ba85da7f5ee52dc9654e4a9cdd1beb20103",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察2_来源一次采集\\2026-10-22T142312.906576_0800\\book.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 861,
+      "sha256": "e5aee03b5f0f8af698a0f9c1695b4c2586c950420611c7ca3e8888dec5913dea",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察2_来源一次采集\\2026-10-22T142312.906576_0800\\book_raw.bin",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察2_来源一次采集\\2026-10-22T142312.906576_0800\\book.json"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 254,
+      "sha256": "8d2cc52ca03fbf6aed41a696a11f50b7dcf9a74829e36d1f491729f25893aded",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察2_来源一次采集\\2026-10-22T142312.906576_0800\\minute.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 51602,
+      "sha256": "9e3bfd1e124dffb81f60dc0a9cde43cbca61247909a6196aad4a18e62f3cfb16",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察2_来源一次采集\\2026-10-22T142312.906576_0800\\minute_raw.bin",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察2_来源一次采集\\2026-10-22T142312.906576_0800\\minute.json"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 27199,
+      "sha256": "8814371107ff9ef1fe7815f3dc63e6b357753086d110c63d79cb032d2328963e",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察3_来源一次采集\\2026-10-22T142836.536171_0800\\bands.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 2037,
+      "sha256": "10aa920801db6677c610d5ce7ccbce680e754c89cbb27c58aa9e590d92d385a1",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察3_来源一次采集\\2026-10-22T142836.536171_0800\\bands_raw.bin",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察3_来源一次采集\\2026-10-22T142836.536171_0800\\bands.json"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 673,
+      "sha256": "2ff75a3ef01de3a189b8e005aea1b67afb10701d1a9d06ab996d629813a22306",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察3_来源一次采集\\2026-10-22T142836.536171_0800\\book.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 861,
+      "sha256": "1581e3ef05bb6f230fe655b3acac9bd75c0aa379b1e0e7f3cbea22d5c7d61cc1",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察3_来源一次采集\\2026-10-22T142836.536171_0800\\book_raw.bin",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察3_来源一次采集\\2026-10-22T142836.536171_0800\\book.json"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 254,
+      "sha256": "ee2179db1f6b6bf9e92c89c6be88987ecf1b279eee1973b030e00b368b546315",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察3_来源一次采集\\2026-10-22T142836.536171_0800\\minute.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 52833,
+      "sha256": "eeb056dc58c9c7dec07b9de82249bbaad0031690ede5d4c685100b61e33fdafd",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察3_来源一次采集\\2026-10-22T142836.536171_0800\\minute_raw.bin",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察3_来源一次采集\\2026-10-22T142836.536171_0800\\minute.json"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 27860,
+      "sha256": "5202ca5439e27bda715664e5e0b172494a46f0432faf7f363dddf9f2ff5fc0ab",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\模拟执行准备\\SZSE新上市证券_202604_原始.html",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl",
+        "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\模拟执行准备\\SZSE月报上市日期补充原件回执.json"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 9868,
+      "sha256": "255e4fea6e7b9c1733cf88ce86263913ea0501952ebca5a67c4cc7f6435cc5bf",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\模拟执行准备\\SZSE月报上市日期补充原件回执.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "existing_mechanism_tests_or_source_policy",
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl",
+        "E:\\Xuntian\\PaperTradingLab\\data\\source_evidence_20261022\\listing_301666_fixture_ref.json"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 686,
+      "sha256": "f14c22c85848d7f448a2241a0bac62494135a4631980e3bad15c92a0efb0c7fa",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_既有API全面接入",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "seen_history_adapter_or_dynamic_source_lookup"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\src\\paperlab\\source_evidence.py"
+      ],
+      "existsAtSource": true,
+      "isFile": false,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "credentialOriginal": false,
+      "dependencyStatus": "directory/dynamic lookup or missing exact original; not certified closed"
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_既有API全面接入\\direct_1792648816470_202385.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "historical_account_supporting_evidence_recheck"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 6061,
+      "sha256": "b854a20f144cba623e77ae6c9659812e5675ec5a73b1ae2269a6f2270e5cf544",
+      "credentialOriginal": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-21_原对象真分钟与末帧差异\\九只原生1m全部bar白名单.json",
+      "requiredForCurrentReadOnlyAudit": false,
+      "purposes": [
+        "seen_history_adapter_or_dynamic_source_lookup"
+      ],
+      "referencedBy": [
+        "E:\\Xuntian\\PaperTradingLab\\src\\paperlab\\adapter.py"
+      ],
+      "existsAtSource": true,
+      "isFile": true,
+      "includedInCloudSeed": false,
+      "privateStorageRootRequested": "E:/XUNTIAN",
+      "actualPrivateStorageMappingVerified": false,
+      "bytes": 1435019,
+      "sha256": "9db676771c4db4400d849e53c650b9ec8e1a0d67e5ce5b64b998b40951b69f18",
+      "credentialOriginal": false
+    }
+  ],
+  "referenceEdges": [
+    {
+      "from": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察2_来源一次采集\\2026-10-22T142312.906576_0800\\minute.json",
+      "to": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察2_来源一次采集\\2026-10-22T142312.906576_0800\\minute_raw.bin"
+    },
+    {
+      "from": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\模拟执行准备\\SZSE月报上市日期补充原件回执.json",
+      "to": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\模拟执行准备\\SZSE新上市证券_202604_原始.html"
+    },
+    {
+      "from": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察2_来源一次采集\\2026-10-22T142312.906576_0800\\book.json",
+      "to": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察2_来源一次采集\\2026-10-22T142312.906576_0800\\book_raw.bin"
+    },
+    {
+      "from": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察2_来源一次采集\\2026-10-22T142312.906576_0800\\bands.json",
+      "to": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察2_来源一次采集\\2026-10-22T142312.906576_0800\\bands_raw.bin"
+    },
+    {
+      "from": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察3_来源一次采集\\2026-10-22T142836.536171_0800\\minute.json",
+      "to": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察3_来源一次采集\\2026-10-22T142836.536171_0800\\minute_raw.bin"
+    },
+    {
+      "from": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察3_来源一次采集\\2026-10-22T142836.536171_0800\\book.json",
+      "to": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察3_来源一次采集\\2026-10-22T142836.536171_0800\\book_raw.bin"
+    },
+    {
+      "from": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察3_来源一次采集\\2026-10-22T142836.536171_0800\\bands.json",
+      "to": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\实际模拟执行\\观察3_来源一次采集\\2026-10-22T142836.536171_0800\\bands_raw.bin"
+    },
+    {
+      "from": "E:\\Xuntian\\PaperTradingLab\\data\\source_evidence_20261022\\listing_688017_fixture_ref.json",
+      "to": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\151_新旧JJ同输入前瞻与当前反馈\\上市资格缺口修复\\上市日期补充原件回执.json"
+    },
+    {
+      "from": "E:\\Xuntian\\PaperTradingLab\\data\\source_evidence_20261022\\listing_300296_fixture_ref.json",
+      "to": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\157_午后执行前推演与来源学习\\模拟执行准备\\SZSE上市日期补充原件回执.json"
+    },
+    {
+      "from": "E:\\Xuntian\\PaperTradingLab\\data\\source_evidence_20261022\\listing_301666_fixture_ref.json",
+      "to": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\模拟执行准备\\SZSE月报上市日期补充原件回执.json"
+    },
+    {
+      "from": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\151_新旧JJ同输入前瞻与当前反馈\\上市资格缺口修复\\上市日期补充原件回执.json",
+      "to": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\151_新旧JJ同输入前瞻与当前反馈\\上市资格缺口修复\\SSE保荐书_原始.pdf"
+    },
+    {
+      "from": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\157_午后执行前推演与来源学习\\模拟执行准备\\SZSE上市日期补充原件回执.json",
+      "to": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\157_午后执行前推演与来源学习\\利亚德执行资料\\SZSE_利亚德上市公告_20120313.html"
+    }
+  ],
+  "credentialConfigurationLocationsOnly": [
+    "C:\\Users\\17835\\.codex\\config.toml"
+  ],
+  "notInSeed": [
+    "Windows venv/site-packages",
+    "raw chat transcripts",
+    "API/account configuration values",
+    "DPAPI replica keys",
+    "all-market historical data",
+    "200MB role evidence collection"
+  ],
+  "thirdPartyRuntimeDependencyLimit": "target Linux wheels/builds and RQAlpha native restore not supplied or validated; see original 18-file runtime handoff"
+}

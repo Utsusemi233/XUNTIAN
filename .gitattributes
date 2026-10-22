@@ -1,0 +1,6 @@
+# Preserve original bytes for the explicitly delivered migration evidence.
+/handoff/role_handoffs/** -text
+/handoff/original-workspace/** -text
+/cloud_seed/** -text
+/delivery-manifest.json -text
+/verifier-seed-transfer.json -text

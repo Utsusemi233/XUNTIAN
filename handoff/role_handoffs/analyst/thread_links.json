@@ -1,0 +1,215 @@
+{
+  "verified_app_metadata": [
+    {
+      "id": "01a15f8b-b0d9-7b70-a3b8-9844f42e2d53",
+      "title": "千万投资实操验证员",
+      "kind": "codex",
+      "hostId": "local",
+      "cwd": "D:\\17835\\Documents\\证券比赛",
+      "status": "active"
+    },
+    {
+      "id": "01a15c73-f03f-7533-a046-1164fe65b28e",
+      "title": "预期研究分析员接续",
+      "kind": "codex",
+      "hostId": "local",
+      "cwd": "D:\\17835\\Documents\\证券比赛",
+      "status": "active"
+    },
+    {
+      "id": "01a1548d-9822-7e01-8860-c56df3551eb1",
+      "title": "第一任指挥官",
+      "kind": "codex",
+      "hostId": "local",
+      "cwd": "D:\\17835\\Documents\\证券比赛",
+      "status": "active"
+    }
+  ],
+  "predecessor": {
+    "id": "01a0a57e-f8e6-7540-ab03-88f2583bfdb6",
+    "title": "预期研究分析员",
+    "hostId": "local",
+    "kind": "codex",
+    "last_handoff_turn_id": "01a15c6a-d75f-7740-bb50-97affb602607",
+    "last_handoff_turn_completed_at": 1792552657,
+    "handoff_file_match_verified": true
+  },
+  "current_thread_id": "01a15c73-f03f-7533-a046-1164fe65b28e",
+  "relationships": [
+    {
+      "from": "01a0a57e-f8e6-7540-ab03-88f2583bfdb6",
+      "to": "01a15c73-f03f-7533-a046-1164fe65b28e",
+      "relation": "H652_TO_H653_ANALYST_SUCCESSION_VERIFIED_BY_HANDOFF"
+    },
+    {
+      "from": "01a1548d-9822-7e01-8860-c56df3551eb1",
+      "to": "01a15c73-f03f-7533-a046-1164fe65b28e",
+      "relation": "SUPERVISOR_ASSIGNMENTS"
+    },
+    {
+      "from": "01a15f8b-b0d9-7b70-a3b8-9844f42e2d53",
+      "to": "01a15c73-f03f-7533-a046-1164fe65b28e",
+      "relation": "PEER_ROLE_NOT_CHILD"
+    }
+  ],
+  "raw_conversation_segments": [
+    {
+      "path": "C:\\Users\\17835\\.codex\\archived_sessions\\rollout-2026-09-15T22-35-57-01a0a57e-f8e6-7540-ab03-88f2583bfdb6.jsonl.zst",
+      "thread_id": "01a0a57e-f8e6-7540-ab03-88f2583bfdb6",
+      "compressed": true,
+      "volatile_active_log": false,
+      "cutoff_bytes": 993846,
+      "sha256_of_cutoff_bytes": "795957bb3d07b13620f308925a3169cf7d2d6d2350dd45ae9f2af499d648b93a",
+      "sha256_scope": "WHOLE_COMPRESSED_FILE",
+      "event_type_counts": {},
+      "canonical_task_refs": 0,
+      "agent_operation_refs": 0,
+      "raw_content_copied": false,
+      "index_state": "ORIGINAL_COMPRESSED_FILE_PRESERVED_MODULE_UNAVAILABLE_NOT_INDEXED"
+    },
+    {
+      "path": "C:\\Users\\17835\\.codex\\archived_sessions\\rollout-2026-09-16T22-29-02-01a0a57e-f8e6-7540-ab03-88f2583bfdb6_01a0aa9f-0283-7641-bd9f-b4c2c2bfb199.jsonl",
+      "thread_id": "01a0a57e-f8e6-7540-ab03-88f2583bfdb6",
+      "compressed": false,
+      "volatile_active_log": false,
+      "cutoff_bytes": 248108693,
+      "sha256_of_cutoff_bytes": "00133c09d918b9cd23994fd4fcb7e01065d70f09455003607e8b65fdc795564c",
+      "sha256_scope": "WHOLE_FILE",
+      "event_type_counts": {
+        "session_meta": 1,
+        "event_msg": 10269,
+        "turn_context": 162,
+        "response_item": 8623,
+        "token_usage_record": 2644,
+        "world_state": 78,
+        "compacted": 36,
+        "inter_agent_communication_metadata": 255
+      },
+      "canonical_task_refs": 174,
+      "agent_operation_refs": 127,
+      "raw_content_copied": false,
+      "session_metadata_subset": {
+        "id": "01a0a57e-f8e6-7540-ab03-88f2583bfdb6",
+        "timestamp": "2026-09-16T14:29:02.723Z",
+        "cwd": "D:\\17835\\Documents\\证券比赛",
+        "originator": "Codex Desktop",
+        "source": "vscode",
+        "thread_source": "user"
+      },
+      "index_state": "INDEXED_CANONICAL_RESPONSE_ITEMS",
+      "malformed_or_partial_lines": 0,
+      "indexed_stream_bytes": 248108693,
+      "original_size_after_scan": 248108693
+    },
+    {
+      "path": "C:\\Users\\17835\\.codex\\archived_sessions\\rollout-2026-10-17T18-47-28-01a0a57e-f8e6-7540-ab03-88f2583bfdb6_01a14979-4b5b-7312-8fcb-0c30def5ea02.jsonl",
+      "thread_id": "01a0a57e-f8e6-7540-ab03-88f2583bfdb6",
+      "compressed": false,
+      "volatile_active_log": false,
+      "cutoff_bytes": 17367883,
+      "sha256_of_cutoff_bytes": "49f401fca25fb6a46c514cbc772fe5580c6997e55e502833218a5f2e8129a481",
+      "sha256_scope": "WHOLE_FILE",
+      "event_type_counts": {
+        "session_meta": 1,
+        "event_msg": 1153,
+        "turn_context": 13,
+        "response_item": 1082,
+        "token_usage_record": 292,
+        "compacted": 3,
+        "world_state": 8,
+        "inter_agent_communication_metadata": 26
+      },
+      "canonical_task_refs": 13,
+      "agent_operation_refs": 14,
+      "raw_content_copied": false,
+      "session_metadata_subset": {
+        "id": "01a0a57e-f8e6-7540-ab03-88f2583bfdb6",
+        "timestamp": "2026-10-17T10:47:28.347Z",
+        "cwd": "D:\\17835\\Documents\\证券比赛",
+        "originator": "Codex Desktop",
+        "source": "vscode",
+        "thread_source": "user"
+      },
+      "index_state": "INDEXED_CANONICAL_RESPONSE_ITEMS",
+      "malformed_or_partial_lines": 0,
+      "indexed_stream_bytes": 17367883,
+      "original_size_after_scan": 17367883
+    },
+    {
+      "path": "C:\\Users\\17835\\.codex\\archived_sessions\\rollout-2026-10-18T19-14-46-01a0a57e-f8e6-7540-ab03-88f2583bfdb6_01a14eb8-a49f-79d1-aa7c-b8da8053ccd9.jsonl",
+      "thread_id": "01a0a57e-f8e6-7540-ab03-88f2583bfdb6",
+      "compressed": false,
+      "volatile_active_log": false,
+      "cutoff_bytes": 705206001,
+      "sha256_of_cutoff_bytes": "f970453355631298cae972188b0d074fc8d74a8207d4f0691c58c34adfea9155",
+      "sha256_scope": "WHOLE_FILE",
+      "event_type_counts": {
+        "session_meta": 1,
+        "event_msg": 17158,
+        "turn_context": 187,
+        "response_item": 14901,
+        "token_usage_record": 4612,
+        "compacted": 56,
+        "world_state": 77,
+        "inter_agent_communication_metadata": 42
+      },
+      "canonical_task_refs": 197,
+      "agent_operation_refs": 161,
+      "raw_content_copied": false,
+      "session_metadata_subset": {
+        "id": "01a0a57e-f8e6-7540-ab03-88f2583bfdb6",
+        "timestamp": "2026-10-18T11:14:46.047Z",
+        "cwd": "D:\\17835\\Documents\\证券比赛",
+        "originator": "Codex Desktop",
+        "source": "vscode",
+        "thread_source": "user"
+      },
+      "index_state": "INDEXED_CANONICAL_RESPONSE_ITEMS",
+      "malformed_or_partial_lines": 0,
+      "indexed_stream_bytes": 705206001,
+      "original_size_after_scan": 705206001
+    },
+    {
+      "path": "C:\\Users\\17835\\.codex\\sessions\\2026\\10\\21\\rollout-2026-10-21T11-14-24-01a15c73-f03f-7533-a046-1164fe65b28e.jsonl",
+      "thread_id": "01a15c73-f03f-7533-a046-1164fe65b28e",
+      "compressed": false,
+      "volatile_active_log": true,
+      "cutoff_bytes": 243546166,
+      "sha256_of_cutoff_bytes": "68d7e989006425e25066cbcdda027f2c789f71a8b322b5298a7e3c2707601984",
+      "sha256_scope": "BYTE_PREFIX_AT_SCAN_START",
+      "event_type_counts": {
+        "session_meta": 1,
+        "event_msg": 9564,
+        "response_item": 7936,
+        "world_state": 33,
+        "turn_context": 149,
+        "token_usage_record": 2394,
+        "compacted": 22
+      },
+      "canonical_task_refs": 131,
+      "agent_operation_refs": 60,
+      "raw_content_copied": false,
+      "session_metadata_subset": {
+        "id": "01a15c73-f03f-7533-a046-1164fe65b28e",
+        "timestamp": "2026-10-21T03:14:24.451Z",
+        "cwd": "D:\\17835\\Documents\\证券比赛",
+        "originator": "Codex Desktop",
+        "source": "vscode",
+        "thread_source": "agent_created_thread"
+      },
+      "index_state": "INDEXED_CANONICAL_RESPONSE_ITEMS",
+      "malformed_or_partial_lines": 0,
+      "indexed_stream_bytes": 243546166,
+      "original_size_after_scan": 243546166
+    }
+  ],
+  "original_task_reference_count": 515,
+  "agent_operation_reference_count": 362,
+  "association_limits": [
+    "工具调用索引只覆盖所列原始段落和可见工具名/exec内显式调用；不据此推断全局不存在子代理。",
+    "原文留在原始JSONL或压缩段落，清单逐条定位，不摘改、不脱敏重写。传输由根窗口按授权统一执行。",
+    "调用记录不是成功回执；原工具参数可能包含上下文，索引不复制参数。",
+    "当前聊天文件继续增长，截止字节以各段cutoff_bytes为准；最终停止后由总迁移方另核尾部。"
+  ],
+  "created_at": "2026-10-22T16:04:14.020120+08:00"
+}

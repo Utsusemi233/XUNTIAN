@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-10-22T16:02:15.317108+08:00",
+  "sha256": {
+    "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接班运行.json": "2b95d2c5b03d69d6cc6cc9b2f275fa5d6c5d21d0352bdfd6126338e11b08eadb",
+    "E:\\Xuntian\\Research\\2026-10-19_J全历史重学\\历史重学索引.sqlite": "db273c598699a2a36b831b0c8d8166d868d8c7ab01227d7f136396f2fc4120dd",
+    "E:\\Xuntian\\Knowledge\\J认知笔记\\99_接续\\当前任务.md": "0110b23a2a45659996185fd250594e2316c9ce14acaeb2a52491223b10881270",
+    "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H977_自己的理解.md": "56ae5ec8672315d9885d798c92c835044bfa78d1fe8f2bebb8208c8e5fe5ed4c",
+    "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H977读后_JJ推演.md": "df4b92492c39ef3857543d2ac2bfbe7bd900612e19958f4a86bdf8c6d727dc16",
+    "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H977_下一未读窗口_独立条件.md": "2851e715963cc736d213ffe22ce62707caff6f251fd2a3641d3578f68af4d236"
+  },
+  "totals": {
+    "canonical_parents": 98913,
+    "actual_reads": 59834,
+    "current_session_reads": 22548
+  },
+  "next_unread_metadata_only": {
+    "gid": "928263807",
+    "id": "7683802372467799696",
+    "seq": 35031,
+    "sourceTime": "2026-09-10T07:01:06.000Z",
+    "day": "2026-09-10",
+    "isJ": 0,
+    "system": 0,
+    "media": 0,
+    "path": "D:\\17835\\Documents\\证券比赛\\J神认知链研究库\\01_原始资料\\01_聊天原始JSON\\group_J神9月高冲vip_928263807_20260911_223231751.json",
+    "ordinal": 5315,
+    "textHash": "f6f400ccf1fc547f14833f5b8adb8294ac5560bd8ad4fb0c766dcf4dafe66d5b"
+  }
+}

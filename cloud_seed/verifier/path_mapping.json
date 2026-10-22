@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-10-22T16:11:18.359194+08:00",
+  "strategy": "exact-file-only; no broad prefix replacement; original records unchanged",
+  "enginePatched": false,
+  "entries": [
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\journal.jsonl",
+      "seedRelativePath": "PaperTradingLab/data/accounts/paper_cny_10000000_v1/journal.jsonl",
+      "sha256": "e4f46bae027b5783a5f9c40bcdf2df3be0cc52bbebabddf93708f382c16fe880",
+      "bytes": 194740,
+      "category": "account",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\plan_sources\\08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json",
+      "seedRelativePath": "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json",
+      "sha256": "08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c",
+      "bytes": 3970,
+      "category": "account",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\plan_sources\\0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json",
+      "seedRelativePath": "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json",
+      "sha256": "0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417",
+      "bytes": 2461,
+      "category": "account",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\plan_sources\\1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json",
+      "seedRelativePath": "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json",
+      "sha256": "1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41",
+      "bytes": 4104,
+      "category": "account",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\plan_sources\\46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json",
+      "seedRelativePath": "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json",
+      "sha256": "46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20",
+      "bytes": 3651,
+      "category": "account",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\plan_sources\\de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json",
+      "seedRelativePath": "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json",
+      "sha256": "de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e",
+      "bytes": 2714,
+      "category": "account",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\state.json",
+      "seedRelativePath": "PaperTradingLab/data/accounts/paper_cny_10000000_v1/state.json",
+      "sha256": "0268499a54e90741e9d6d42eac892fe9cbaf83877480b925a38108f190966acc",
+      "bytes": 33756,
+      "category": "account",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\data\\accounts\\paper_cny_10000000_v1\\writer.lock",
+      "seedRelativePath": "PaperTradingLab/data/accounts/paper_cny_10000000_v1/writer.lock",
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+      "bytes": 1,
+      "category": "account",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\src\\paperlab\\__init__.py",
+      "seedRelativePath": "PaperTradingLab/src/paperlab/__init__.py",
+      "sha256": "fa9b4c024f65b855c6691228772cdef2fe2bea21b8f982632b8039cecce516c6",
+      "bytes": 92,
+      "category": "formal_source",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\src\\paperlab\\adapter.py",
+      "seedRelativePath": "PaperTradingLab/src/paperlab/adapter.py",
+      "sha256": "674922d535284ddcefa14979830c02df84282b364f4ba15043bd3964a02e9693",
+      "bytes": 4332,
+      "category": "formal_source",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\src\\paperlab\\capture.py",
+      "seedRelativePath": "PaperTradingLab/src/paperlab/capture.py",
+      "sha256": "23b593dde1d09472a5c4c56d8d46e11034e66550aa5b7b2edfc9e8470ad7abb4",
+      "bytes": 3812,
+      "category": "formal_source",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\src\\paperlab\\cli.py",
+      "seedRelativePath": "PaperTradingLab/src/paperlab/cli.py",
+      "sha256": "4fcf025612a8698a2bb45e6960d9c8d31e36ed358d8a6c887de8b6a8dcd986ec",
+      "bytes": 9620,
+      "category": "formal_source",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\src\\paperlab\\forward.py",
+      "seedRelativePath": "PaperTradingLab/src/paperlab/forward.py",
+      "sha256": "c5e55664192e14fcadb70eb04c76665d61310b0d39b0327d9961eb386db7fd99",
+      "bytes": 25259,
+      "category": "formal_source",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\src\\paperlab\\listing_evidence.py",
+      "seedRelativePath": "PaperTradingLab/src/paperlab/listing_evidence.py",
+      "sha256": "57aeadfa4fabee6d86f188ef935852a19c3e20cfcd4e86c317c52f952895b03e",
+      "bytes": 12321,
+      "category": "formal_source",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\src\\paperlab\\market_rules.py",
+      "seedRelativePath": "PaperTradingLab/src/paperlab/market_rules.py",
+      "sha256": "372e9a249e01d2be89dcb5c2036f390b77a65b3f008c610af79067de5456c137",
+      "bytes": 2440,
+      "category": "formal_source",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\src\\paperlab\\native.py",
+      "seedRelativePath": "PaperTradingLab/src/paperlab/native.py",
+      "sha256": "1c7e70be4285a3392aadbd20fca917fc7dbe9931555a36370a6ca979bfe5b26a",
+      "bytes": 6089,
+      "category": "formal_source",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\src\\paperlab\\replay.py",
+      "seedRelativePath": "PaperTradingLab/src/paperlab/replay.py",
+      "sha256": "192809f7a123b959bc37dcc34b452202ceb6cd341fe422feeac0e6b999baa063",
+      "bytes": 33727,
+      "category": "formal_source",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\src\\paperlab\\source_contracts.py",
+      "seedRelativePath": "PaperTradingLab/src/paperlab/source_contracts.py",
+      "sha256": "34bd5ab86cc899d40a22edcd9f34bc7bc2b7f7e33b99e552f88487a064cf1416",
+      "bytes": 6873,
+      "category": "formal_source",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\src\\paperlab\\source_evidence.py",
+      "seedRelativePath": "PaperTradingLab/src/paperlab/source_evidence.py",
+      "sha256": "d43c8ad00d84a99cfac1f843255c9b6172b34db26b036cd92af65442630b1496",
+      "bytes": 7255,
+      "category": "formal_source",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\src\\paperlab\\storage.py",
+      "seedRelativePath": "PaperTradingLab/src/paperlab/storage.py",
+      "sha256": "d363a89ec473147d116b33b568de1467c218725a80b8b4a87ebba861481cc034",
+      "bytes": 14743,
+      "category": "formal_source",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\tests\\test_chinext.py",
+      "seedRelativePath": "PaperTradingLab/tests/test_chinext.py",
+      "sha256": "0116f09d9c4a256b1c82f3f285ee6dff630b3b93d46d3e2fc9d50f70f83afad3",
+      "bytes": 9791,
+      "category": "original_test_not_executed",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\tests\\test_contract_v2.py",
+      "seedRelativePath": "PaperTradingLab/tests/test_contract_v2.py",
+      "sha256": "4cc3af1c0c7ce285dc59077bd1095967c68b12978f50e3c76a7b175ea435a798",
+      "bytes": 7467,
+      "category": "original_test_not_executed",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\tests\\test_forward.py",
+      "seedRelativePath": "PaperTradingLab/tests/test_forward.py",
+      "sha256": "fb0058741c0e8c7a80e1ae6378911cb335de605e94c46412084eb66794a0aee0",
+      "bytes": 11499,
+      "category": "original_test_not_executed",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\tests\\test_lab.py",
+      "seedRelativePath": "PaperTradingLab/tests/test_lab.py",
+      "sha256": "a4bc81422dab7eb50fdc38050efb086d52c6558d7fa55c2975050a548daeb7e1",
+      "bytes": 18012,
+      "category": "original_test_not_executed",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\tests\\test_listing_evidence.py",
+      "seedRelativePath": "PaperTradingLab/tests/test_listing_evidence.py",
+      "sha256": "8a30030f4263beb3ffc9699edd9855091732520d7fbe76476727dcc2a06e3a22",
+      "bytes": 7965,
+      "category": "original_test_not_executed",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\tests\\test_listing_table.py",
+      "seedRelativePath": "PaperTradingLab/tests/test_listing_table.py",
+      "sha256": "3944dbd0b1abb796e96ec91ee7683c1f79d2971594954cfddbc740892154a299",
+      "bytes": 5592,
+      "category": "original_test_not_executed",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\tests\\test_resume.py",
+      "seedRelativePath": "PaperTradingLab/tests/test_resume.py",
+      "sha256": "96c28ea94d2347678aa4a34fadc657544f9ad813e1bb15ff1b1db320a70b3d4a",
+      "bytes": 7600,
+      "category": "original_test_not_executed",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\tests\\test_star.py",
+      "seedRelativePath": "PaperTradingLab/tests/test_star.py",
+      "sha256": "18fbdaaa1091da93d7cf820ef18a6ef68ec282d70daf908eceabfe51bc6e46d8",
+      "bytes": 13474,
+      "category": "original_test_not_executed",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\verify_account_readonly.py",
+      "seedRelativePath": "tools/verify_account_readonly.py",
+      "sha256": "50644cfb8f2965a89de8a36c33ce99eaf63bca6b17689e93d3e0f04ef2809953",
+      "bytes": 3782,
+      "category": "original_readonly_helper",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\account_and_formal_freezes.json",
+      "seedRelativePath": "baseline/account_and_formal_freezes.json",
+      "sha256": "a081f08bc4a9f4ed4461eb658a8a578b4d07f39675929ff5d322b627dbe62a8f",
+      "bytes": 13682,
+      "category": "original_baseline",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\XuntianMigration\\20261022_巡天金融研究所\\role_handoffs\\verifier\\requirements-direct-candidate.txt",
+      "seedRelativePath": "config/requirements-direct-candidate.txt",
+      "sha256": "169da0db1c912a72378764096357d4f14ac80932f506d38712d31cc025485d1d",
+      "bytes": 202,
+      "category": "candidate_plaintext_config",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\PaperTradingLab\\vendor\\RQAlpha_LICENSE",
+      "seedRelativePath": "licenses/RQAlpha_LICENSE",
+      "sha256": "0150898c38f6e95b1012b905eafedf580a93974963c9f77f7bfc712b78e64ff2",
+      "bytes": 1444,
+      "category": "original_license",
+      "alias": false
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\126_盘前表达与执行计划\\模拟负责人盘前计划.json",
+      "seedRelativePath": "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json",
+      "sha256": "de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e",
+      "bytes": 2714,
+      "category": "formal_plan_original_same_byte_archive_alias",
+      "alias": true,
+      "planId": "principal_20261022_preopen_p126_v1"
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\150_0940市场复核与新模拟计划\\模拟负责人新计划_绿的有限试探.json",
+      "seedRelativePath": "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json",
+      "sha256": "0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417",
+      "bytes": 2461,
+      "category": "formal_plan_original_same_byte_archive_alias",
+      "alias": true,
+      "planId": "principal_20261022_p150_robot_probe_v1"
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\153_午前修复与买方变化\\模拟负责人新计划_修复后绿的有限试探.json",
+      "seedRelativePath": "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json",
+      "sha256": "08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c",
+      "bytes": 3970,
+      "category": "formal_plan_original_same_byte_archive_alias",
+      "alias": true,
+      "planId": "principal_20261022_p153_robot_repair_v1"
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\157_午后执行前推演与来源学习\\模拟负责人新计划_利亚德午后承接.json",
+      "seedRelativePath": "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json",
+      "sha256": "46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20",
+      "bytes": 3651,
+      "category": "formal_plan_original_same_byte_archive_alias",
+      "alias": true,
+      "planId": "principal_20261022_p157_liya_acceptance_v1"
+    },
+    {
+      "windowsOriginalPath": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\161_午后路径与存储业务核对\\新模拟计划_大普微限价承接.json",
+      "seedRelativePath": "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json",
+      "sha256": "1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41",
+      "bytes": 4104,
+      "category": "formal_plan_original_same_byte_archive_alias",
+      "alias": true,
+      "planId": "principal_20261022_p161_dapu_acceptance_v1"
+    }
+  ]
+}

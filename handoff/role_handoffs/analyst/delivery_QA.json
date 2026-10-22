@@ -1,0 +1,87 @@
+{
+  "verified_at": "2026-10-22T16:05:49.754121+08:00",
+  "status": "PASS_LOCAL_MANIFEST_AND_LOCATORS_ONLY",
+  "jsonl_rows": {
+    "agent_operation_references.jsonl": 362,
+    "completed_batches.jsonl": 977,
+    "directory_and_unresolved_references.jsonl": 9,
+    "files.jsonl": 20185,
+    "frozen_artifacts.jsonl": 429,
+    "media_bindings.jsonl": 49361,
+    "media_without_local_path.jsonl": 173,
+    "original_task_references.jsonl": 515,
+    "pending_work_indexes.jsonl": 8,
+    "sources.jsonl": 89,
+    "tasks.jsonl": 29
+  },
+  "protected_originals": {
+    "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接班运行.json": {
+      "before": "2b95d2c5b03d69d6cc6cc9b2f275fa5d6c5d21d0352bdfd6126338e11b08eadb",
+      "now": "2b95d2c5b03d69d6cc6cc9b2f275fa5d6c5d21d0352bdfd6126338e11b08eadb",
+      "same": true
+    },
+    "E:\\Xuntian\\Research\\2026-10-19_J全历史重学\\历史重学索引.sqlite": {
+      "before": "db273c598699a2a36b831b0c8d8166d868d8c7ab01227d7f136396f2fc4120dd",
+      "now": "db273c598699a2a36b831b0c8d8166d868d8c7ab01227d7f136396f2fc4120dd",
+      "same": true
+    },
+    "E:\\Xuntian\\Knowledge\\J认知笔记\\99_接续\\当前任务.md": {
+      "before": "0110b23a2a45659996185fd250594e2316c9ce14acaeb2a52491223b10881270",
+      "now": "0110b23a2a45659996185fd250594e2316c9ce14acaeb2a52491223b10881270",
+      "same": true
+    },
+    "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H977_自己的理解.md": {
+      "before": "56ae5ec8672315d9885d798c92c835044bfa78d1fe8f2bebb8208c8e5fe5ed4c",
+      "now": "56ae5ec8672315d9885d798c92c835044bfa78d1fe8f2bebb8208c8e5fe5ed4c",
+      "same": true
+    },
+    "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H977读后_JJ推演.md": {
+      "before": "df4b92492c39ef3857543d2ac2bfbe7bd900612e19958f4a86bdf8c6d727dc16",
+      "now": "df4b92492c39ef3857543d2ac2bfbe7bd900612e19958f4a86bdf8c6d727dc16",
+      "same": true
+    },
+    "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H977_下一未读窗口_独立条件.md": {
+      "before": "2851e715963cc736d213ffe22ce62707caff6f251fd2a3641d3578f68af4d236",
+      "now": "2851e715963cc736d213ffe22ce62707caff6f251fd2a3641d3578f68af4d236",
+      "same": true
+    }
+  },
+  "original_chat_byte_prefix_checks": [
+    {
+      "path": "C:\\Users\\17835\\.codex\\archived_sessions\\rollout-2026-09-15T22-35-57-01a0a57e-f8e6-7540-ab03-88f2583bfdb6.jsonl.zst",
+      "cutoff_bytes": 993846,
+      "prefix_or_file_sha_matches": true
+    },
+    {
+      "path": "C:\\Users\\17835\\.codex\\archived_sessions\\rollout-2026-09-16T22-29-02-01a0a57e-f8e6-7540-ab03-88f2583bfdb6_01a0aa9f-0283-7641-bd9f-b4c2c2bfb199.jsonl",
+      "cutoff_bytes": 248108693,
+      "prefix_or_file_sha_matches": true
+    },
+    {
+      "path": "C:\\Users\\17835\\.codex\\archived_sessions\\rollout-2026-10-17T18-47-28-01a0a57e-f8e6-7540-ab03-88f2583bfdb6_01a14979-4b5b-7312-8fcb-0c30def5ea02.jsonl",
+      "cutoff_bytes": 17367883,
+      "prefix_or_file_sha_matches": true
+    },
+    {
+      "path": "C:\\Users\\17835\\.codex\\archived_sessions\\rollout-2026-10-18T19-14-46-01a0a57e-f8e6-7540-ab03-88f2583bfdb6_01a14eb8-a49f-79d1-aa7c-b8da8053ccd9.jsonl",
+      "cutoff_bytes": 705206001,
+      "prefix_or_file_sha_matches": true
+    },
+    {
+      "path": "C:\\Users\\17835\\.codex\\sessions\\2026\\10\\21\\rollout-2026-10-21T11-14-24-01a15c73-f03f-7533-a046-1164fe65b28e.jsonl",
+      "cutoff_bytes": 243546166,
+      "prefix_or_file_sha_matches": true
+    }
+  ],
+  "original_task_locators_checked": 515,
+  "actual_reads_now": 59834,
+  "next_key_now": [
+    "928263807",
+    "7683802372467799696",
+    35031,
+    "2026-09-10T07:01:06.000Z"
+  ],
+  "errors": [],
+  "cloud_transfer_verified": false,
+  "semantic_relearning_or_prediction_test": false
+}

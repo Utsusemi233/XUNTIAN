@@ -1,0 +1,210 @@
+{
+  "capturedAt": "2026-10-22T15:46:37.466828+08:00",
+  "runs": [
+    {
+      "directory": "E:\\Xuntian\\PaperTradingLab\\data\\runs\\2026-10-22T015038.030238_0800_synthetic",
+      "schemaVersion": 1,
+      "auditEvents": 16,
+      "auditSha256": "951f3d179d8e638024ee2afe0caf631da342df4aeda89d3d548120ba1d81483d",
+      "tip": "e60ac25b3ea40abb053bcb5f6c8dee90a9ce9ec85c19de73953fc75ac6c01956",
+      "eventCounts": {
+        "SESSION_CREATED": 1,
+        "EVENT_BATCH_RELEASED": 8,
+        "DECISION_FROZEN": 3,
+        "ORDER_COMMITTED": 3,
+        "SESSION_FINISHED": 1
+      },
+      "classification": "isolated synthetic or seen-history diagnosis; never formal account performance",
+      "resumeNowAuthorized": false
+    },
+    {
+      "directory": "E:\\Xuntian\\PaperTradingLab\\data\\runs\\2026-10-22T015041.338488_0800_seen_9_symbols",
+      "schemaVersion": 1,
+      "auditEvents": 252,
+      "auditSha256": "49516514ec0a2f487fb6d10610831da90823e9195383ebc6d675282cb2752e58",
+      "tip": "f502351791132dc30d72c3ee3fa4de17904bf277cf399f7031672900da669483",
+      "eventCounts": {
+        "SESSION_CREATED": 1,
+        "EVENT_BATCH_RELEASED": 240,
+        "DECISION_FROZEN": 1,
+        "ORDER_COMMITTED": 9,
+        "SESSION_FINISHED": 1
+      },
+      "classification": "isolated synthetic or seen-history diagnosis; never formal account performance",
+      "resumeNowAuthorized": false
+    },
+    {
+      "directory": "E:\\Xuntian\\PaperTradingLab\\data\\runs\\2026-10-22T020352.476898_0800_synthetic",
+      "schemaVersion": 2,
+      "auditEvents": 14,
+      "auditSha256": "e9aaa3ba1e18386d52f75e60e646cfbecf086b85c2580260c6ce7e55d8288f84",
+      "tip": "faf58a70a02b1933fdaa3e2f42250fb4adc3d7c16946c006962d1c8b103e0131",
+      "eventCounts": {
+        "SESSION_CREATED": 1,
+        "EVENT_BATCH_RELEASED": 8,
+        "DECISION_FROZEN": 2,
+        "ORDER_COMMITTED": 2,
+        "SESSION_FINISHED": 1
+      },
+      "classification": "isolated synthetic or seen-history diagnosis; never formal account performance",
+      "resumeNowAuthorized": false
+    },
+    {
+      "directory": "E:\\Xuntian\\PaperTradingLab\\data\\runs\\2026-10-22T020938.333457_0800_two_source_bound_diagnostic",
+      "schemaVersion": 2,
+      "auditEvents": 7,
+      "auditSha256": "6c16ee0e2da547bc1e0c1f15061e19c6f4341997076fc7fd669e61fb545108a1",
+      "tip": "7ba983ca59bd0774ad337fae06c581a475503e746cd85756b902c6c78949e42d",
+      "eventCounts": {
+        "SESSION_CREATED": 1,
+        "EVENT_BATCH_RELEASED": 5,
+        "SESSION_FINISHED": 1
+      },
+      "classification": "isolated synthetic or seen-history diagnosis; never formal account performance",
+      "resumeNowAuthorized": false
+    },
+    {
+      "directory": "E:\\Xuntian\\PaperTradingLab\\data\\runs\\2026-10-22T021131.864975_0800_two_source_bound_diagnostic",
+      "schemaVersion": 2,
+      "auditEvents": 242,
+      "auditSha256": "ed75cd361f6fedc95a811bcb4023e618496d8f0653380eab0cf28ffb8ae910ff",
+      "tip": "056b97dbdb03b1f16a1f21b746f2b3f244a50a51822c3ef8e267bb073cea006b",
+      "eventCounts": {
+        "SESSION_CREATED": 1,
+        "EVENT_BATCH_RELEASED": 240,
+        "SESSION_FINISHED": 1
+      },
+      "classification": "isolated synthetic or seen-history diagnosis; never formal account performance",
+      "resumeNowAuthorized": false
+    }
+  ],
+  "frozenDecisions": [
+    {
+      "run": "E:\\Xuntian\\PaperTradingLab\\data\\runs\\2026-10-22T015038.030238_0800_synthetic",
+      "sequence": 3,
+      "kind": "DECISION_FROZEN",
+      "recordedAt": "2026-10-22T01:50:38.073246+08:00",
+      "logicalAt": "2026-10-20T09:31:01+08:00",
+      "hash": "ba8968b5eda5610fe6009565dbb467b73cfe87510d2198cc2eebdacc6f3c96be",
+      "payload": {
+        "anchor": null,
+        "blind": false,
+        "classification": "SYNTHETIC",
+        "datasetAndCostHash": "c2bd0babbf44b65b01de2ac1efde56e58afa4fc46166f8b183bf1fef6cc65db6",
+        "decisionSavedAt": "2026-10-22T01:50:38.073246+08:00",
+        "id": "synthetic_buy",
+        "inputHash": "e0221e6c34d29c1c29a18ed2387a5d8a35a04e6934a4f0bc1f651dd50b8fd3fb",
+        "logicalDecisionAt": "2026-10-20T09:31:01+08:00",
+        "priorHistoryExposure": true,
+        "text": "Artificial accounting check; no investment thesis.",
+        "track": "MECHANISM_ONLY"
+      }
+    },
+    {
+      "run": "E:\\Xuntian\\PaperTradingLab\\data\\runs\\2026-10-22T015038.030238_0800_synthetic",
+      "sequence": 7,
+      "kind": "DECISION_FROZEN",
+      "recordedAt": "2026-10-22T01:50:38.089264+08:00",
+      "logicalAt": "2026-10-20T09:33:01+08:00",
+      "hash": "e72c420fa96f07f4ce6c98934d0a79e30d571c0f33f379f58b9d088fe8b78d1a",
+      "payload": {
+        "anchor": null,
+        "blind": false,
+        "classification": "SYNTHETIC",
+        "datasetAndCostHash": "c2bd0babbf44b65b01de2ac1efde56e58afa4fc46166f8b183bf1fef6cc65db6",
+        "decisionSavedAt": "2026-10-22T01:50:38.089264+08:00",
+        "id": "same_day_sell",
+        "inputHash": "4def1ff88edd8ce8575c7c27d24ccf3428413a61f7ac99b561275a8a02393692",
+        "logicalDecisionAt": "2026-10-20T09:33:01+08:00",
+        "priorHistoryExposure": true,
+        "text": "Artificial T+1 rejection check.",
+        "track": "MECHANISM_ONLY"
+      }
+    },
+    {
+      "run": "E:\\Xuntian\\PaperTradingLab\\data\\runs\\2026-10-22T015038.030238_0800_synthetic",
+      "sequence": 11,
+      "kind": "DECISION_FROZEN",
+      "recordedAt": "2026-10-22T01:50:38.103788+08:00",
+      "logicalAt": "2026-10-21T09:31:01+08:00",
+      "hash": "be819119cc7d723b104dc3f264607ef94fcf51409d3f4dbe7622b1633dfe66cb",
+      "payload": {
+        "anchor": null,
+        "blind": false,
+        "classification": "SYNTHETIC",
+        "datasetAndCostHash": "c2bd0babbf44b65b01de2ac1efde56e58afa4fc46166f8b183bf1fef6cc65db6",
+        "decisionSavedAt": "2026-10-22T01:50:38.103788+08:00",
+        "id": "next_day_sell",
+        "inputHash": "d63edf967770157ff77763db7303de1384ad3f8fd51922fe819084eea3c814eb",
+        "logicalDecisionAt": "2026-10-21T09:31:01+08:00",
+        "priorHistoryExposure": true,
+        "text": "Artificial settled-inventory sell check.",
+        "track": "MECHANISM_ONLY"
+      }
+    },
+    {
+      "run": "E:\\Xuntian\\PaperTradingLab\\data\\runs\\2026-10-22T015041.338488_0800_seen_9_symbols",
+      "sequence": 3,
+      "kind": "DECISION_FROZEN",
+      "recordedAt": "2026-10-22T01:50:41.669901+08:00",
+      "logicalAt": "2026-10-20T09:31:01+08:00",
+      "hash": "4d21282c3b0c12f63e3e49f0d315c479a02c51744bfa5e8ce1d734968e690cde",
+      "payload": {
+        "anchor": null,
+        "blind": false,
+        "classification": "HISTORICAL_SEEN_DIAGNOSTIC",
+        "datasetAndCostHash": "bbfdb965222719138f809adbcd883aa4e42ffe1460e8b18786813e29ceb191f4",
+        "decisionSavedAt": "2026-10-22T01:50:41.669901+08:00",
+        "id": "mechanical_probe_only",
+        "inputHash": "3d64ea9b4af2a447513b44beb58f6f61b086d03ff69fd36d57dd400a7cbff323",
+        "logicalDecisionAt": "2026-10-20T09:31:01+08:00",
+        "priorHistoryExposure": true,
+        "text": "Fixed nine-symbol adapter probe, 100 shares each. Not an independent/JJ market decision; no profit claim.",
+        "track": "MECHANISM_ONLY"
+      }
+    },
+    {
+      "run": "E:\\Xuntian\\PaperTradingLab\\data\\runs\\2026-10-22T020352.476898_0800_synthetic",
+      "sequence": 3,
+      "kind": "DECISION_FROZEN",
+      "recordedAt": "2026-10-22T02:03:52.499322+08:00",
+      "logicalAt": "2026-10-20T09:31:01+08:00",
+      "hash": "c1dea4901cfd3e2a75d26369d245ae151e5a2ea016d022c9525394feb6439645",
+      "payload": {
+        "anchor": null,
+        "blind": false,
+        "classification": "SYNTHETIC",
+        "datasetAndCostHash": "c2bd0babbf44b65b01de2ac1efde56e58afa4fc46166f8b183bf1fef6cc65db6",
+        "decisionSavedAt": "2026-10-22T02:03:52.498321+08:00",
+        "id": "synthetic_buy",
+        "inputHash": "e0221e6c34d29c1c29a18ed2387a5d8a35a04e6934a4f0bc1f651dd50b8fd3fb",
+        "logicalDecisionAt": "2026-10-20T09:31:01+08:00",
+        "priorHistoryExposure": true,
+        "text": "Artificial accounting check; no investment thesis.",
+        "track": "MECHANISM_ONLY"
+      }
+    },
+    {
+      "run": "E:\\Xuntian\\PaperTradingLab\\data\\runs\\2026-10-22T020352.476898_0800_synthetic",
+      "sequence": 9,
+      "kind": "DECISION_FROZEN",
+      "recordedAt": "2026-10-22T02:05:11.727658+08:00",
+      "logicalAt": "2026-10-21T09:31:01+08:00",
+      "hash": "65f11e87b7d3e80909942e19ae0e6276cfcceddca27f72be9dde51baebaa75a8",
+      "payload": {
+        "anchor": null,
+        "blind": false,
+        "classification": "SYNTHETIC",
+        "datasetAndCostHash": "c2bd0babbf44b65b01de2ac1efde56e58afa4fc46166f8b183bf1fef6cc65db6",
+        "decisionSavedAt": "2026-10-22T02:05:11.727658+08:00",
+        "id": "resume_sell",
+        "inputHash": "d63edf967770157ff77763db7303de1384ad3f8fd51922fe819084eea3c814eb",
+        "logicalDecisionAt": "2026-10-21T09:31:01+08:00",
+        "priorHistoryExposure": true,
+        "text": "Synthetic restart demonstration only.",
+        "track": "MECHANISM_ONLY"
+      }
+    }
+  ],
+  "globalProjectFreezes": "P151/P155 and other independent/JJ/historical freezes belong to commander/research handoffs; not re-frozen or re-scored here"
+}

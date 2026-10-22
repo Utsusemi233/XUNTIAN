@@ -1,0 +1,189 @@
+{
+  "completedAt": "2026-10-22T16:11:18.820326+08:00",
+  "root": "cloud_seed/verifier",
+  "files": {
+    ".gitattributes": {
+      "bytes": 90,
+      "sha256": "5555268e34650a71eb74d8dbefa33c4f55a80b1b82d925f125a6e2dd9fac56bd"
+    },
+    ".gitignore": {
+      "bytes": 189,
+      "sha256": "5239c163c66ffebb3a7843ae70e63ade46077e80a74994fd2786bcec9425cd93"
+    },
+    "acceptance_receipt.json": {
+      "bytes": 1851,
+      "sha256": "9b3b5e7b9d529502968da8c0145eabd96155eda15cb3c7a0736cd116482fdea7"
+    },
+    "adaptation/windows_paths.py": {
+      "bytes": 2208,
+      "sha256": "2188dd7a92834ef08aa6dc489e60e209648b70572acbe5031b3413cfde37b450"
+    },
+    "baseline/account_and_formal_freezes.json": {
+      "bytes": 13682,
+      "sha256": "a081f08bc4a9f4ed4461eb658a8a578b4d07f39675929ff5d322b627dbe62a8f"
+    },
+    "config/requirements-direct-candidate.txt": {
+      "bytes": 202,
+      "sha256": "169da0db1c912a72378764096357d4f14ac80932f506d38712d31cc025485d1d"
+    },
+    "licenses/RQAlpha_LICENSE": {
+      "bytes": 1444,
+      "sha256": "0150898c38f6e95b1012b905eafedf580a93974963c9f77f7bfc712b78e64ff2"
+    },
+    "needed-originals.json": {
+      "bytes": 36446,
+      "sha256": "1f90f7d30c78edb33ab91ae001af591e5f617caa56fa0a187618cad0bc6bc2d5"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/journal.jsonl": {
+      "bytes": 194740,
+      "sha256": "e4f46bae027b5783a5f9c40bcdf2df3be0cc52bbebabddf93708f382c16fe880"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c.json": {
+      "bytes": 3970,
+      "sha256": "08ce469daa3a01f6d237eff9cdbd5658ff87fa4808429c025f678608b6854f5c"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417.json": {
+      "bytes": 2461,
+      "sha256": "0f9060eb8872d41aa5f8b98de562f7411f93e3ca356ed7092d1aece642c60417"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41.json": {
+      "bytes": 4104,
+      "sha256": "1124fad0a58896139628adc901decd35b259442dafeedfe6f3a9ad2d47a4cf41"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20.json": {
+      "bytes": 3651,
+      "sha256": "46d392265a5aae1236c2423879c84f89662c40e16fe17d7fdc2fdaf0806f9c20"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/plan_sources/de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e.json": {
+      "bytes": 2714,
+      "sha256": "de564fc9baa35b7919c94bb5217c375b5f00e3e0eacbf5114c6796b4cf26258e"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/state.json": {
+      "bytes": 33756,
+      "sha256": "0268499a54e90741e9d6d42eac892fe9cbaf83877480b925a38108f190966acc"
+    },
+    "PaperTradingLab/data/accounts/paper_cny_10000000_v1/writer.lock": {
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
+    },
+    "PaperTradingLab/src/paperlab/__init__.py": {
+      "bytes": 92,
+      "sha256": "fa9b4c024f65b855c6691228772cdef2fe2bea21b8f982632b8039cecce516c6"
+    },
+    "PaperTradingLab/src/paperlab/adapter.py": {
+      "bytes": 4332,
+      "sha256": "674922d535284ddcefa14979830c02df84282b364f4ba15043bd3964a02e9693"
+    },
+    "PaperTradingLab/src/paperlab/capture.py": {
+      "bytes": 3812,
+      "sha256": "23b593dde1d09472a5c4c56d8d46e11034e66550aa5b7b2edfc9e8470ad7abb4"
+    },
+    "PaperTradingLab/src/paperlab/cli.py": {
+      "bytes": 9620,
+      "sha256": "4fcf025612a8698a2bb45e6960d9c8d31e36ed358d8a6c887de8b6a8dcd986ec"
+    },
+    "PaperTradingLab/src/paperlab/forward.py": {
+      "bytes": 25259,
+      "sha256": "c5e55664192e14fcadb70eb04c76665d61310b0d39b0327d9961eb386db7fd99"
+    },
+    "PaperTradingLab/src/paperlab/listing_evidence.py": {
+      "bytes": 12321,
+      "sha256": "57aeadfa4fabee6d86f188ef935852a19c3e20cfcd4e86c317c52f952895b03e"
+    },
+    "PaperTradingLab/src/paperlab/market_rules.py": {
+      "bytes": 2440,
+      "sha256": "372e9a249e01d2be89dcb5c2036f390b77a65b3f008c610af79067de5456c137"
+    },
+    "PaperTradingLab/src/paperlab/native.py": {
+      "bytes": 6089,
+      "sha256": "1c7e70be4285a3392aadbd20fca917fc7dbe9931555a36370a6ca979bfe5b26a"
+    },
+    "PaperTradingLab/src/paperlab/replay.py": {
+      "bytes": 33727,
+      "sha256": "192809f7a123b959bc37dcc34b452202ceb6cd341fe422feeac0e6b999baa063"
+    },
+    "PaperTradingLab/src/paperlab/source_contracts.py": {
+      "bytes": 6873,
+      "sha256": "34bd5ab86cc899d40a22edcd9f34bc7bc2b7f7e33b99e552f88487a064cf1416"
+    },
+    "PaperTradingLab/src/paperlab/source_evidence.py": {
+      "bytes": 7255,
+      "sha256": "d43c8ad00d84a99cfac1f843255c9b6172b34db26b036cd92af65442630b1496"
+    },
+    "PaperTradingLab/src/paperlab/storage.py": {
+      "bytes": 14743,
+      "sha256": "d363a89ec473147d116b33b568de1467c218725a80b8b4a87ebba861481cc034"
+    },
+    "PaperTradingLab/tests/test_chinext.py": {
+      "bytes": 9791,
+      "sha256": "0116f09d9c4a256b1c82f3f285ee6dff630b3b93d46d3e2fc9d50f70f83afad3"
+    },
+    "PaperTradingLab/tests/test_contract_v2.py": {
+      "bytes": 7467,
+      "sha256": "4cc3af1c0c7ce285dc59077bd1095967c68b12978f50e3c76a7b175ea435a798"
+    },
+    "PaperTradingLab/tests/test_forward.py": {
+      "bytes": 11499,
+      "sha256": "fb0058741c0e8c7a80e1ae6378911cb335de605e94c46412084eb66794a0aee0"
+    },
+    "PaperTradingLab/tests/test_lab.py": {
+      "bytes": 18012,
+      "sha256": "a4bc81422dab7eb50fdc38050efb086d52c6558d7fa55c2975050a548daeb7e1"
+    },
+    "PaperTradingLab/tests/test_listing_evidence.py": {
+      "bytes": 7965,
+      "sha256": "8a30030f4263beb3ffc9699edd9855091732520d7fbe76476727dcc2a06e3a22"
+    },
+    "PaperTradingLab/tests/test_listing_table.py": {
+      "bytes": 5592,
+      "sha256": "3944dbd0b1abb796e96ec91ee7683c1f79d2971594954cfddbc740892154a299"
+    },
+    "PaperTradingLab/tests/test_resume.py": {
+      "bytes": 7600,
+      "sha256": "96c28ea94d2347678aa4a34fadc657544f9ad813e1bb15ff1b1db320a70b3d4a"
+    },
+    "PaperTradingLab/tests/test_star.py": {
+      "bytes": 13474,
+      "sha256": "18fbdaaa1091da93d7cf820ef18a6ef68ec282d70daf908eceabfe51bc6e46d8"
+    },
+    "path_mapping.json": {
+      "bytes": 15520,
+      "sha256": "4b2fc53e9522b456d22b1e68592cc8deba712d7c84637a1f7b74f2b204cd7604"
+    },
+    "README.md": {
+      "bytes": 6136,
+      "sha256": "d9237e14ca0f22a5471e17e352769d3638c6b0874b86834753b2b9d065721b53"
+    },
+    "repository_file_list.json": {
+      "bytes": 6086,
+      "sha256": "69c6c197311c776abce33af21bf575addb953e8ff76de381b3101e7880b8d11d"
+    },
+    "secret_scan_report.json": {
+      "bytes": 683,
+      "sha256": "7a318d530fffb48715da01e9af355fe1e51e6c709d96d389b5a71e5ac9c376b4"
+    },
+    "seed_manifest.json": {
+      "bytes": 22007,
+      "sha256": "36c0887d8ac5ed2165d3551f0110a613f753938822fffa5130dc031a4cca598b"
+    },
+    "source_guard.json": {
+      "bytes": 4529,
+      "sha256": "0a543da36cd2ffaec79a15e49d4caa7eb55c2eb01c3331821e64be2fd4d87d57"
+    },
+    "tools/audit_seed.py": {
+      "bytes": 5122,
+      "sha256": "03f64d4be48fea3075795f15a3f5f6cf71a6561642818963f4a27c2c0a180c9d"
+    },
+    "tools/verify_account_readonly.py": {
+      "bytes": 3782,
+      "sha256": "50644cfb8f2965a89de8a36c33ce99eaf63bca6b17689e93d3e0f04ef2809953"
+    },
+    "开发.md": {
+      "bytes": 2146,
+      "sha256": "08131e4fc3958de5208a4ad6053e1ff6a0dbc4cb014c8a864a8e05ce9250e312"
+    }
+  },
+  "seedManifestSha256": "36c0887d8ac5ed2165d3551f0110a613f753938822fffa5130dc031a4cca598b",
+  "filesCount": 45,
+  "bytes": 575483
+}

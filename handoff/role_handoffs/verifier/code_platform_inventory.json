@@ -1,0 +1,1271 @@
+{
+  "imports": [
+    {
+      "file": "src\\paperlab\\adapter.py",
+      "line": 2,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\adapter.py",
+      "line": 3,
+      "module": "datetime",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\adapter.py",
+      "line": 4,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\adapter.py",
+      "line": 6,
+      "module": "replay",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\adapter.py",
+      "line": 7,
+      "module": "storage",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\capture.py",
+      "line": 2,
+      "module": "hashlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\capture.py",
+      "line": 3,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\capture.py",
+      "line": 4,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\capture.py",
+      "line": 5,
+      "module": "time",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\capture.py",
+      "line": 6,
+      "module": "urllib.error",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\capture.py",
+      "line": 7,
+      "module": "urllib.request",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\capture.py",
+      "line": 8,
+      "module": "urllib.parse",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\capture.py",
+      "line": 10,
+      "module": "replay",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\capture.py",
+      "line": 11,
+      "module": "source_contracts",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\capture.py",
+      "line": 12,
+      "module": "storage",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\capture.py",
+      "line": 21,
+      "module": "forward",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\cli.py",
+      "line": 1,
+      "module": "argparse",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\cli.py",
+      "line": 2,
+      "module": "io",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\cli.py",
+      "line": 3,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\cli.py",
+      "line": 4,
+      "module": "sys",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\cli.py",
+      "line": 5,
+      "module": "unittest",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\cli.py",
+      "line": 6,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\cli.py",
+      "line": 8,
+      "module": "adapter",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\cli.py",
+      "line": 9,
+      "module": "replay",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\cli.py",
+      "line": 10,
+      "module": "storage",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\cli.py",
+      "line": 37,
+      "module": "datetime",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\cli.py",
+      "line": 148,
+      "module": "forward",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\cli.py",
+      "line": 155,
+      "module": "capture",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\forward.py",
+      "line": 7,
+      "module": "copy",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\forward.py",
+      "line": 8,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\forward.py",
+      "line": 9,
+      "module": "math",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\forward.py",
+      "line": 10,
+      "module": "re",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\forward.py",
+      "line": 11,
+      "module": "datetime",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\forward.py",
+      "line": 12,
+      "module": "decimal",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\forward.py",
+      "line": 13,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\forward.py",
+      "line": 14,
+      "module": "urllib.parse",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\forward.py",
+      "line": 16,
+      "module": "replay",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\forward.py",
+      "line": 17,
+      "module": "storage",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\forward.py",
+      "line": 18,
+      "module": "source_contracts",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\forward.py",
+      "line": 19,
+      "module": "market_rules",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\forward.py",
+      "line": 20,
+      "module": "listing_evidence",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\listing_evidence.py",
+      "line": 7,
+      "module": "hashlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\listing_evidence.py",
+      "line": 8,
+      "module": "re",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\listing_evidence.py",
+      "line": 9,
+      "module": "unicodedata",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\listing_evidence.py",
+      "line": 10,
+      "module": "datetime",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\listing_evidence.py",
+      "line": 11,
+      "module": "io",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\listing_evidence.py",
+      "line": 12,
+      "module": "html.parser",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\listing_evidence.py",
+      "line": 13,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\listing_evidence.py",
+      "line": 14,
+      "module": "urllib.parse",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\listing_evidence.py",
+      "line": 16,
+      "module": "pypdf",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\listing_evidence.py",
+      "line": 17,
+      "module": "pypdf.errors",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\market_rules.py",
+      "line": 6,
+      "module": "re",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\market_rules.py",
+      "line": 7,
+      "module": "dataclasses",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\market_rules.py",
+      "line": 8,
+      "module": "decimal",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\native.py",
+      "line": 6,
+      "module": "datetime",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\native.py",
+      "line": 7,
+      "module": "types",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\native.py",
+      "line": 9,
+      "module": "rqalpha",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\native.py",
+      "line": 10,
+      "module": "rqalpha.const",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\native.py",
+      "line": 11,
+      "module": "rqalpha.environment",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\native.py",
+      "line": 12,
+      "module": "rqalpha.interface",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\native.py",
+      "line": 13,
+      "module": "rqalpha.model.instrument",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\native.py",
+      "line": 14,
+      "module": "rqalpha.model.trade",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\native.py",
+      "line": 15,
+      "module": "rqalpha.portfolio",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\native.py",
+      "line": 16,
+      "module": "rqalpha.portfolio.position",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\native.py",
+      "line": 17,
+      "module": "rqalpha.mod.rqalpha_mod_sys_accounts.position_model",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\replay.py",
+      "line": 13,
+      "module": "copy",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\replay.py",
+      "line": 14,
+      "module": "math",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\replay.py",
+      "line": 15,
+      "module": "functools",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\replay.py",
+      "line": 16,
+      "module": "collections",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\replay.py",
+      "line": 17,
+      "module": "datetime",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\replay.py",
+      "line": 18,
+      "module": "decimal",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\replay.py",
+      "line": 20,
+      "module": "native",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\replay.py",
+      "line": 21,
+      "module": "storage",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\replay.py",
+      "line": 192,
+      "module": "os",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\replay.py",
+      "line": 236,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\replay.py",
+      "line": 237,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\replay.py",
+      "line": 322,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\replay.py",
+      "line": 531,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\replay.py",
+      "line": 532,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\replay.py",
+      "line": 164,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\source_contracts.py",
+      "line": 7,
+      "module": "gzip",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\source_contracts.py",
+      "line": 8,
+      "module": "hashlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\source_contracts.py",
+      "line": 9,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\source_contracts.py",
+      "line": 10,
+      "module": "re",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\source_contracts.py",
+      "line": 11,
+      "module": "unicodedata",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\source_contracts.py",
+      "line": 12,
+      "module": "datetime",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\source_contracts.py",
+      "line": 13,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\source_contracts.py",
+      "line": 14,
+      "module": "urllib.parse",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\source_contracts.py",
+      "line": 16,
+      "module": "storage",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\source_contracts.py",
+      "line": 17,
+      "module": "market_rules",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\source_evidence.py",
+      "line": 6,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\source_evidence.py",
+      "line": 7,
+      "module": "datetime",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\source_evidence.py",
+      "line": 8,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\source_evidence.py",
+      "line": 10,
+      "module": "adapter",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\source_evidence.py",
+      "line": 11,
+      "module": "storage",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 2,
+      "module": "hashlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 3,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 4,
+      "module": "os",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 5,
+      "module": "contextlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 6,
+      "module": "datetime",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 7,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 9,
+      "module": "native",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 206,
+      "module": "replay",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 122,
+      "module": "datetime",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 230,
+      "module": "math",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 234,
+      "module": "market_rules",
+      "level": 1
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 53,
+      "module": "msvcrt",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 56,
+      "module": "fcntl",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 66,
+      "module": "msvcrt",
+      "level": 0
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 69,
+      "module": "fcntl",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_chinext.py",
+      "line": 5,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_chinext.py",
+      "line": 6,
+      "module": "tempfile",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_chinext.py",
+      "line": 7,
+      "module": "unittest",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_chinext.py",
+      "line": 8,
+      "module": "datetime",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_chinext.py",
+      "line": 9,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_chinext.py",
+      "line": 10,
+      "module": "unittest.mock",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_chinext.py",
+      "line": 12,
+      "module": "test_forward",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_chinext.py",
+      "line": 13,
+      "module": "paperlab.forward",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_chinext.py",
+      "line": 14,
+      "module": "paperlab.market_rules",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_chinext.py",
+      "line": 15,
+      "module": "paperlab.native",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_chinext.py",
+      "line": 16,
+      "module": "paperlab.replay",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_chinext.py",
+      "line": 17,
+      "module": "paperlab.storage",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_chinext.py",
+      "line": 135,
+      "module": "paperlab.listing_evidence",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_contract_v2.py",
+      "line": 2,
+      "module": "copy",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_contract_v2.py",
+      "line": 3,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_contract_v2.py",
+      "line": 4,
+      "module": "tempfile",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_contract_v2.py",
+      "line": 5,
+      "module": "unittest",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_contract_v2.py",
+      "line": 6,
+      "module": "datetime",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_contract_v2.py",
+      "line": 7,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_contract_v2.py",
+      "line": 8,
+      "module": "urllib.parse",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_contract_v2.py",
+      "line": 10,
+      "module": "test_forward",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_contract_v2.py",
+      "line": 11,
+      "module": "paperlab.forward",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_contract_v2.py",
+      "line": 12,
+      "module": "paperlab.source_contracts",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_contract_v2.py",
+      "line": 13,
+      "module": "paperlab.storage",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_forward.py",
+      "line": 2,
+      "module": "copy",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_forward.py",
+      "line": 3,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_forward.py",
+      "line": 4,
+      "module": "tempfile",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_forward.py",
+      "line": 5,
+      "module": "unittest",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_forward.py",
+      "line": 6,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_forward.py",
+      "line": 7,
+      "module": "unittest.mock",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_forward.py",
+      "line": 9,
+      "module": "paperlab.forward",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_forward.py",
+      "line": 10,
+      "module": "paperlab.storage",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_lab.py",
+      "line": 1,
+      "module": "copy",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_lab.py",
+      "line": 2,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_lab.py",
+      "line": 3,
+      "module": "tempfile",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_lab.py",
+      "line": 4,
+      "module": "unittest",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_lab.py",
+      "line": 5,
+      "module": "datetime",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_lab.py",
+      "line": 6,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_lab.py",
+      "line": 7,
+      "module": "types",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_lab.py",
+      "line": 8,
+      "module": "unittest.mock",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_lab.py",
+      "line": 10,
+      "module": "paperlab.native",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_lab.py",
+      "line": 11,
+      "module": "paperlab.storage",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_lab.py",
+      "line": 12,
+      "module": "paperlab.replay",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_lab.py",
+      "line": 300,
+      "module": "rqalpha.mod.rqalpha_mod_sys_simulation.mod",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_lab.py",
+      "line": 301,
+      "module": "rqalpha.const",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_evidence.py",
+      "line": 6,
+      "module": "copy",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_evidence.py",
+      "line": 7,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_evidence.py",
+      "line": 8,
+      "module": "tempfile",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_evidence.py",
+      "line": 9,
+      "module": "unittest",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_evidence.py",
+      "line": 10,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_evidence.py",
+      "line": 12,
+      "module": "paperlab.forward",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_evidence.py",
+      "line": 13,
+      "module": "paperlab.replay",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_evidence.py",
+      "line": 14,
+      "module": "paperlab.storage",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_table.py",
+      "line": 5,
+      "module": "copy",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_table.py",
+      "line": 6,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_table.py",
+      "line": 7,
+      "module": "re",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_table.py",
+      "line": 8,
+      "module": "tempfile",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_table.py",
+      "line": 9,
+      "module": "unittest",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_table.py",
+      "line": 10,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_table.py",
+      "line": 12,
+      "module": "paperlab.forward",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_table.py",
+      "line": 13,
+      "module": "paperlab.listing_evidence",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_table.py",
+      "line": 14,
+      "module": "paperlab.replay",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_listing_table.py",
+      "line": 15,
+      "module": "paperlab.storage",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_resume.py",
+      "line": 1,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_resume.py",
+      "line": 2,
+      "module": "os",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_resume.py",
+      "line": 3,
+      "module": "subprocess",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_resume.py",
+      "line": 4,
+      "module": "sys",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_resume.py",
+      "line": 5,
+      "module": "tempfile",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_resume.py",
+      "line": 6,
+      "module": "unittest",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_resume.py",
+      "line": 7,
+      "module": "datetime",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_resume.py",
+      "line": 8,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_resume.py",
+      "line": 9,
+      "module": "unittest.mock",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_resume.py",
+      "line": 11,
+      "module": "paperlab.replay",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_resume.py",
+      "line": 12,
+      "module": "paperlab.storage",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_resume.py",
+      "line": 13,
+      "module": "test_lab",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_star.py",
+      "line": 5,
+      "module": "json",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_star.py",
+      "line": 6,
+      "module": "tempfile",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_star.py",
+      "line": 7,
+      "module": "unittest",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_star.py",
+      "line": 8,
+      "module": "datetime",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_star.py",
+      "line": 9,
+      "module": "pathlib",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_star.py",
+      "line": 10,
+      "module": "unittest.mock",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_star.py",
+      "line": 11,
+      "module": "urllib.parse",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_star.py",
+      "line": 13,
+      "module": "test_forward",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_star.py",
+      "line": 14,
+      "module": "test_contract_v2",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_star.py",
+      "line": 15,
+      "module": "paperlab.forward",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_star.py",
+      "line": 16,
+      "module": "paperlab.market_rules",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_star.py",
+      "line": 17,
+      "module": "paperlab.native",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_star.py",
+      "line": 18,
+      "module": "paperlab.replay",
+      "level": 0
+    },
+    {
+      "file": "tests\\test_star.py",
+      "line": 19,
+      "module": "paperlab.storage",
+      "level": 0
+    }
+  ],
+  "platformAndAbsolutePathSites": [
+    {
+      "file": "src\\paperlab\\adapter.py",
+      "line": 9,
+      "source": "SOURCE = Path(\"E:/Xuntian/Research/2026-10-21_原对象真分钟与末帧差异/九只原生1m全部bar白名单.json\")"
+    },
+    {
+      "file": "src\\paperlab\\source_evidence.py",
+      "line": 14,
+      "source": "ORIGINALS = Path(\"E:/Xuntian/Research/2026-10-19_既有API全面接入\")"
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 52,
+      "source": "if os.name == \"nt\":"
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 53,
+      "source": "import msvcrt"
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 54,
+      "source": "msvcrt.locking(fd, msvcrt.LK_NBLCK, 1)"
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 56,
+      "source": "import fcntl"
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 57,
+      "source": "fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)"
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 65,
+      "source": "if os.name == \"nt\":"
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 66,
+      "source": "import msvcrt"
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 67,
+      "source": "msvcrt.locking(fd, msvcrt.LK_UNLCK, 1)"
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 69,
+      "source": "import fcntl"
+    },
+    {
+      "file": "src\\paperlab\\storage.py",
+      "line": 70,
+      "source": "fcntl.flock(fd, fcntl.LOCK_UN)"
+    },
+    {
+      "file": "tests\\test_resume.py",
+      "line": 3,
+      "source": "import subprocess"
+    },
+    {
+      "file": "tests\\test_resume.py",
+      "line": 91,
+      "source": "subprocess.run([sys.executable,\"-c\",code,d],check=True,timeout=20)"
+    }
+  ],
+  "linuxTested": false
+}

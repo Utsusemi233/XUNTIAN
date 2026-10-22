@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+auth.json
+credentials.json
+replica_keys.dpapi
+private_originals/
+*.pyd
+*.dll
+# Do not ignore writer.lock: it is one of the eight copied account files.

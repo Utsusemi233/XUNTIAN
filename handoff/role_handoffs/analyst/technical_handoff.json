@@ -1,0 +1,3643 @@
+{
+  "python_executable_observed": "C:\\Users\\17835\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "python_version": "3.12.10",
+  "sqlite_library_version": "3.49.1",
+  "database_path": "E:\\Xuntian\\Research\\2026-10-19_J全历史重学\\历史重学索引.sqlite",
+  "read_only_connection_used": true,
+  "journal_mode_observed": "delete",
+  "quick_check": [
+    [
+      "ok"
+    ]
+  ],
+  "sidecars_present": [],
+  "schema": [
+    {
+      "type": "index",
+      "name": "message_timeline",
+      "sql": "CREATE INDEX message_timeline ON messages(day,sourceTime,gid,seq)"
+    },
+    {
+      "type": "index",
+      "name": "sqlite_autoindex_actual_reads_1",
+      "sql": null
+    },
+    {
+      "type": "index",
+      "name": "sqlite_autoindex_messages_1",
+      "sql": null
+    },
+    {
+      "type": "index",
+      "name": "sqlite_autoindex_progress_1",
+      "sql": null
+    },
+    {
+      "type": "index",
+      "name": "sqlite_autoindex_sources_1",
+      "sql": null
+    },
+    {
+      "type": "index",
+      "name": "sqlite_autoindex_variants_1",
+      "sql": null
+    },
+    {
+      "type": "table",
+      "name": "actual_reads",
+      "sql": "CREATE TABLE actual_reads(gid TEXT,id TEXT,batch TEXT,readSession TEXT,note TEXT,PRIMARY KEY(gid,id))"
+    },
+    {
+      "type": "table",
+      "name": "messages",
+      "sql": "CREATE TABLE messages(gid TEXT,id TEXT,seq INTEGER,sourceTime TEXT,day TEXT,isJ INTEGER,system INTEGER,media INTEGER,path TEXT,ordinal INTEGER,textHash TEXT,PRIMARY KEY(gid,id))"
+    },
+    {
+      "type": "table",
+      "name": "progress",
+      "sql": "CREATE TABLE progress(day TEXT,gid TEXT,state TEXT DEFAULT 'PENDING_RELEARN',readRecords INTEGER DEFAULT 0,PRIMARY KEY(day,gid))"
+    },
+    {
+      "type": "table",
+      "name": "sources",
+      "sql": "CREATE TABLE sources(path TEXT PRIMARY KEY,sha256 TEXT,bytes INTEGER,gid TEXT,records INTEGER,earliest TEXT,latest TEXT)"
+    },
+    {
+      "type": "table",
+      "name": "variants",
+      "sql": "CREATE TABLE variants(gid TEXT,id TEXT,path TEXT,ordinal INTEGER,textHash TEXT,UNIQUE(gid,id,path))"
+    }
+  ],
+  "identity": {
+    "J_uid": "u_y3zSTwG2cZaAx40SC9cebg",
+    "J_uin": "2694425569",
+    "canonical_parent_key": [
+      "gid",
+      "id"
+    ],
+    "ids_preserve_as": "TEXT_STRINGS_AVOID_JS_2_POW_53_PRECISION_LOSS"
+  },
+  "canonical_source_locator": {
+    "table": "messages",
+    "fields": [
+      "path",
+      "ordinal",
+      "gid",
+      "id",
+      "textHash"
+    ],
+    "json_binding": "messages[ordinal]，必须核id与源SHA；seq单独不唯一"
+  },
+  "time_convention": "sources UTC Z；本地+08；图时钟/消息时钟/分钟标签分开；不改写原时钟",
+  "read_session": "ACTIVE_CODEX_SUCCESSOR_20261021T111913_cf704440",
+  "historical_helper_inventory": [
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月1日末适配前六工具快照\\准备接续阅读段_9月1至1800有限支持.py",
+      "fresh_sha256": "cbc6a7d2c243718e1b771707ba38c7ffa9a42526f821d161e685d496658e32fd"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月1日末适配前六工具快照\\接续阅读_9月1至1800有限.py",
+      "fresh_sha256": "377f9c2cf1739814bb15a350aca6bcaa7ba18429af471a3e0290a565e789ff4a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月1日末适配前六工具快照\\接续阅读_9月1至1800有限_简式.py",
+      "fresh_sha256": "458b7c275e713611b5c7643031f54b86c78c95a05585e3fa96051035454f3e09"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月1日末适配前六工具快照\\登记已实际阅读段_9月1至1800有限支持.py",
+      "fresh_sha256": "a7374b3c5b236523c8c7436f8fcfcf1711f144561ff1328a2a5ecdaf2e34f6fe"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月1日末适配前六工具快照\\登记接续_9月1至1800有限.py",
+      "fresh_sha256": "890a8550be8c3506820283fc81255148957dd3b1dee6fce3ed7046285054ee1c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月1日末适配前六工具快照\\追加理解并登记_9月1至1800有限.py",
+      "fresh_sha256": "f2e8cfb9337dd4c73203e8342cea481185ef9d1e97441f9838a7af231a74ebca"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2日末适配前六工具快照\\准备接续阅读段_9月2至1400有限支持.py",
+      "fresh_sha256": "c2ec8db80134f274dce80c78f272e9cffe3157896fae4d16041780ece3791ce5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2日末适配前六工具快照\\接续阅读_9月2至1400有限.py",
+      "fresh_sha256": "1b0ca6b720e2040e2437182c719bad7db39dd5107d270db165ecca41ab6ba611"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2日末适配前六工具快照\\接续阅读_9月2至1400有限_简式.py",
+      "fresh_sha256": "1f7afab15c958905658b25203952361e16ba4e1ae8f86fa337f1c3e53be0bfa0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2日末适配前六工具快照\\登记已实际阅读段_9月2至1400有限支持.py",
+      "fresh_sha256": "0793c8fa5e42277470b0204074c26c7684b3afb21f183f9823578411a188d9cc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2日末适配前六工具快照\\登记接续_9月2至1400有限.py",
+      "fresh_sha256": "9b44cb08a04120ba0075cda23e1db9ded70931f1ed7e41c9b267c66ee8dc5f8d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2日末适配前六工具快照\\追加理解并登记_9月2至1400有限.py",
+      "fresh_sha256": "b0b02030f592c7f8837a711d67525c7f286a14fa56019aaea717484cdea1ee56"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至0930适配前六工具快照\\准备接续阅读段_9月1日末有限支持.py",
+      "fresh_sha256": "97310d00cbf4e415ee7f2f16351e614660b9e1096b30adc1fcae0b255edc1ce9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至0930适配前六工具快照\\接续阅读_9月1日末有限.py",
+      "fresh_sha256": "e75f5b487a108ae2707fd61c9904c76c0dbf2a49ffdcc6b1b95847f79888dda5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至0930适配前六工具快照\\接续阅读_9月1日末有限_简式.py",
+      "fresh_sha256": "3d6d16b84b4369220f3db391689dca437b6222803c4f143df49e033af60060bc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至0930适配前六工具快照\\登记已实际阅读段_9月1日末有限支持.py",
+      "fresh_sha256": "fa319b0a8f9fac3c62270d502a95a64b92c5a501465fac0abf774e04b9daab6a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至0930适配前六工具快照\\登记接续_9月1日末有限.py",
+      "fresh_sha256": "c331e3f91add29e3e6ab005f9c5341d0fdf66e88193660453f12e72654aa4e77"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至0930适配前六工具快照\\追加理解并登记_9月1日末有限.py",
+      "fresh_sha256": "c25945b33c17c05d3280fbf86e4b9dc35e674cfd6a729c24e40e02b6a7290b89"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1030适配前六工具快照\\准备接续阅读段_9月2至0930有限支持.py",
+      "fresh_sha256": "5b8653febfc0d63dd81bdf1e63fc01af8b61c8eac42f3e3284e8320b4c39f4e0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1030适配前六工具快照\\接续阅读_9月2至0930有限.py",
+      "fresh_sha256": "542f0d6d85d32c06ac392e83bd8719c0c017695c7666ceef4ffe2bf904902f31"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1030适配前六工具快照\\接续阅读_9月2至0930有限_简式.py",
+      "fresh_sha256": "67b66e142df86c4b06afcc4b3350c83ca946790623853c41dbff8e7562faf665"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1030适配前六工具快照\\登记已实际阅读段_9月2至0930有限支持.py",
+      "fresh_sha256": "8596b67caa0c5cc5ffdd064b0517eba55f510b02d44521e36f95393b34038a7a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1030适配前六工具快照\\登记接续_9月2至0930有限.py",
+      "fresh_sha256": "4623eb748e1eca685e90bfa531db2216a377df265ff19cbf027c7fe28c9d6e54"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1030适配前六工具快照\\追加理解并登记_9月2至0930有限.py",
+      "fresh_sha256": "275884bf9b5c928398b4afeb292c3e95a475bed230f634754320127e253aad14"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1130适配前六工具快照\\准备接续阅读段_9月2至1030有限支持.py",
+      "fresh_sha256": "47b92584ca7fe87d4e0f6dd1428b5abd5bb4b8d28a636bc370090b8f073f7f8f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1130适配前六工具快照\\接续阅读_9月2至1030有限.py",
+      "fresh_sha256": "3a1f7111838969f2005cafbd70551ea9f8f5cbea2033c2297b9824c6350fdfa3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1130适配前六工具快照\\接续阅读_9月2至1030有限_简式.py",
+      "fresh_sha256": "3a00013ccfe382ff46fa9072456c5c795ecffd095554558069354ea6dc4f6961"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1130适配前六工具快照\\登记已实际阅读段_9月2至1030有限支持.py",
+      "fresh_sha256": "47d8dfceb45ac169d23b08bb9238b2ccab5fc519cf70dc3f4bc7c9fd219ad838"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1130适配前六工具快照\\登记接续_9月2至1030有限.py",
+      "fresh_sha256": "498a12e79da73325c4d86b48e3e1cad4afb24f3b9b4d5eb12e79f64f9d74568c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1130适配前六工具快照\\追加理解并登记_9月2至1030有限.py",
+      "fresh_sha256": "eb93de68df4c38600310f87139510cd93656a92a99089638d2bcb17ade72455a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1400适配前六工具快照\\准备接续阅读段_9月2至1130有限支持.py",
+      "fresh_sha256": "e85f2b7f916245c22d752ddb4f3187faa102b5a2e8e604d5ee8e0cbc1aad062b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1400适配前六工具快照\\接续阅读_9月2至1130有限.py",
+      "fresh_sha256": "ea050454afc855f46abf9d1efed6b8479688b669eb55af4249cde962a8459a51"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1400适配前六工具快照\\接续阅读_9月2至1130有限_简式.py",
+      "fresh_sha256": "2862683c7b2bb38ca013fdfe304eb5369c32b78228a3aa245d70f5605fa04dec"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1400适配前六工具快照\\登记已实际阅读段_9月2至1130有限支持.py",
+      "fresh_sha256": "01610d9e8f2eaef29958527d741d8798ce8aa87e5ac5af94e1a34ed44dbbee8b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1400适配前六工具快照\\登记接续_9月2至1130有限.py",
+      "fresh_sha256": "2e35d20466005448e260a202580ca62594ca8b9b6da9404464762cc24573b795"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月2至1400适配前六工具快照\\追加理解并登记_9月2至1130有限.py",
+      "fresh_sha256": "95530948db06a77545e2cb9ee2c1c0294b2e7b6f398273e16b8effd33877e459"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至0930适配前六工具快照\\准备接续阅读段_9月2日末有限支持.py",
+      "fresh_sha256": "e8e9cca6f954efd306d1a2dc5cbd2165a4da29ea9e96ab5bbad8e9571b714368"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至0930适配前六工具快照\\接续阅读_9月2日末有限.py",
+      "fresh_sha256": "af4c9894e3ef6ec8c47c32ae242e0099af329d0318cbe55b39b65c90f8452e76"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至0930适配前六工具快照\\接续阅读_9月2日末有限_简式.py",
+      "fresh_sha256": "4c4f53325cc37325a061be0da71360f963b4590f9403b1090c65a39b4b068337"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至0930适配前六工具快照\\登记已实际阅读段_9月2日末有限支持.py",
+      "fresh_sha256": "737be5907b4d464239263ff8c888ae6e932651dc9f94a2d56d78613769abbb7f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至0930适配前六工具快照\\登记接续_9月2日末有限.py",
+      "fresh_sha256": "40203e39f90510942fa28e667aaa43659c250c3e2e537832bdc25112a46527d3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至0930适配前六工具快照\\追加理解并登记_9月2日末有限.py",
+      "fresh_sha256": "6e6930544a31396a903e6c37cf067bfd63f1afa55aabc40903a0a3fa7584ce64"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1000适配前六工具快照\\准备接续阅读段_9月3至0930有限支持.py",
+      "fresh_sha256": "71957ef08c5e356bd6da7ed99d41b28a877d92dc463f828d6c8cf08956bf3603"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1000适配前六工具快照\\接续阅读_9月3至0930有限.py",
+      "fresh_sha256": "65a213ab8aa23218dca6cff3dc184efdd506b6c20ac1ab2aab916bdde008f126"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1000适配前六工具快照\\接续阅读_9月3至0930有限_简式.py",
+      "fresh_sha256": "3c5a30140bb4356f147c0f180cb526d25bdadafdcc7104793b38c330f7bcb6c6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1000适配前六工具快照\\登记已实际阅读段_9月3至0930有限支持.py",
+      "fresh_sha256": "6e36ac554c9a75e5e3f6a3c464ea9f85e6dd5e44de0b3c55babc5007e9c2435f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1000适配前六工具快照\\登记接续_9月3至0930有限.py",
+      "fresh_sha256": "d10fb48e11e798bc11b2c25938f9a5e9c09a631fe308a8206fd0a6626393e710"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1000适配前六工具快照\\追加理解并登记_9月3至0930有限.py",
+      "fresh_sha256": "33e609bcff71e761f915e967e72966ce25cfe6436cc2c98ad9f7fb221558858f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1030适配前六工具快照\\准备接续阅读段_9月3至1000有限支持.py",
+      "fresh_sha256": "fc374c1eb1448e9d3e03117240ff1a9b46d4f0a3bb5e53851fcf1535c5177e2d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1030适配前六工具快照\\接续阅读_9月3至1000有限.py",
+      "fresh_sha256": "36c4d138efe221598191c9fd5ab4a7793818066c0279e722b928009fab84b812"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1030适配前六工具快照\\接续阅读_9月3至1000有限_简式.py",
+      "fresh_sha256": "f4be70ff0b81d076624aa9f22439477d3a182c858fb1af1d2fbb803ff20042c6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1030适配前六工具快照\\登记已实际阅读段_9月3至1000有限支持.py",
+      "fresh_sha256": "4c4e25ded7d457d2e4ede427c1bbe6671e4759a473e649956f5bbe27fb5d0fae"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1030适配前六工具快照\\登记接续_9月3至1000有限.py",
+      "fresh_sha256": "b46548798477b2cdd90ba07ef29ea53529249fd9d1e30a0cfa1f64169c83c47d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1030适配前六工具快照\\追加理解并登记_9月3至1000有限.py",
+      "fresh_sha256": "1c553caa09d71d5374fa842a8ddcdb8dae40601c29c068d026ffc4f82d2ee848"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1100适配前六工具快照\\准备接续阅读段_9月3至1030有限支持.py",
+      "fresh_sha256": "f5a7a1d4b9243ecc7aac998a9a74611ae3e5a8b1e3e040036002b1c5db0a0be5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1100适配前六工具快照\\接续阅读_9月3至1030有限.py",
+      "fresh_sha256": "f3e9677cddad62d42240e5307fdb3f662e8169ff83142a63bee30acdb4668161"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1100适配前六工具快照\\接续阅读_9月3至1030有限_简式.py",
+      "fresh_sha256": "3cb7dd1b05a47b03fbf6767d19a04dec5ea6187067a1a49c9c7e19bc93e0ad27"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1100适配前六工具快照\\登记已实际阅读段_9月3至1030有限支持.py",
+      "fresh_sha256": "20a21c2f5ae199ce924fedb8990723af8c873657b022b52a5411296363038065"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1100适配前六工具快照\\登记接续_9月3至1030有限.py",
+      "fresh_sha256": "92d2888cc5ec627785727365d72635d15f580852ebe0d2dc297cf8ffda0a1ead"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1100适配前六工具快照\\追加理解并登记_9月3至1030有限.py",
+      "fresh_sha256": "395d01ffe95cf54a8a9c5ec3d2d02cb45c44030b7165fee311160d46e41a84d0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1115适配前六工具快照\\准备接续阅读段_9月3至1100有限支持.py",
+      "fresh_sha256": "18d9ec5479710110f89c448fc4dfdfb43053f119967ded5fb7975e121ba4bcb0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1115适配前六工具快照\\接续阅读_9月3至1100有限.py",
+      "fresh_sha256": "1089211123096c91b985e0ac7f1e7582d2ef7b3af9411a83a6f86d9546f04894"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1115适配前六工具快照\\接续阅读_9月3至1100有限_简式.py",
+      "fresh_sha256": "7af18e6f9b740e1cc74cf185b5726a56a5bdb9119a3c4cfa78bf410b170d7ce7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1115适配前六工具快照\\登记已实际阅读段_9月3至1100有限支持.py",
+      "fresh_sha256": "c54548be178d06e8e7ece0312f7959a2614c6a6687552c221eae0a5ea8788436"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1115适配前六工具快照\\登记接续_9月3至1100有限.py",
+      "fresh_sha256": "baa0f0a1367547d902e90897f8a28b99853af36fb5f7c99e8155dea59560e3ce"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1115适配前六工具快照\\追加理解并登记_9月3至1100有限.py",
+      "fresh_sha256": "2e84a82c33109351b3c7e422d587515779b8ae09734e5aa4b34056f85e8e89b7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1130适配前六工具快照\\准备接续阅读段_9月3至1115有限支持.py",
+      "fresh_sha256": "3b2f331ee85d87c30eef9a3005ddcbf1f4ecb23f543dfe4c015be7fac3f90595"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1130适配前六工具快照\\接续阅读_9月3至1115有限.py",
+      "fresh_sha256": "270b7c56a1f4f9ce4bc74bb62dff13f1401e4a39cd3bc6bb36928e0311e34f57"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1130适配前六工具快照\\接续阅读_9月3至1115有限_简式.py",
+      "fresh_sha256": "7193a66f413ee72d22862c673c3e21fc045eed53e90cb8182cb7f4a46fd2d003"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1130适配前六工具快照\\登记已实际阅读段_9月3至1115有限支持.py",
+      "fresh_sha256": "a1c1c4f6d1b26307cade1063bcb5e8d873bb8b4ce0ce23280f1c0d3cfd89188b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1130适配前六工具快照\\登记接续_9月3至1115有限.py",
+      "fresh_sha256": "5d5a804747af63a09210be373fa980f0c1ec27dce90de8af4412b1a148d9d4df"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1130适配前六工具快照\\追加理解并登记_9月3至1115有限.py",
+      "fresh_sha256": "39501418e1aa0aa8a2f044225ab405b363ec0c3c7d3be77e666a62edf384c292"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1300适配前六工具快照\\准备接续阅读段_9月3至1130有限支持.py",
+      "fresh_sha256": "5e3fe69df4e124538b104c4d8bd28045e215b13d591deb1cbb51a3c427df0fab"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1300适配前六工具快照\\接续阅读_9月3至1130有限.py",
+      "fresh_sha256": "651433b5dc934bc41c3ece9804e482ef3319db5046a58c7737bd349abae07d0f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1300适配前六工具快照\\接续阅读_9月3至1130有限_简式.py",
+      "fresh_sha256": "21ef4d07c12625ba882079b834c423e33a2a28078d9a736adccc104983bef6a1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1300适配前六工具快照\\登记已实际阅读段_9月3至1130有限支持.py",
+      "fresh_sha256": "488ef2832d446198e4ae97419c31b37c507e53a797617a8ea6705e6a679d91ac"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1300适配前六工具快照\\登记接续_9月3至1130有限.py",
+      "fresh_sha256": "efe01dea17dc37f9d5ab88353cfc5545c7688ae99d25bbe34063244ac12eb716"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1300适配前六工具快照\\追加理解并登记_9月3至1130有限.py",
+      "fresh_sha256": "555098f2f22e819cf286797845f79972b21e86ec70aa13e6b0ace5f2aa5877b0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1400适配前六工具快照\\准备接续阅读段_9月3至1300有限支持.py",
+      "fresh_sha256": "95c12d4744e5b6fab970822480cd5ee695073c77681705b2cc27fd9e5381ca33"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1400适配前六工具快照\\接续阅读_9月3至1300有限.py",
+      "fresh_sha256": "d31cc77cc20d99c01bf1adefcdb507a0bc4714f94ac4126285f3adeacc4c4c63"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1400适配前六工具快照\\接续阅读_9月3至1300有限_简式.py",
+      "fresh_sha256": "f16fd8db0727cec00cfd984213877c6df955b73172b8dd47e80ad8299bff9a7d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1400适配前六工具快照\\登记已实际阅读段_9月3至1300有限支持.py",
+      "fresh_sha256": "a92143e5f5f2abd7f1938a0cac83f069fdf987d229caf7bcdbeb12b2b5e68385"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1400适配前六工具快照\\登记接续_9月3至1300有限.py",
+      "fresh_sha256": "17159d8f8a4d4ee363cb7879babad3dc75b50ab4b8131b1d480b38401bb309b3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1400适配前六工具快照\\追加理解并登记_9月3至1300有限.py",
+      "fresh_sha256": "bff752935fc3ad95431c321256c9e35f909fbdb6abb75c6b7b0c7ced9639ee9a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1440适配前六工具快照\\准备接续阅读段_9月3至1400有限支持.py",
+      "fresh_sha256": "3927d9cb26d41f27dd174617bdade0f9286ce4a7b87867eb2e0e389bef808383"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1440适配前六工具快照\\接续阅读_9月3至1400有限.py",
+      "fresh_sha256": "7d5e4ce5ff18985a01c5d55d602fbe0c19dc65f5223f7b9ce04f260957bab5f9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1440适配前六工具快照\\接续阅读_9月3至1400有限_简式.py",
+      "fresh_sha256": "b151e4b5fb8af40e3f47c6795cca7a1ef8673d0411f345077e2c4d3a3ab6acb2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1440适配前六工具快照\\登记已实际阅读段_9月3至1400有限支持.py",
+      "fresh_sha256": "f308e0f1ca78025fda8944a21ed8a95de070c953410ea43330c5d1f625f58929"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1440适配前六工具快照\\登记接续_9月3至1400有限.py",
+      "fresh_sha256": "5a6d80e9147185be14946899ced5eb9f34cae10dc4c867f93741c42479d2069e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\9月3至1440适配前六工具快照\\追加理解并登记_9月3至1400有限.py",
+      "fresh_sha256": "5a0daf63916c7da07a492c5e60e84fb240e38ae4431e7b47a50cb708d7189929"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H776六条边界前_准备工具原字节.py",
+      "fresh_sha256": "3d9af821f0e360e67c747f67d7495972c28a4bb593a502279ff45b9d05e2fdd1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H776六条边界前_登记工具原字节.py",
+      "fresh_sha256": "30fa2c34e2ae6b70ffceeb3145c57a20e40bb0bc214df0ca9f20dd7c0285ebbe"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H776六条边界第二次前_准备工具原字节.py",
+      "fresh_sha256": "7c86fcce7c4e752e84e51e643c9ed6e0e6e3b903dccc4b44c0f468874ac27847"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H810至H812_停点落盘.py",
+      "fresh_sha256": "80fdd894ff8d86c29e595e5f7ad9a08dd38ef6c05c1292d2fcea1bd6c71386e1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H813七图适配前_登记器原字节.py",
+      "fresh_sha256": "314a943d088706276c0bfb1e25308c5445509423e7b7b2907c6912834f2a50cb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H813至H814_停点落盘.py",
+      "fresh_sha256": "4e7274a6f8e9fdee367b2410e49c552b70fc067fd546917fe969001a6c88b67c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H815至H817_停点落盘.py",
+      "fresh_sha256": "719fd0f50b2097f7a2dc61ed1d07f59aa2adb6faf0d9041ef03e2aec2622312e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H818至H822_停点落盘.py",
+      "fresh_sha256": "72aad74ba80c2f92e4c272160f0ea3aa56096baad1f92fe8dc37cf14381923bf"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H823至H828_停点落盘.py",
+      "fresh_sha256": "346f9d3ab3ed1e7dc3cc9a4c25c02c581b3059a95c8780e608ad74fb23e922fa"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H829至H831_停点落盘.py",
+      "fresh_sha256": "d2f5e696c4f5dc1133991a935c29c17a541e96971540ef1329d8d9b380590911"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H832_停点落盘.py",
+      "fresh_sha256": "93bfaef77752c2b027c73d83393d4b401b77ea9b7c55dc78ccadd12b1cf7e52b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H833_停点落盘.py",
+      "fresh_sha256": "ca022be42f3708f6aeb1f4e889c33cf7782fdc52cd6632c757828ae9f3616896"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H833十一父适配前_准备接续阅读段_8月28支持.py",
+      "fresh_sha256": "935306ac7eb6afdd1cb4e19854f1ae508c5ff2bb93bcd4d8b4bc362e9a8e6370"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H833十一父适配前_登记已实际阅读段_8月28支持.py",
+      "fresh_sha256": "314a943d088706276c0bfb1e25308c5445509423e7b7b2907c6912834f2a50cb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H834_停点落盘.py",
+      "fresh_sha256": "d222d23bc105458c02f77e043ccf806d2d0c50b9adbbe71af0284d17034e7435"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H858_回核已读周末原句.py",
+      "fresh_sha256": "43850200a9cabb06eb32f5340de6cc78c5833a4b0d6bb08e5e26d9f56d68351d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H879首次日期入口最小适配.py",
+      "fresh_sha256": "6b63fb662e8280e951398806c8b252d53f9bfa3c69675caeb6959485d7c294c3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H879首次日期适配前快照\\登记已实际阅读段_9月2至0930有限支持.py",
+      "fresh_sha256": "ea7e0441ba453512e391d10d1d4859f4db8534b4037b1449a8a2249bc2b432f8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H945至H946_安全分段显示.py",
+      "fresh_sha256": "accffe1c03cff6e09172512425b739f2d6579d09331c774b39e018f1f61592e4"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H947至H948_安全分段显示.py",
+      "fresh_sha256": "84c415196ab44b9b549c687e848410b08a3591d1866789faf545906d8656c43b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H949至H950_安全分段显示.py",
+      "fresh_sha256": "beba6fd59ac18c25fcfcee356279c4e78f444a333ac7c0c07167027a3b537221"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H951至H952_安全分段显示.py",
+      "fresh_sha256": "04aa2dfc88cdba127492bd7c6cca87a95c9b42a678daaf8914d80b13bd237cde"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H953_安全分段显示.py",
+      "fresh_sha256": "f5ddf32f5d27559cdde7b489f5679122cc13a64f6d0c811ca43ed4f8914b34f0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H954至H955_安全分段显示.py",
+      "fresh_sha256": "1872bc5df42c9b7aef70dbd30629ce3abb79cbe32d4f0e577b55825cc7f7e7c9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H956_安全分段显示.py",
+      "fresh_sha256": "385c1d6758d41304177c522b0fa5e2e04f76647491112e7e80ea2f37a166391f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H957_安全分段显示.py",
+      "fresh_sha256": "f1f467c718dec032c7cf57c7de27b43b347ff674904f3f98324291051b8ace1a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H958_安全分段显示.py",
+      "fresh_sha256": "234f78e4233ff8223f3927a3851b8905df030dc4a739dab871a81177dfaaec8d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H959_安全分段显示.py",
+      "fresh_sha256": "2e611af01068c326611be5a1fcaa5e235bb86432b1838286b803eda165cff70b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H960_安全分段显示.py",
+      "fresh_sha256": "6f0bc4f1899267d3d5a75883cba580f26e7e6bcfd136022dabe86c8c64a32cf2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H961_安全分段显示.py",
+      "fresh_sha256": "655592cac3fe38027824cbd779996e775c85df0901d4e067abde897af625f37d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H962_安全分段显示.py",
+      "fresh_sha256": "e47c66d2016b14c95e301a876b6ee4942276cb322240361e3796eb5251aaa3ef"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H963_安全分段显示.py",
+      "fresh_sha256": "543517858568a4487705c3d86e78924e36afbda49311cff0701634dd220b731c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H964_分段图像核查.py",
+      "fresh_sha256": "e02b69a4c5488605838fc55012ebb3a3f549cb20a48610574cd63bcced8f075d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H964_安全分段显示.py",
+      "fresh_sha256": "95b4e43061d73436f4995ea58bbc28ad10d78a48e774439b4fb64ee79844722e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H965_分段图像核查.py",
+      "fresh_sha256": "4d0e145d10cb77ca3d95fa632c2daeb22d7a168bd133272e841351770743e717"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H965_安全分段显示.py",
+      "fresh_sha256": "878a8552355ca9c490542116cf45efe4a43f792ae465c8f54b4a57c5de9cde45"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H966_分段图像核查.py",
+      "fresh_sha256": "b4570c41ecd0aa72e27de71866722de4519bddb2c0346b2ae48b4e73795360d1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H966_安全分段显示.py",
+      "fresh_sha256": "c82ff58561cfbac0a6ad2e48fb20529c1b43d5e7aa66a31ea5ebfb3150e0527a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H967_分段图像核查.py",
+      "fresh_sha256": "d304cfad84613c03d56cf28b5cdda7eb133d71019908066984fac4b47a9bba32"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H967_安全分段显示.py",
+      "fresh_sha256": "a5c029d64690d3e1e9c69ea778a1feca23f8195125bf18f06cc2641b5f1f870e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H968_分段图像核查.py",
+      "fresh_sha256": "794740f70569853785bb686167be19fb93bbff8c2ff10bdb4c1fe06985c62040"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H968_安全分段显示.py",
+      "fresh_sha256": "effcfe5c80bec2dd07fdf9be7608ce8fd1bed6bacc2ee34333186ae9d0f6e6e7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H969_分段图像核查.py",
+      "fresh_sha256": "ade4203c59a8c1c686686af0549142539d9ea67694128726ff083526a25fa589"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H969_安全分段显示.py",
+      "fresh_sha256": "b153f7da7ea37311c46e3057e3391ba7e6715757f0101b9e66d88bef21d26853"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H970_分段图像核查.py",
+      "fresh_sha256": "07183609a486ae7f0c34494ef5edf9a633765b5c79633bc1673154cde2b1d176"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H970_安全分段显示.py",
+      "fresh_sha256": "9845528ca9945d21e66357b77be05b1a22ca1e68410586099b77bbf1bd125437"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H971_分段图像核查.py",
+      "fresh_sha256": "b2d98e239f29bf72eff10fd08b175d55df0ec61f440766ae1a9ae2e9296bfec1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H971_安全分段显示.py",
+      "fresh_sha256": "768c03fedeb538f513ba2948ac5266d79d96ff58219feb344bd51081266ef58b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H972_分段图像核查.py",
+      "fresh_sha256": "4e2f342d9e7af42e15f7f35bd9cb87707ff95ab3be71a429ec662f583a89e16f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H972_安全分段显示.py",
+      "fresh_sha256": "f96b0c790f65d8a38ea345cd48dc5c5e2be573c7243a715090027f1c4878ae0e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H973_分段图像核查.py",
+      "fresh_sha256": "efdd4c722b933f61d8138fe6a5cd3c349acb594c4a52f756ef7feffe46f9acf7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H973_安全分段显示.py",
+      "fresh_sha256": "eeb6ea8d2612d7a8cfaf617e27ac88b612b39bed18e246ff62c29fb708784281"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H974_分段图像核查.py",
+      "fresh_sha256": "d7828a0cb32b91e4213b474df31362cdd94753e96fdb25b3602904cb77a7617a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H974_安全分段显示.py",
+      "fresh_sha256": "b75853d63ff9f3cd96a8a6061b5c383a8a2f8d2bcb40090f77f1c6258e1ff7eb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H975_分段图像核查.py",
+      "fresh_sha256": "62dc2ae6ba85fc3b5d7b07fbb93738c406287252ffd81ec62b79df1a5aabac50"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H975_安全分段显示.py",
+      "fresh_sha256": "693b31d677d03f2ed4f23e82c68b6d0723355c9e78947121b5b94ba87299ec5c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H976_分段图像核查.py",
+      "fresh_sha256": "35c0fe474eec82a4059eb3fd8465800a1d51d8289673e02431b52dd39cb2f37d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H976_安全分段显示.py",
+      "fresh_sha256": "ba72dabf32ad511de7e7f54e110eceb53cafeb8d4a78a8ab1263699fe2518655"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H977_分段图像核查.py",
+      "fresh_sha256": "71ee87ca0b5d1904a438fb127a6f23ed1ecccc0421e882826ffcdfa8de2eac60"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H977_安全分段显示.py",
+      "fresh_sha256": "b97a69efc0af43a9f8484d55cb612af677edda08709a067e64fe2921025b704e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\三股13时30至14时00_迟到主备比较追加.py",
+      "fresh_sha256": "114f839d8a1b81ee19b399176bc8a85b1a87b03377a852577d57101e32b3cfc8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\保存H890正文前双倾向.py",
+      "fresh_sha256": "74dab3abfc27581aa71bd6dc80dfa26240c6f168977f123082d3d6a7f56dabd5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\保存H895正文前双倾向.py",
+      "fresh_sha256": "b1cc3cb1c1f50f398b483f79ff53616af51e58dcc1b1dc39c754a7ec87c7f15e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\保存H899日末接续.py",
+      "fresh_sha256": "f2a5a29867d91854b7853c21e198e78a6b012d93c387e9c140176d1808d61f50"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\保存H900盘前接续.py",
+      "fresh_sha256": "1495175e3ce2673114c8cd4c2c5df91899b6d627b9cae33aa587357bfa3fb3d2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\保存H901至H902开盘接续.py",
+      "fresh_sha256": "c7069e7b630c4c3543261fe6caa5ea58251d9481a446a94f3e53ed9c8b8d8bb0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\保存H902正文前想法.py",
+      "fresh_sha256": "e8df41feab42bf2e40307a5d4195e1b3484757b632f8c757a1d73e3de0bec11b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\保存H903至H904接续.py",
+      "fresh_sha256": "777d4aa85b7e4fe516948efed8d92299dedc9c156b8177e98b04dd9149d4be38"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\保存H904正文前想法.py",
+      "fresh_sha256": "87582d65f1b816a4c7eb509ec5ded471b78b7545f416b6c19606fc27b10214ad"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\农业三股14时至15时_迟到原窗追加.py",
+      "fresh_sha256": "2d1fcfdef1afa183f4fbc53b5a889ab4b16812eab080fd160bff2ee76dbeea33"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备8月27支持与闭合指针.py",
+      "fresh_sha256": "d7711c2549b37aedc004bf8c46a7a4eedab83317f51ba680559f63cc10b5bad7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备8月31余185父有限工具.py",
+      "fresh_sha256": "477a188aff1b277c3aa21bff5780d954c288b13c5b123244c4b3b05e66218c4f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备8月31开盘有限工具.py",
+      "fresh_sha256": "2999751cc1f8e0776aee349d0fa87c4ff69eaf520d6f2294175afe82448cc287"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备8月31收盘前有限工具.py",
+      "fresh_sha256": "52c67ce8ca9ce311c65c5041d73ba67475cd51da72d4a35e04fc8080e6a92de8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备8月31早段有限工具与预案凭据.py",
+      "fresh_sha256": "773ddba1a705d3b6b08228ee95bd93187bf6f9a1f1b3ead62afca99622e52fd5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备8月31至1030有限工具.py",
+      "fresh_sha256": "88f4f77fa9f55ff0aec2718a9a17c74ce65871aef4878ee965ee61b02daba997"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备8月31至1130有限工具.py",
+      "fresh_sha256": "1509415ea87772dc6ca25713670b7f3e524d8f0af7efe1c7050ce30cba3fc7e0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备8月31至1300有限工具.py",
+      "fresh_sha256": "0c46833052a18fdd399479483fb035f76d1e93c8f6ffeab44d646ae97e65d1fb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备8月31至1400有限工具.py",
+      "fresh_sha256": "72b0bd188627c03e676af0acd3d0e337cef8a830717b854ec7e38b53b0bad5b5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备8月31至1500有限工具.py",
+      "fresh_sha256": "92d923902c032ef5c3a27e8c9b7b3c42f7de9d9d693c8c1e0c6845e70fbefab1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月1日末有限工具.py",
+      "fresh_sha256": "876971dc7602d1406f2b499576b734870b1268b32f40a66881c0c9850102e738"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月1早段有限工具.py",
+      "fresh_sha256": "6016860d5fcb5d08a134ef810d1194be2c935f623bbeb9f8c3bee066594b9e86"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月1至1000有限工具.py",
+      "fresh_sha256": "55f84d9cecea6b245c3edcdf8518dd901e1dd167a7faaf4ef71d7388fbdcf4a0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月1至1100有限工具.py",
+      "fresh_sha256": "a83d02cc64b0df8df25baee8aebd97f152eec07101aaa1876331c34b959e7659"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月1至1300有限工具.py",
+      "fresh_sha256": "7b32c42f78ab8ea248b48cd1835d11d8c809a81e27b1cc7e623a1776875e94bb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月1至1400有限工具.py",
+      "fresh_sha256": "c03581eb13428526fc0fe2f58f2eeac05e44a348d1c31f455e63e99cdfe809c8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月1至1500有限工具.py",
+      "fresh_sha256": "48a8fcc63162cb9020f309380890246dfe832ee85682e57614a20df132074134"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月1至1600有限工具.py",
+      "fresh_sha256": "126dac8e6c165ab5ffe2445ab950157660d9707eba4c71be725aab1c2ecc939c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月1至1700有限工具.py",
+      "fresh_sha256": "d0eb8d36bfb1851aa912c00a71db98da71879fcff93538cea54a59c9c6ccaaf0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月1至1800有限工具.py",
+      "fresh_sha256": "6046709b041940aa06a56a73e5445863702f711984eb3af6674e773c4baaa979"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月2日末有限工具.py",
+      "fresh_sha256": "ddd784d67b7bfa8485eb6d4c70d87b6aa688f2c68d59e6e9a5e20a82804097a4"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月2至0930有限工具.py",
+      "fresh_sha256": "fc6a491404060cce541e4757d5cbb95f01562ab7b6b44dec4568110f9dc90df2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月2至1030有限工具.py",
+      "fresh_sha256": "906efe579cd6b44adae6756fca499245679037d5fc4516e5cd4236685801b63d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月2至1130有限工具.py",
+      "fresh_sha256": "86d4da51b8678f134c35f591303eba1944b26a40dbbfc3c435ebaff97da15fe1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月2至1400有限工具.py",
+      "fresh_sha256": "734cde4ee48679d10d696330353ca94443772c89c56f9563219c4ccc242592f2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月3至0930有限工具.py",
+      "fresh_sha256": "e98b391419ae74a2215ca4d2c5d845bc1034749b1e41a74a022bcb257aa93554"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月3至1000有限工具.py",
+      "fresh_sha256": "2e51b0034a93b6396b22b2b28055b2801aaaa20a1c1899094e1ad04d4202df0a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月3至1030有限工具.py",
+      "fresh_sha256": "0c81542825ba78c09091908feca3c208ddc4476c1f4a787ec41068d4821058e1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月3至1100有限工具.py",
+      "fresh_sha256": "fe639777dd78db1a039351aada3b61402de4b82f04ea5d5205e044ff247dae29"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月3至1115有限工具.py",
+      "fresh_sha256": "014f725fe3af52248258f0b61c61b446f92a3f88418c29136fb4a4c2b305eecb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月3至1130有限工具.py",
+      "fresh_sha256": "cc83a5fb77e2eea0c63f617941e5d269183af6de8cc1c0fd79e6138e352af4b6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月3至1300有限工具.py",
+      "fresh_sha256": "4df48f2225d231399d82cf5ef72b7f49ee7f5cdaaf861ad6d27690ec9f6a6702"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月3至1400有限工具.py",
+      "fresh_sha256": "a0c1bf66d18a238a8e0d419ff81f81badb99e76be4ffa2c128a7fa848a5aa2b6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备9月3至1440有限工具.py",
+      "fresh_sha256": "02fc224075b8a0ad81ffb2485a3bede4666c1c4b889a7ae38da5b8e56ad5ce85"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备H899日末.py",
+      "fresh_sha256": "3212e3dabc0a0a1484d197398143582b1be3d8ce450d71de92dfe7dcc1140eb5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备H900盘前.py",
+      "fresh_sha256": "306c57698a402ba438e6929774de9f6e321e4ba498967d2fbc7b301e1f6db7f6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备H901至H902开盘.py",
+      "fresh_sha256": "4f1be31e90a289d7578f5b0e3d5ab163e53b9fb71b3c52c8391aa64d284aa09d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备H903至H904.py",
+      "fresh_sha256": "038802d363aa73bf397c5bff0205ac4f11b5a42c1e248cbd62d9217046677fce"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备H905.py",
+      "fresh_sha256": "f4b3f8674a4b6dc09adec0f0193d9dd1e862cbf677ae8967aaf01b15ae0ba798"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备H906.py",
+      "fresh_sha256": "5d722a0a6df0a72393b832bf1711affbd553d154f21f63b199ba23c64f27e2ca"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备H907.py",
+      "fresh_sha256": "37147a502236b7e494369a9d3102fde6e55c90a0c2dcdafca910dc7a1a39196c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备H908至H909.py",
+      "fresh_sha256": "8ae6186451af00adaeac1455caafdad29b8456f04fdc84b3d224f129a22f4680"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备H910.py",
+      "fresh_sha256": "fd0a8a053ea0ead8024c4575032c1a6926764e3b3aee58d325d8bbed1f2cad5e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_8月27支持.py",
+      "fresh_sha256": "e6d384c910dd03a4023466f089c5be1b341d5260f8ba7bc0e754efdccb6a6365"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_8月28支持.py",
+      "fresh_sha256": "935306ac7eb6afdd1cb4e19854f1ae508c5ff2bb93bcd4d8b4bc362e9a8e6370"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_8月29有限支持.py",
+      "fresh_sha256": "788e6e406bc228828ca2aff51509e14228236fad7a9378dd8c38802d4f94f44c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_8月30前120有限支持.py",
+      "fresh_sha256": "35981ee35e04cceec0f9dfb39960cf2241f73d1d3de50d6ac0acfe1cb5aba194"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_8月30后180有限支持.py",
+      "fresh_sha256": "61eaf66d97f0dacd3ac5a109f64b30bbcdc419341ba7eacb0bae602218108793"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_8月30末138有限支持.py",
+      "fresh_sha256": "a8f0490ea1447a0fb5d9dcb7003c057a53f3b417d467ad5841e6a037c94636ee"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_8月31余185父有限支持.py",
+      "fresh_sha256": "730bd9077fa10a873608f2d9d7b97ffaa0335623ea6591372fdd4933cc066b6e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_8月31开盘有限支持.py",
+      "fresh_sha256": "d0413bcb4a772711bcfc9af2f6ecdc2a5e641bd14910ce433727481585663e6f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_8月31收盘前有限支持.py",
+      "fresh_sha256": "71bc9e53ccb308250878b872996a39064497d40bffba025df70f7fbef3a245f7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_8月31早段有限支持.py",
+      "fresh_sha256": "13ac7666a9311333c2bb2c858cdfa5d4a12156d06275855844918af27feb9db9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_8月31至1030有限支持.py",
+      "fresh_sha256": "1025cd4bc1b217b65072c16cc9b581b6fe8f64a7598530132dfab3c64b28ab7b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_8月31至1130有限支持.py",
+      "fresh_sha256": "dff1638b28469c14569121e8a6da69f1228eb8b38f0ad86272f12c301daf06fb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_8月31至1300有限支持.py",
+      "fresh_sha256": "a4ca9f429eba08706ad859544766d0a3ea4280ecfdf97c8dab2265990a6534dd"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_8月31至1400有限支持.py",
+      "fresh_sha256": "0284d05a66b12d118543c79a9bd7370e78d05f990ffc7747e6ff93d93486f797"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_8月31至1500有限支持.py",
+      "fresh_sha256": "4e29fb38a3a484cac2dc87e9c358d74ce0eba31b5ee1523549d60d9c54acf254"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月10日H973240有限支持.py",
+      "fresh_sha256": "7e79f4bb708e3493d2eff8134f9495c2a979c7d7dd111992207b212d3525bee1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月10日H974240有限支持.py",
+      "fresh_sha256": "373e62821cfbdb7ca9168d9d06b733652e04b3746245c11fdd50c53ba4d9cffe"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月10日H975240有限支持.py",
+      "fresh_sha256": "c02f37812ac5230b5698e6dfe1ec164344609d7d786058f92f6825308c9b5c94"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月10日H976240有限支持.py",
+      "fresh_sha256": "cfc8c5a11cec3ce4a0bcbe7a67cf588b889e2631f0ff8dedc590d7b7e913c226"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月10日H977240有限支持.py",
+      "fresh_sha256": "4390fc311a34d3108295f3bcf6fb741709d0174f6e6bdedf13aecd179a7a6993"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月1日末有限支持.py",
+      "fresh_sha256": "97310d00cbf4e415ee7f2f16351e614660b9e1096b30adc1fcae0b255edc1ce9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月1早段有限支持.py",
+      "fresh_sha256": "a9498beaae63d51d2217ccb7f57b409b97f6e506733724ca1ce46ed3024a1eff"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月1至1000有限支持.py",
+      "fresh_sha256": "a8c70d976084a78495b74c9b5e20be88c599d2ea9dfa7297a615f1ab102cd2e2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月1至1100有限支持.py",
+      "fresh_sha256": "06f831126961fb78de7cb2a2003c6aea02e4ae968129446fcab6496ea27a8497"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月1至1300有限支持.py",
+      "fresh_sha256": "7cc41d5c24a8366e82d2a44cec36a6a735bd0246c81e9ad88ae37236dcd80024"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月1至1400有限支持.py",
+      "fresh_sha256": "f8d843a5212ef1eaf7ec6244297bde1528bd8c750f050305e6786e80673bffa8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月1至1500有限支持.py",
+      "fresh_sha256": "8f6e1f60cda38f3537768dd1194ba0282a4dffb6eb2ef17be3574a23e8334e50"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月1至1600有限支持.py",
+      "fresh_sha256": "0f74c2cc4e34a6fa5d7bbbeada778631d1b0f204790eefdb195e5800ea855e3c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月1至1700有限支持.py",
+      "fresh_sha256": "02f2a8dd058917451b0216877e500057b24533e5caec35cbd0bb7540b81008f7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月1至1800有限支持.py",
+      "fresh_sha256": "cbc6a7d2c243718e1b771707ba38c7ffa9a42526f821d161e685d496658e32fd"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月2日末有限支持.py",
+      "fresh_sha256": "e8e9cca6f954efd306d1a2dc5cbd2165a4da29ea9e96ab5bbad8e9571b714368"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月2至0930有限支持.py",
+      "fresh_sha256": "5b8653febfc0d63dd81bdf1e63fc01af8b61c8eac42f3e3284e8320b4c39f4e0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月2至1030有限支持.py",
+      "fresh_sha256": "47b92584ca7fe87d4e0f6dd1428b5abd5bb4b8d28a636bc370090b8f073f7f8f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月2至1130有限支持.py",
+      "fresh_sha256": "e85f2b7f916245c22d752ddb4f3187faa102b5a2e8e604d5ee8e0cbc1aad062b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月2至1400有限支持.py",
+      "fresh_sha256": "c2ec8db80134f274dce80c78f272e9cffe3157896fae4d16041780ece3791ce5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月3日末有限支持.py",
+      "fresh_sha256": "9648e71c6cb21d7942f307cad07a468e2cdc8fe2f392d19b8413ddca68623d5b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月3至0930有限支持.py",
+      "fresh_sha256": "71957ef08c5e356bd6da7ed99d41b28a877d92dc463f828d6c8cf08956bf3603"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月3至1000有限支持.py",
+      "fresh_sha256": "fc374c1eb1448e9d3e03117240ff1a9b46d4f0a3bb5e53851fcf1535c5177e2d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月3至1030有限支持.py",
+      "fresh_sha256": "f5a7a1d4b9243ecc7aac998a9a74611ae3e5a8b1e3e040036002b1c5db0a0be5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月3至1100有限支持.py",
+      "fresh_sha256": "18d9ec5479710110f89c448fc4dfdfb43053f119967ded5fb7975e121ba4bcb0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月3至1115有限支持.py",
+      "fresh_sha256": "3b2f331ee85d87c30eef9a3005ddcbf1f4ecb23f543dfe4c015be7fac3f90595"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月3至1130有限支持.py",
+      "fresh_sha256": "5e3fe69df4e124538b104c4d8bd28045e215b13d591deb1cbb51a3c427df0fab"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月3至1300有限支持.py",
+      "fresh_sha256": "95c12d4744e5b6fab970822480cd5ee695073c77681705b2cc27fd9e5381ca33"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月3至1400有限支持.py",
+      "fresh_sha256": "3927d9cb26d41f27dd174617bdade0f9286ce4a7b87867eb2e0e389bef808383"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月3至1440有限支持.py",
+      "fresh_sha256": "2199525efc515121e5e64d10bcef3122eb02a604b9e24eda7277010ca2f6f09b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月4日末有限支持.py",
+      "fresh_sha256": "d93475f3a9399b1cb4a0541dccf99f3227b975e588f6be5f7314414c4d8520b8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月4盘前有限支持.py",
+      "fresh_sha256": "be4a9d158590f83365aa15f07a3dc6657b40c3b27278100ef1c2986042f49152"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月4至1000有限支持.py",
+      "fresh_sha256": "d8a0a0e13490107a7fa7952c15f0caf623c407d5c83e9e2634d9c1eca73718de"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月4至1030有限支持.py",
+      "fresh_sha256": "79dba33c1ee9d6d90e003cd430b7a5a2dd054ec2ed4bfd9c44228859f7803dc8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月4至1100有限支持.py",
+      "fresh_sha256": "5f87b95d92d33b6307fc166d638701f8aadeaec1f4ada392abe125fa6b13ea75"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月4至1130有限支持.py",
+      "fresh_sha256": "d102bed00612250de1075086642275e442e4594cbfa752f72a72a7908e40a211"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月4至1300有限支持.py",
+      "fresh_sha256": "b7d32c19a5ec31479d734c6a36bb943cfc466d61c261bd4707aae2ffc00d9fb5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月4至1330有限支持.py",
+      "fresh_sha256": "d3af92b1c7557fd670aff13c52dbc818b3b55b6d074171c9ac519c1ebd1dc5ce"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月4至1400有限支持.py",
+      "fresh_sha256": "2104397185fb0a654245b0b4cc6e0a9b4eb1994ef16ec8d4074962d62f40aa56"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月4至1430有限支持.py",
+      "fresh_sha256": "4b0230330c03361a24664a35a3e786d5fbbd62e204f4f2b9e3ff51249f8bbd4a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月4至1500有限支持.py",
+      "fresh_sha256": "4948c6a1469831a406286e6ad726d9345d3b22ac1d6f60de51d5245cb97bf5f4"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月4至1600有限支持.py",
+      "fresh_sha256": "6cdbd636982d138b200a83332fa2f3f4efab02d6a40459543279ed47523fbfae"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月5至6有限支持.py",
+      "fresh_sha256": "e01fbd49cd200670a292d223729069ace9861eaee088e5a694e1f1b7a3cedcf6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月7上午240有限支持.py",
+      "fresh_sha256": "1c34fa3e4e899932d03b12648fed17e4a00e9816ecc08e97b3955c80b4da3643"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月7午休前146有限支持.py",
+      "fresh_sha256": "af24f3becbdd4c72cf7824d19ef60764b06b8ae5326da555938ecfceba7b79ef"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月7午后至1400有限支持.py",
+      "fresh_sha256": "8da55e5248a3bf2b05f9a3c70370cbcf16316b624c78da308e71f600b7b3f988"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月7午后至1430有限支持.py",
+      "fresh_sha256": "43d66f2c5c1354293686c7de9cd79e44b2838e378a8b6970b03834bb421a1a89"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月7午间240至1330有限支持.py",
+      "fresh_sha256": "9dc3ad692012adef81d8e4c512923bbca57577e0afc3c2dd5a521b08fb753cbb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月7收盘前至1500有限支持.py",
+      "fresh_sha256": "3fb8755bc63a2d7388656afce032d069ba80aa705c6bc148ce31e53985ae5625"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月7日末152有限支持.py",
+      "fresh_sha256": "86ec03882b982ef9853c1416c4fbe8aaf626ea1a95afde543553b18a6337f9f9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月7至0940有限支持.py",
+      "fresh_sha256": "087ed4d39cc5a81d423933d67c7999d2e03f0ed4f7f7e5003905f5d4d5daecd8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日0925前58有限支持.py",
+      "fresh_sha256": "0730d211886de3ecdd0809bca1c6f03f38cfab033cdf4fdebccb574a7648603b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日0940前20有限支持.py",
+      "fresh_sha256": "d0a655fe94fd0e024f44cdc08a1f17623e39a8cf4cd7f24ac44d085ab7f05f35"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日1030前240有限支持.py",
+      "fresh_sha256": "2cf3659001e4457ea2258eb01279313113777b13265f9bce847f7202ad91afd6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日1100前149有限支持.py",
+      "fresh_sha256": "aa41c3f016f5577ddb391e781ac23f6f6e6919aff3fcab3d77c8db2c1fc7af51"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日1130前170有限支持.py",
+      "fresh_sha256": "2677867fc655533ad585403f3988467ef8be34039c4fb76d668a3683e5ae94b0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日1305前140有限支持.py",
+      "fresh_sha256": "8ceba6c138b4eb3a85832b009b51cfa0b1fafaf1af8e9398093b7971975b9564"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日1330前125有限支持.py",
+      "fresh_sha256": "3a2d181ab686fbd3d1044226c01141af85b0e217a2a3e2d401ea4328bd52c037"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日1400前175有限支持.py",
+      "fresh_sha256": "979f33e3d27672735ab065842c8ea54cd6a1f0cf07bbf26548450d16efcda016"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日1430前92有限支持.py",
+      "fresh_sha256": "bbb9de9d982d826d3e8891b796825844c835df53d028ac5d1db60abd830018c3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日1500前123有限支持.py",
+      "fresh_sha256": "f0ee435802abc73d69aba53a05a84acf4a8fa6d32a9305518a53ccb0df0e38ea"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日1600前130有限支持.py",
+      "fresh_sha256": "394628d226eec67abf6f05c495e97ddb7089e71eed5cc62fc40dd391dabeef22"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日1800前133有限支持.py",
+      "fresh_sha256": "0021445bdb6dabef062d28a4877d723efcaf9c58513100479c445bb574d5f143"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日1800前240有限支持.py",
+      "fresh_sha256": "6ae3d81c8cc6f87e497dd95ff13114d22b44c7ff0e340f56b06fbd29929d9a76"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日2000前21有限支持.py",
+      "fresh_sha256": "5f1b0f4c9a0f5084e3bc61d093e903a0eceea927387b0dc3355baa4ca77d60db"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日日末240有限支持.py",
+      "fresh_sha256": "8fbc179db9bed860efdaa41aa783a16a95d4d9f90201e5d717f3aac280786fa3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月8日日末54有限支持.py",
+      "fresh_sha256": "3a50ed0a23cadb34723bc393e8c0f0b9546a361845d475f9c925a4307633e493"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月9日H966240有限支持.py",
+      "fresh_sha256": "6e5613c9d3e6de973004525e679544ce82fcae921de9d30ec7ce0f5fd0781fbf"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月9日H967240有限支持.py",
+      "fresh_sha256": "8e6f78c88ccc6543d0affe84b4f4f6ccff13c66bfcea1859c3951122c3f419b6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月9日H968240有限支持.py",
+      "fresh_sha256": "d72afcb8489db7665ec4d989ad89f224a5c396039cdf8f5014f0642db72b66c7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月9日H969240有限支持.py",
+      "fresh_sha256": "e97e56a8b15be4e3825431de0ea56f03d2ff5ebb4e0e79e37a38381666c2d071"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月9日H970240有限支持.py",
+      "fresh_sha256": "259d1a6e83256af92e01fbda3295494b0d2417d83f02ddb1673221e7a34b5d5e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月9日H971240有限支持.py",
+      "fresh_sha256": "d009903a81b9128b8ce5918622516aa1b6543c2fef9067cecae66b551b5d8776"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月9日H972227有限支持.py",
+      "fresh_sha256": "f1b9137ebf38520b2045d2ab88c6dac60b5c9dfd6fd0ffee5d45a7b06d9194fa"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月9日续240有限支持.py",
+      "fresh_sha256": "c65840bc5cc034d0894621dd99a151fa73ee20d26e8bd2654de5bca02ec1058b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月9日首240有限支持.py",
+      "fresh_sha256": "8c98fda623f86dcdf0eb8100f9a80b5e406b1d575c584bb4bcf8d03b5d2588a0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_H833十一父.py",
+      "fresh_sha256": "3e1bf9ea86dda4fc898f783471be798bd79bf88e07402fe953e764415b6b0166"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_H834十八父.py",
+      "fresh_sha256": "09525d2158f9f97aba90d49cacb628e0c89113c5d9510a4e12caeaaafe6425ba"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_H835一父.py",
+      "fresh_sha256": "289e1e6e2001bfeba7fb354ea48ea111c6695a5d652c621c5d5e45d8a996dc9e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\封11时30分并核本段.py",
+      "fresh_sha256": "67a228f0768140ff0e1c800949cf8dd62a699a3b36549fd7a80c4c91686cfca7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\封14时40分并核本段.py",
+      "fresh_sha256": "4bb552fa25afa2a3f514acb24e089e1545cc292bd50eb8c46bcc7fdb3d2cc01d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\封8月25日夜间前.py",
+      "fresh_sha256": "758ad3fff86ad3f0f6c07362879c6b4011ded19e1c259529085c33283f1ace65"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\封8月26日读前并核8月25日闭合.py",
+      "fresh_sha256": "07d8a27ed6c9cb1e739e1bd626855de7fe1ff57eed7224356727aa4802b63035"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\封存阶段稿.py",
+      "fresh_sha256": "71a1763db1f51af69d58718aed1c1f230baed4edd6baab5cd5617eec333a8f87"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读.py",
+      "fresh_sha256": "0104c01136077ec8ae913cd26bc6acba2a82077b7b23693e4f2736dd3a25d437"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月27.py",
+      "fresh_sha256": "614f3468542ac2026e01f80a8307d68bda157b5f6223815e571e7c1b0c59eecf"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月27_简式.py",
+      "fresh_sha256": "9062675b5af88a53ec895313675205d478fc9830d0ea9a7120b9dcbfc22543b6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月28.py",
+      "fresh_sha256": "1f9988400adc6b1156f83bc2fc7593e86b7e60967b8d24433d319e15af4572a5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月28_简式.py",
+      "fresh_sha256": "06224cb1b2dd848a35b625ecb254c271f3da337ab389db07ed0681a3bf0cd944"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月29有限.py",
+      "fresh_sha256": "2c505e756cf9b747af510d0c96836815d676765ab15d11aaff7e47434ec5a612"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月29有限_简式.py",
+      "fresh_sha256": "5b68223e7f1f9788ae2034f625f2e0074be0cc0909fb56ba956e5eb62dc7486b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月30前120有限.py",
+      "fresh_sha256": "87d56a7e4cc6676b4ac6577ece56dd26c147ab0463483c9ae552c7814e67907b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月30前120有限_简式.py",
+      "fresh_sha256": "1f68ecedb4efce3d41efa04791f653fdb365ebab83bccb37ef02670f5ade89bc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月30后180有限.py",
+      "fresh_sha256": "90b9ad441880f1f0edec79ad7f4c4adb6f4823fe5ed3e3093151a0ce49deafec"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月30后180有限_简式.py",
+      "fresh_sha256": "687469218ae7b66f8e7d060ff1978e975550f9964e4a83223c62c3a4b91bef70"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月30末138有限.py",
+      "fresh_sha256": "40a0ecf97da28ccaf85a7f1cff913f4d1bf9e95fae40a1724f97b8f2647d004a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月30末138有限_简式.py",
+      "fresh_sha256": "513c2171a0a2055987c4afe9b613bc1d2819dcf454c02abb20efea0e9b0cbd8a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31余185父有限.py",
+      "fresh_sha256": "a0cec4bbc0b513d9c6d744269a2d5ba753a981aa2e482d57b1cea1091a6281e3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31余185父有限_简式.py",
+      "fresh_sha256": "1ed837cff7b9e9f360a8e55549c032cd32ee9031595ae33282d75a9fa309f04f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31开盘有限.py",
+      "fresh_sha256": "c083120855b88423b32e9579d0f580c74028fe48c86ea3c50c75f4dc618712eb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31开盘有限_简式.py",
+      "fresh_sha256": "1734262db102518b186b4b4024d6175583fef7e69d33a0211fbac25ef432c8df"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31收盘前有限.py",
+      "fresh_sha256": "eb301bc585c1d9e49b4338c83786c3bd572dbc81271e7ebfb7ccedaacc7dd99a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31收盘前有限_简式.py",
+      "fresh_sha256": "c612800107c3b87d5583db5bc6e46ef0318d01106fdbdacd8f96852487c6d1cc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31早段有限.py",
+      "fresh_sha256": "9420ed1336336f16b2b73de857cd77e75954fa3e65aeaf4baf9a66c313395928"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31早段有限_简式.py",
+      "fresh_sha256": "5f1a2b8c80e31c18994a8eee0c7ba303c700f40574fe70efce855c3ec2203506"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31至1030有限.py",
+      "fresh_sha256": "b35122c8c3df5735d3e2bdc5ba841bde5a663863c1efb8f3edcf2994cf699a32"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31至1030有限_简式.py",
+      "fresh_sha256": "00f6072d2bbddc53a553020500c6e9d5b8189df4db0903804a67189df618ddc9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31至1130有限.py",
+      "fresh_sha256": "c2046b975924fc9e46c2291cdc202d21a3c3ed87a9851e69b9c0f2a73008ebe1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31至1130有限_简式.py",
+      "fresh_sha256": "9e6af9d85cb783259499cb82fbe17a596e35bf63e900777b73c24b9094941be1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31至1300有限.py",
+      "fresh_sha256": "4e411b01bb47ea31d0c0f0fb0d2f9633c3ccae0092fcc2690273e04ae98c046d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31至1300有限_简式.py",
+      "fresh_sha256": "1df6ca581409518c0d6fd66ba00688db20319e6f4fa2ce23be20affb080e012f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31至1400有限.py",
+      "fresh_sha256": "faa60982f134d50dc511d10274d767a9102bbd6253821c3bdde4be639af3f1db"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31至1400有限_简式.py",
+      "fresh_sha256": "4683adf79286fa9e4895c8ac062583d8645462f1c89d13d57a140ef05786ae48"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31至1500有限.py",
+      "fresh_sha256": "bba1f81bfd8cde772552e5c9d00a32eb0f9d031fc08ceb5f28b5e1c1aeb71d07"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_8月31至1500有限_简式.py",
+      "fresh_sha256": "191f9e0e5c97ec7f8613a5f67fa3d78cfa6f935c2b3148a7cdd6151c23347355"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月10日H973240有限.py",
+      "fresh_sha256": "55b009414f917b17da327543dd346d199263b92fb08e628a1407068939001008"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月10日H974240有限.py",
+      "fresh_sha256": "5b38a43568cae4416394e3afcf2c717fa17b90c86f464509467a6a212945fba6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月10日H975240有限.py",
+      "fresh_sha256": "617c2257ee8419559baa4bdfba73c8bdaf9e4d47454126d2c2b04b0ff08bbdd9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月10日H976240有限.py",
+      "fresh_sha256": "fcd48604b8090d5a4f6844d6467fb04c7ac1d7550cb655072a889d2fd5c8e639"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月10日H977240有限.py",
+      "fresh_sha256": "aeda7f0c93f3df034ca8143486cb91f05577d94d1541e9e5b574d3ec30baf9fc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1日末有限.py",
+      "fresh_sha256": "e75f5b487a108ae2707fd61c9904c76c0dbf2a49ffdcc6b1b95847f79888dda5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1日末有限_简式.py",
+      "fresh_sha256": "3d6d16b84b4369220f3db391689dca437b6222803c4f143df49e033af60060bc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1早段有限.py",
+      "fresh_sha256": "8fb3a8f9acc2919a09d1c8e81a6dacec84bee92a8baaed1c1bf08978a9593e19"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1早段有限_简式.py",
+      "fresh_sha256": "f583d4d9c3dec722de29bb999fed5ce4014ef09c065aa46a81b58fbe5a6ad67b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1000有限.py",
+      "fresh_sha256": "97f9b0175380eede506e2a6242ca8007875f9cb8f657a490cccc910cbf08b1b3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1000有限_简式.py",
+      "fresh_sha256": "b80baaf7f8519d858e694f2e9d8be6ccacf2642c1b7c45817846fe5146aefc47"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1100有限.py",
+      "fresh_sha256": "71f207a4fe40de5bf0ff5a198ed631d54ca1c0eb149117a334d320cd2007c807"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1100有限_简式.py",
+      "fresh_sha256": "6065fa2c4c37fd3b9324a55a4ff055f0eb0112e6985b15388c93cca7693040ec"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1300有限.py",
+      "fresh_sha256": "ad19dc56859aaa2a83aed13af0619e03748ad84e1cd97c2ab499a6ab8d52b73a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1300有限_简式.py",
+      "fresh_sha256": "20eac8995840ee6786424b9747461d94ca7e5de29ce0827bea75fe2011c1556b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1400有限.py",
+      "fresh_sha256": "10faa498a7b3f42158cb20f3103176fc9170acca0ba916a7d69f657f74bfce70"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1400有限_简式.py",
+      "fresh_sha256": "5b06b9730eef5b8466e0b87350bc92bf377f336839cc5b31553c216522d96bd8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1500有限.py",
+      "fresh_sha256": "14aec9e84eed7fb3150c83d4ba1ef8871a5a271d0d8c1c7cd09f0dc1e1d9c954"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1500有限_简式.py",
+      "fresh_sha256": "ea490c73c73b4b62cd4c202c1ce7afd0cdc59b7e407b5aebee783e5ac6663e91"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1600有限.py",
+      "fresh_sha256": "48c74a1b1c38ef88162d4a81904865fc465e2c63bc7e215cf5ec4106cec26e58"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1600有限_简式.py",
+      "fresh_sha256": "2a842b50ff91c7a23e4010ae995108838301611c2bc663d5948846a6e5a0da1a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1700有限.py",
+      "fresh_sha256": "482bb75fc5b87359e95f0359f9f982e27e1ae7cf302069abda63623c581ccc6f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1700有限_简式.py",
+      "fresh_sha256": "f9899d14e8f56644a50e411e1d524f21935bac60465bedc3ec57813ff218658d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1800有限.py",
+      "fresh_sha256": "377f9c2cf1739814bb15a350aca6bcaa7ba18429af471a3e0290a565e789ff4a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月1至1800有限_简式.py",
+      "fresh_sha256": "458b7c275e713611b5c7643031f54b86c78c95a05585e3fa96051035454f3e09"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月2日末有限.py",
+      "fresh_sha256": "af4c9894e3ef6ec8c47c32ae242e0099af329d0318cbe55b39b65c90f8452e76"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月2日末有限_简式.py",
+      "fresh_sha256": "4c4f53325cc37325a061be0da71360f963b4590f9403b1090c65a39b4b068337"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月2至0930有限.py",
+      "fresh_sha256": "542f0d6d85d32c06ac392e83bd8719c0c017695c7666ceef4ffe2bf904902f31"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月2至0930有限_简式.py",
+      "fresh_sha256": "67b66e142df86c4b06afcc4b3350c83ca946790623853c41dbff8e7562faf665"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月2至1030有限.py",
+      "fresh_sha256": "3a1f7111838969f2005cafbd70551ea9f8f5cbea2033c2297b9824c6350fdfa3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月2至1030有限_简式.py",
+      "fresh_sha256": "3a00013ccfe382ff46fa9072456c5c795ecffd095554558069354ea6dc4f6961"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月2至1130有限.py",
+      "fresh_sha256": "ea050454afc855f46abf9d1efed6b8479688b669eb55af4249cde962a8459a51"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月2至1130有限_简式.py",
+      "fresh_sha256": "2862683c7b2bb38ca013fdfe304eb5369c32b78228a3aa245d70f5605fa04dec"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月2至1400有限.py",
+      "fresh_sha256": "1b0ca6b720e2040e2437182c719bad7db39dd5107d270db165ecca41ab6ba611"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月2至1400有限_简式.py",
+      "fresh_sha256": "1f7afab15c958905658b25203952361e16ba4e1ae8f86fa337f1c3e53be0bfa0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3日末有限.py",
+      "fresh_sha256": "ac4a4aca3b9b2cca30f0c72c0f991a391e2cc3e135e69b316293e3369d436265"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3日末有限_简式.py",
+      "fresh_sha256": "e6b8ab523cb1af199ec6c7e2dd62c0c065d7de9c313d1a35f596a6f7970731a8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至0930有限.py",
+      "fresh_sha256": "65a213ab8aa23218dca6cff3dc184efdd506b6c20ac1ab2aab916bdde008f126"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至0930有限_简式.py",
+      "fresh_sha256": "3c5a30140bb4356f147c0f180cb526d25bdadafdcc7104793b38c330f7bcb6c6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1000有限.py",
+      "fresh_sha256": "36c4d138efe221598191c9fd5ab4a7793818066c0279e722b928009fab84b812"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1000有限_简式.py",
+      "fresh_sha256": "f4be70ff0b81d076624aa9f22439477d3a182c858fb1af1d2fbb803ff20042c6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1030有限.py",
+      "fresh_sha256": "f3e9677cddad62d42240e5307fdb3f662e8169ff83142a63bee30acdb4668161"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1030有限_简式.py",
+      "fresh_sha256": "3cb7dd1b05a47b03fbf6767d19a04dec5ea6187067a1a49c9c7e19bc93e0ad27"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1100有限.py",
+      "fresh_sha256": "1089211123096c91b985e0ac7f1e7582d2ef7b3af9411a83a6f86d9546f04894"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1100有限_简式.py",
+      "fresh_sha256": "7af18e6f9b740e1cc74cf185b5726a56a5bdb9119a3c4cfa78bf410b170d7ce7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1115有限.py",
+      "fresh_sha256": "270b7c56a1f4f9ce4bc74bb62dff13f1401e4a39cd3bc6bb36928e0311e34f57"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1115有限_简式.py",
+      "fresh_sha256": "7193a66f413ee72d22862c673c3e21fc045eed53e90cb8182cb7f4a46fd2d003"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1130有限.py",
+      "fresh_sha256": "651433b5dc934bc41c3ece9804e482ef3319db5046a58c7737bd349abae07d0f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1130有限_简式.py",
+      "fresh_sha256": "21ef4d07c12625ba882079b834c423e33a2a28078d9a736adccc104983bef6a1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1300有限.py",
+      "fresh_sha256": "d31cc77cc20d99c01bf1adefcdb507a0bc4714f94ac4126285f3adeacc4c4c63"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1300有限_简式.py",
+      "fresh_sha256": "f16fd8db0727cec00cfd984213877c6df955b73172b8dd47e80ad8299bff9a7d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1400有限.py",
+      "fresh_sha256": "7d5e4ce5ff18985a01c5d55d602fbe0c19dc65f5223f7b9ce04f260957bab5f9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1400有限_简式.py",
+      "fresh_sha256": "b151e4b5fb8af40e3f47c6795cca7a1ef8673d0411f345077e2c4d3a3ab6acb2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1440有限.py",
+      "fresh_sha256": "ffd0c5c329822c616fb89f94868d0de1d9ef139a7c458a2d5f55de9c71636ec7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月3至1440有限_简式.py",
+      "fresh_sha256": "5a5bcaa7d071efb9cf57f62d8e7ffa954a6cebd62114219fe05e7742174d41ee"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4日末有限.py",
+      "fresh_sha256": "81f5bb9465c312bf3d43c4ca584f3fbcf59582c1824bcf48756adc5fc2b88823"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4日末有限_简式.py",
+      "fresh_sha256": "79d05bd342faf4bd9010747ea9d26421e601afbd6bc28b069fbe0e5793ba9eaa"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4盘前有限.py",
+      "fresh_sha256": "5bb02da82e5608fd12317a3e1b6cb9c996de1b2ba9fabe2f00bc03be9494cff6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4盘前有限_简式.py",
+      "fresh_sha256": "a1010342e325c5a14be08148c649967cd2f3e51684c50074b9647d24bd014d20"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1000有限.py",
+      "fresh_sha256": "66d4f472c074e420a9ebe2ce940482c9dcf8c28ee10f2d1a08468ba3c4e40867"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1000有限_简式.py",
+      "fresh_sha256": "4f1ec3498ae6bc275325ec956c2100c3e1b2068c574a44f488b93348b8c8a400"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1030有限.py",
+      "fresh_sha256": "06b8782c8e995ea2ab85c5a60f4cd611ef1c41bcddcbe0d11bfd8ab872bc5036"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1030有限_简式.py",
+      "fresh_sha256": "d34ddac9489d94dd01d44b33b4064d54e6b6c8c81120a39abb63f8d6d013078b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1100有限.py",
+      "fresh_sha256": "4ea08c7fb27fdf8667e8d882bb6b392ff187f38db59fca14058c17ea19322574"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1100有限_简式.py",
+      "fresh_sha256": "f56d7951a2c48372f8ef3dc6914f90bd2f678101d54a6aa4ef3a0f6190878682"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1130有限.py",
+      "fresh_sha256": "312ae4476c9407d52b4a3a783979e5a314baec9f5581c9e1482891cea0945ef1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1130有限_简式.py",
+      "fresh_sha256": "7ac63c7d15e6eaa6584feb1e7536f11df3715aee762d3227a6ebd5e207e5432b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1300有限.py",
+      "fresh_sha256": "fa3906210508b6ca581eac31c86e3923a197bbb92bb7a30f5c4209215d9e6bfc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1300有限_简式.py",
+      "fresh_sha256": "f36f4049fcde36440d04e5e49b373e8ce2cd8180fa241afd5af8b68131844aec"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1330有限.py",
+      "fresh_sha256": "a4a1cd36f9eea67081c2d0aa0f52f05341a35a701260a82ff0b428dbffbe8ebf"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1330有限_简式.py",
+      "fresh_sha256": "3305874652e76f682eaf3415c324758dfc457ac54af6eb5c755dad185dfdd9a8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1400有限.py",
+      "fresh_sha256": "60b5352f00e773a628cb2299e9f0c154bc82cccf9873860004a72a9950df8449"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1400有限_简式.py",
+      "fresh_sha256": "c6aa7a73478b8fd562759e4d083497c76eac2be4881bbb89e2c6365c83f63dc2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1430有限.py",
+      "fresh_sha256": "853075dbd93e28b804cf34482fa136a2c6e01bc97fe2b41d954906ce03db89d4"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1430有限_简式.py",
+      "fresh_sha256": "86547bcc82a061140c254ae960c39b4752de4d676b9b021645a8064e57976453"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1500有限.py",
+      "fresh_sha256": "f0afaecb29c7995100b9051d33df632c6e016170143fc4fd3f5210d699beae8a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1500有限_简式.py",
+      "fresh_sha256": "8a100f771a202da97d13de9540b1dc800c003328fd418f1672e0456d7bf27cbf"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1600有限.py",
+      "fresh_sha256": "0c02b93f0e16427366f1c5a581a7498ca42202d8892495dd6724784bbed3d4e8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月4至1600有限_简式.py",
+      "fresh_sha256": "71ec9113b4f1b32466463b2a0615012ae87b0a0b5c19bcb99d8ba10d546f62b5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月5至6有限.py",
+      "fresh_sha256": "4275aeba19ea4f9e34f7b6b66502e85931109c73bb8800f4a194240ddf51efec"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月5至6有限_简式.py",
+      "fresh_sha256": "38b66b4b4490f4f1b55d1a2e78014a1072c5e3ba72241bea7afbd122b488cc0c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7上午240有限.py",
+      "fresh_sha256": "41d9a5473895d2afba213dd4aa2119e474cecbe527214b9eb244e78c8294f0e8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7上午240有限_简式.py",
+      "fresh_sha256": "d3d5df18ea32b55ca611806532f7ebc1d5a2b8bd7e32c9d1b687a655a8828070"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7午休前146有限.py",
+      "fresh_sha256": "b4b087802708f8bb41fc0465ac9371782e578aea397bbfd9708d4f3fa0aafa62"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7午休前146有限_简式.py",
+      "fresh_sha256": "d85470ba6af94813e2832a372ba05eb9edc4c8254a30474d929eda53d0a6289c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7午后至1400有限.py",
+      "fresh_sha256": "29196937574349f806d9defee829fcf8fb0ca3b5c15b9a310b54a63f56cea4b9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7午后至1400有限_简式.py",
+      "fresh_sha256": "472ad7a3bf338c1c1eb528411b8b46b11228d0eaa6d929ac1f3f3b4c933793b5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7午后至1430有限.py",
+      "fresh_sha256": "84d96abde2fd727e0b224988a6a6fe9bf71eed02cad19cac7198af41c8930010"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7午后至1430有限_简式.py",
+      "fresh_sha256": "74d1f6d3e734f2d88ea2c2d303322cd19a0c01d664474d91b67aedd569078d87"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7午间240至1330有限.py",
+      "fresh_sha256": "75399f5e1dd0557539a79f7a0d142eaf4355530ddcfd157aa4fd0751a7e24fb1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7午间240至1330有限_简式.py",
+      "fresh_sha256": "e7d59d2828caf3ced111f4870f651978ff86e5b719ef4498d68cc7a3fc92c103"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7收盘前至1500有限.py",
+      "fresh_sha256": "3d652e85c8cfe8b3f5cdd6a790e7c67fb84b99ea463bc4ef86042e8fd67aa716"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7收盘前至1500有限_简式.py",
+      "fresh_sha256": "11e545861784ccd5f0c84010b511ed1e642541e72d1b52fdc1107b8d887d23d2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7日末152有限.py",
+      "fresh_sha256": "333ad8c913d54cdfece3ff0aa63df34deea41d3ebb8d5c705f4841748a6f1d34"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7日末152有限_简式.py",
+      "fresh_sha256": "678534bdca5cae3d7c10c84fcf4749e44ccbc62e31e7b10c623f53fc8c99e194"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7至0940有限.py",
+      "fresh_sha256": "8a0dd8d51f52b2dc953e1b6553aa8efea87cb669087c8081fcc7c70d2be30e94"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月7至0940有限_简式.py",
+      "fresh_sha256": "2d7228193af634a2f0b34e96bbb488ca1893786f82d42d18d3931b4b2ff69613"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日0925前58有限.py",
+      "fresh_sha256": "cf7112462d4442de72bfd9e55ac9c617eca2c21f64637b4d101086f6bd680ad2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日0925前58有限_简式.py",
+      "fresh_sha256": "b6b3d57b52db0c34f80dbceca0cd54593843e0f89e3b0809d4503726c7032bf6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日0940前20有限.py",
+      "fresh_sha256": "f7599b2e60a5a0b0eb61c75ca713163afa67f6023905f4ae76d396b7ae34272c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日0940前20有限_简式.py",
+      "fresh_sha256": "7a2b2324aad58b6c6310cb0a02d0415c3a8c224fce2dfb5cf613c3d0ce73108d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1030前240有限.py",
+      "fresh_sha256": "a7d4030887f048f21959754bef93db5ada36de62cc2ac5f5eb99893bc2a1235f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1030前240有限_简式.py",
+      "fresh_sha256": "34bb8289e9ca627b51107e0679ccb8d40be5e5c1bb801b205b7da085b82ad6fc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1100前149有限.py",
+      "fresh_sha256": "0584b615b13ebc8c6c582732123c939792ba9470576c7efb07e32b06aaa09f81"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1100前149有限_简式.py",
+      "fresh_sha256": "89540b4da47e8b7b1f6ce0ea30583b9433cb94e2115073d8fee08378ec0696a7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1130前170有限.py",
+      "fresh_sha256": "5b271c4955478851d2fcfb8c4e7cdf396844b0707fe167971958202daebdb526"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1130前170有限_简式.py",
+      "fresh_sha256": "5300f11bba606530d7bb55254e44999fc09d827a17fe72df8b530cb661068e14"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1305前140有限.py",
+      "fresh_sha256": "4ef3a984cb5490419143bb057da0a7bdcdc94eb41d4d980464137c9cfadb92d4"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1305前140有限_简式.py",
+      "fresh_sha256": "609c5a1bfac2a12be5b956fd1057f2b5ace6d88786b2663ae83c033972239986"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1330前125有限.py",
+      "fresh_sha256": "578170e952fdbcf15a3c15145bcf7000bffdac3654d55a1475fdd0d2bd56d514"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1330前125有限_简式.py",
+      "fresh_sha256": "f78fb1625f20b9cd20a1eaff7829628783e2e697c1fb8502c73d76325f403c28"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1400前175有限.py",
+      "fresh_sha256": "6b2ddd2ec20de0ea1a23e783c45c26f814d095ec868fd3d4ad0f77f09b9e2191"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1400前175有限_简式.py",
+      "fresh_sha256": "268f20ff522c7de9ea521a0add6b12d2445030a87e913ca0ea763ee5c9d35fc5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1430前92有限.py",
+      "fresh_sha256": "ee0682e33527c4729d128316d6adeba70d751a8cc16df9352418ed5aa25d6a9d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1430前92有限_简式.py",
+      "fresh_sha256": "c3dc2e9b7bb6c51de911366aeec53b250fd7f5a1985b91fe73d8fbd591e63c21"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1500前123有限.py",
+      "fresh_sha256": "9ef96049645cbfe8082d9d2f061e91181d4341e2e76188f4b68d277a6498adc2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1500前123有限_简式.py",
+      "fresh_sha256": "2a21c1fd5de2de53d12e6d1f04fc0aee7d3a3c9a7382133cf2b76a0093b1eea5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1600前130有限.py",
+      "fresh_sha256": "f58206e06103c87a664dc844724cea05a6df01bba81a0c1f17f6209a1b962d85"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1600前130有限_简式.py",
+      "fresh_sha256": "83750544439e38fa1234149c3b262cfb133c7379f28d753418a60075ae67aaf1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1800前133有限.py",
+      "fresh_sha256": "8eff3ec331823c97bbbe8f3cf2c4890965545efa64396c9e06592ac79701b146"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日1800前240有限.py",
+      "fresh_sha256": "3e34dc250e3968759bb43257b51c9f6a807237e8ec0597bad2c303a9bae94427"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日2000前21有限.py",
+      "fresh_sha256": "974105d46c219d30c5e3ce09106dd3950fbe471356b7739feabbd70a10a84216"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日日末240有限.py",
+      "fresh_sha256": "bf83d936abf5bfaee35d24f60ca9fd6da9e4f8941de3899a3ed0258d67aabfe9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月8日日末54有限.py",
+      "fresh_sha256": "0a4f739c9c9368058a720542e2a624235f5100746ad073b3dbcf0c0f8a017d34"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月9日H966240有限.py",
+      "fresh_sha256": "9e8093b137682d4d899a82cc25675aaffc78a0584c8a2ba958dec187817b841e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月9日H967240有限.py",
+      "fresh_sha256": "57258533f0624a4c3d91da8d9eaceb80872716d2b7ca31a3490f0a290bdca983"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月9日H968240有限.py",
+      "fresh_sha256": "9cc48ed3fa595e37a94d0f34c1b586d0e6a99ce0d930bebbdff775a841038926"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月9日H969240有限.py",
+      "fresh_sha256": "b883f597f4a86ecf247611fed72076b8e963cbede3f1184f3b70652980346867"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月9日H970240有限.py",
+      "fresh_sha256": "ef36edc07de01ace3554558f247707a70bf1bf87573c37bedb0f18f7cc87d9ae"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月9日H971240有限.py",
+      "fresh_sha256": "8961ae606f176a28f192eb3c94c97c2c230e0fc80ed37a401636566d90f413be"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月9日H972227有限.py",
+      "fresh_sha256": "0a3ecc1c7a67b9633705f8bd4a519701775531c43b887d0be5c52fdfb28b7386"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月9日续240有限.py",
+      "fresh_sha256": "f63c6e43c8b065cfecffa5ddf6c2c6e726f9b86aad04542fd00f1817ac1f10eb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月9日首240有限.py",
+      "fresh_sha256": "61c695e4f33b6957c56f23ced83082fac858f656d9b96264c440838fd5fe232a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_H833十一父.py",
+      "fresh_sha256": "aadc4b99abbac133bd150b84c9eef35275770d62e76087dde51a9399c0d7a4aa"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_H833十一父_简式.py",
+      "fresh_sha256": "d0714b31176c71d6af5a322c79d35bd3de6be9900f5cb28d421256bbe18b57a0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_H834十八父.py",
+      "fresh_sha256": "f05190a90364edcc33eb205603af30f8b8f678e898f2bd1b21110387c0004272"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_H834十八父_简式.py",
+      "fresh_sha256": "42072275254ea3364206ad6e32ae748dfba4c18314a3115d072c7b52048850cf"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_H835一父.py",
+      "fresh_sha256": "c55f797d75287a2f060d5ded783827fc66fcd386328d1c3bf324ead2d5b26f5b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_H835一父_简式.py",
+      "fresh_sha256": "2575238be8305da30622818a6649cdc2657d839bbe4e3803df78296d116176e3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\收束11时30分阶段.py",
+      "fresh_sha256": "88deb72464161c44bf214c90731948b4802836384d5ba35fd6d1d680320e6313"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\收束14时40分阶段.py",
+      "fresh_sha256": "33514e19f2ec300242e26a9e1e9d4248bd682f546e686b884d471c003787faca"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\收束8月25日文字闭合.py",
+      "fresh_sha256": "1ea3ab8fc8960ab648b23eb356f276b87d37cc4206453711035d70ed9d63da81"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\收束8月26日10时40分阶段.py",
+      "fresh_sha256": "430425df4ae7cba9bdac6d93a9e5125e8fd2e1782bed7c267caebc8c2f81c4aa"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\收束8月26日13点阶段.py",
+      "fresh_sha256": "3ae3d411bda7e144351d1022460c828674573c914fba1e1b56ed541697efbd1a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\收束8月26日14点40阶段.py",
+      "fresh_sha256": "a485aec4ce290c1b745c7dffa8c9e71fc5230ea2675f01e6fc2cc4abfd119683"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\收束8月26日15点30阶段.py",
+      "fresh_sha256": "3a4fdc6b6e1a83de9aea5965cfd55333cb4851b4573e53f20bec16d70c4efe5b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\收束8月26日15点阶段.py",
+      "fresh_sha256": "f198be8396e47950d87298fcd8f55b8a907ce995906bef2a5912f820a8caa6c6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\收束8月26日16点10阶段.py",
+      "fresh_sha256": "4f70295100a30e935a2401477bfcb07cbd6b8359e5adc9a1aba189d8deb2e6ca"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\收束8月26日16点30阶段.py",
+      "fresh_sha256": "36052e57773cc84bfed91acc1a6e23fdc0f638c91a9750e15961e0c7fd79a0a1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\收束8月26日16点阶段.py",
+      "fresh_sha256": "2ae150be9a040fe6aa6bc1cc2e607a0f1c61947937a62035f4248896731c7118"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\收束8月26日17点阶段.py",
+      "fresh_sha256": "82eb22affe7801cadab9f35399f984a3bb8d73f9918dc396c77f5b8e3bcb893c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月24日文字闭合.py",
+      "fresh_sha256": "0cce4d5d4a3f36c86c171c01b8255e8c6bbb242e06ee29c3647b9613c0529976"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月25日10时00分前.py",
+      "fresh_sha256": "d44cbdae19f7efefb9d481eb586d3e15ce6039598a963ee3e80270b60e7e1e39"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月25日11时30分前.py",
+      "fresh_sha256": "ae720458af2a8408bd2ecd7a618d4f6598411812c65c346414039f20c1990162"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月25日14时40分前.py",
+      "fresh_sha256": "e6c6f7a5215b5c1fa479d5d8a6260fb2d1b1b324254660a7ce76b0b9c9eacb68"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月25日文字闭合.py",
+      "fresh_sha256": "f3c5f650e53979e343d686b808e73b203d39c3b46fbd6f28b1fce2057d85430d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月26日10时40分前.py",
+      "fresh_sha256": "7b3df3a521c85f300b193e2861f720c3fabe0d93fbc304c2278a42191765022c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月26日13时00分前.py",
+      "fresh_sha256": "22a5e1c4d902a00bca09cf3097cb3c746f8315651d02cbcd48b447699f0d456a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月26日14时40分前.py",
+      "fresh_sha256": "4760604ec8fac7239d4ca4793e7f894ec45836dcc3d79ab55b7d3c81d561b398"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月26日15时00分前.py",
+      "fresh_sha256": "dea96efe1d27f66b3f223b325269bddaab90bdee630eab64265e6ccbabfc7564"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月26日15时30分前.py",
+      "fresh_sha256": "cd7bef5d35568e22b907a8b7471d5bafcf6b33cabbb32508328bcb91136258ae"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月26日16时00分前.py",
+      "fresh_sha256": "a40e4453013d90ff965a24ed9248dc09f59aaab4bce2f66f8286b2d881b66e03"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月26日16时10分前.py",
+      "fresh_sha256": "d410d54dce6aeae37c15c0b058e07f74a2a6a0de293fb185a16017186aead896"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月26日16时30分前.py",
+      "fresh_sha256": "195151567f4a8e38ab3e2edbaa1df18f694023fe4d74e1f6190c68dd2c6e0862"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月26日17时00分前.py",
+      "fresh_sha256": "ec59362a920e65f06c41378a981a8d81932ce089fead296970fed21341c74939"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月29日84父并保存日界.py",
+      "fresh_sha256": "e644f63389062a3d03b2f0a199fe38f9e47a8f6ef5fa460e84b03cbbdf6961d0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月30前120父并保存停点.py",
+      "fresh_sha256": "d339c64b8bfccabc1acc55abd3c322c3295556dae10b3e6b3714ce671a584b7e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月30后180父并保存停点.py",
+      "fresh_sha256": "9fbe3750ed102756742ed7df71338fbc9f9f051c29b3c028564fb23a02904cbc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月30末138父并保存日界.py",
+      "fresh_sha256": "1959445de7de88f5ccfab6a86f8057e66b09540664505c5e068f6d435788d9f6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月31余185父并保存日界.py",
+      "fresh_sha256": "148e17f0c6c2608222e3a28a25918a12de071c8fac9569f421095ecba8dd72c8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月31开盘120父并保存有限停点.py",
+      "fresh_sha256": "52fc71f1ccdc14a74143cb5b5dc71cdd8658d0690feeba92f1e1822e582e689f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月31收盘前59父并保存1500边界.py",
+      "fresh_sha256": "05d0bb750e27045209acadc0ceba963b678f703b193bd3007a573bafd164f2f2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月31早段30父并保存0925边界.py",
+      "fresh_sha256": "2c91736d76f4a2ab84801872e7dad822ffcd5707722821493702222484dc9eff"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月31至1030范围并保存停点.py",
+      "fresh_sha256": "0cd1d0ef169e800d939ee34428a6d3cb37b0c027218cdfbfc1b8ab357dc49962"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月31至1130范围并保存停点.py",
+      "fresh_sha256": "71ec11c2a1f61af54f7812c51b6d580b8d42c5ee451a04276a9f9eae903639e6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月31至1300范围并保存停点.py",
+      "fresh_sha256": "975963b8a8966793362db98400bd39f7ed66d397b1c137a34f6423ef5c3d4330"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月31至1400范围并保存停点.py",
+      "fresh_sha256": "0c5b6bb6487f057580e37d6f6a1aa5ceb38ba528dcafb2095025595eb60a9e1f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核8月31至1500范围并保存有限停点.py",
+      "fresh_sha256": "4d74121dfd59aa33455c07b3fa5402a2ec0ff348c1dbd7b2424c6fad3f842e34"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月1日末141父并保存边界.py",
+      "fresh_sha256": "194df6cb54f85c5efeebc2e0d71b42134e25b22fa75da4f2e54ef32598ea7c34"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月1早段51父并保存0925边界.py",
+      "fresh_sha256": "3959d845f73da1ac92a7d3d411f33c484822f7f669590b7134e1e3e5759fcfa0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月1至1000的84父并保存边界.py",
+      "fresh_sha256": "82f591f5386ebc32035011016ffbde1609b9e5defe0b02c5f4eea0abed513443"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月1至1100的126父并保存边界.py",
+      "fresh_sha256": "39fad4b2fe6a95c0564c0d4449c1cd3fa997e34e9677feaa363d8f7a2a45f8a6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月1至1300的227父并保存边界.py",
+      "fresh_sha256": "cb82d5627c19bd52feb852f588deb700affd82880c164e5971a9a88e88422468"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月1至1400的189父并保存边界.py",
+      "fresh_sha256": "bb33d611ba53d34feae2b8dbbe22d2067ef14bc361efcf5f58543f69ba059d37"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月1至1500的122父并保存边界.py",
+      "fresh_sha256": "3cc222a4ca67e30bb03702b6ea75aac30f4abf83bc4a105b1915b672957f2d17"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月1至1600的54父并保存边界.py",
+      "fresh_sha256": "8cdb51901ee4a3451ff7e8eb2954318e22633bdf55ee4ca772963cc19293405b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月1至1700的26父并保存边界.py",
+      "fresh_sha256": "324c13aef6244b84476ff01e1dc278f8f985aabbff93027ed8c44455f0607cb0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月1至1800的27父并保存边界.py",
+      "fresh_sha256": "e7d2badbe07098600294d9f1ef254d90bd4b8a842142d0624f602dbe4bedc792"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月2日末96父并保存边界.py",
+      "fresh_sha256": "768ea12c2507833febe56d293a0d3caa64c611ab8ec8a889adaf6d0f9720c558"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月2至0930的79父并保存边界.py",
+      "fresh_sha256": "19a85a4c1c8153faedf6247358f828060f0fb63e91ee465673c8dc6f519c0aa1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月2至1030的197父并保存边界.py",
+      "fresh_sha256": "6021df67779e883dcda6ebd115572dfbc20914780958a7bb9e73f44b9d7a7f4c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月2至1130的208父并保存边界.py",
+      "fresh_sha256": "5d7baba674c69b9972d2244e15503e8359bcd630213e96989e8d4427a16aa8a3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月2至1400的219父并保存边界.py",
+      "fresh_sha256": "c5638e86a7dfadf8577dad489abe2fddd8181a3ae526db96aacd8141d893f810"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月3至0930的81父并保存边界.py",
+      "fresh_sha256": "83b2b50f1a88692ceae599fa9a2a0d1361c6fbda1d5126537696293b396ef406"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月3至1000的68父并保存边界.py",
+      "fresh_sha256": "ba8434963c3559c6039e80ac735590297b934543ec1dad87d2a1402570d720b9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月3至1030的112父并保存边界.py",
+      "fresh_sha256": "effcae61d46f375fb71ee362bd47291ec668fa82b71a6dd6c4d0b8f4cebd458b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月3至1100的98父并保存边界.py",
+      "fresh_sha256": "9460ebd871f3e6e614316a87d6449914c1012410eca5b79f2f3729b8d215d639"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月3至1115的120父并保存边界.py",
+      "fresh_sha256": "29eadb1ea1e36137cbf7184eecbec65380de43456a9be80e2b0305be1c53f7ca"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月3至1130的61父并保存边界.py",
+      "fresh_sha256": "49a9209d5d3377730c841f70c8c5f5ccad078962b28aeeb4a2b7344f0a3795ba"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月3至1300的59父并保存边界.py",
+      "fresh_sha256": "2fc31342c8f4a459ebd741e05ec1690410eae8f227ee6c040183585398b717a0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月3至1400的58父并保存边界.py",
+      "fresh_sha256": "a87dd72e67183ebd64b124e20796128eed87b6fa8ea030aa35930fc31fd052d2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核9月3至1440的37父并保存边界.py",
+      "fresh_sha256": "5afd9cf1076126d7f72a9cb64ac615efa4ca37227e61c8b76a9f12cd86c50a21"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H732至H739.py",
+      "fresh_sha256": "5070ffdb24101590408a7b5492496da688becd6f5031572bdbe570c65b945079"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H741至H744并保存停点.py",
+      "fresh_sha256": "a253290edc284e8f1f14534d6ffa21c7cbe650014edf68b4032478d0cbb8e8cc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H745至H754并保存停点.py",
+      "fresh_sha256": "e55cb89defc35ea6095a159332b7621ca779b1c92d6d3310cb3deef032b49881"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H755至H760并保存停点.py",
+      "fresh_sha256": "33ee4a1a4b80fa849b59093d408afb1ee04e885f582524b9d18ce56184200f49"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H761至H770并保存停点.py",
+      "fresh_sha256": "c7925ac6c453917298131fb8007630b1b3203a727d856ef0bd4c09950ad2b260"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H771至H776并保存停点.py",
+      "fresh_sha256": "477d6c2bdda6fdb5b91c0f10df0128c9d32a690687cacb24d206556726747086"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H777至H780并保存停点.py",
+      "fresh_sha256": "da4c45fbbc7c40d4172a324285aa80185cb7aedfc504b14fbf2b3972cb9f9adc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H781至H784并保存停点.py",
+      "fresh_sha256": "188f6dd5896417208cae9bfd813b9469fd85324804d93774b121fb700c11f84f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H796至H800并保存停点.py",
+      "fresh_sha256": "d416bf60353ef6c7a0e5331a2cc9785ec65db7acf1ef6fcfb8fd619052d5b6a4"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H801至H806并保存停点.py",
+      "fresh_sha256": "df19ab9b050d1ba73572b6f72d3816d45a9e51210046522d49aa38eead7581b0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H807至H809并保存停点.py",
+      "fresh_sha256": "529d5d5009dde93efa57a04e17983f3280fe6ec6ee3de01de42cc77492e65fca"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H810至H812并保存停点.py",
+      "fresh_sha256": "371f9756001fbf8772e0f91d83eccc4d06c90869e9a50b098ae72f243933b954"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H813至H814并保存停点.py",
+      "fresh_sha256": "28b26bc88c749887c834e9bd433e630fb02ff2721343d2d65d536c7d85169ef7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H815至H817并保存停点.py",
+      "fresh_sha256": "ee4c68f017a844f228671e289ffaf0e2f110496a9a01bea238bf6691090516f9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H818至H822并保存停点.py",
+      "fresh_sha256": "e60615df92651d2ac8afaf9eff242b5026c78e4c70430c9cd2155ca719e6093f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H823至H828并保存停点.py",
+      "fresh_sha256": "394aee34d0d19a63428796dddfde3e9ad4a4b3991b91cb5afc01613ede01957a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H829至H831并保存停点.py",
+      "fresh_sha256": "4829c1854b97f67cc39083ad8fe53dd02b31e78770b07c23d91cb691cdc1d166"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H832并保存停点.py",
+      "fresh_sha256": "e0fae67a8f5b913f409a819f3f0ec392b850a139833db87cfcceb37fe5a9d77b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H833并保存停点.py",
+      "fresh_sha256": "dfeee1baf39f4a8e44d52792c7a5c4a8def1538525df1971d4e4638f64864463"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H834并保存停点.py",
+      "fresh_sha256": "e751acde59ebdbd39c661e6e2cbe0291c5208d726188b3cc34352bcc52544c0b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核H835并保存停点.py",
+      "fresh_sha256": "1baa6d5c0868ae2d2ea742ccfab3dbed0434ddcf76e7db9cde3533156e1b8f40"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核关键图.py",
+      "fresh_sha256": "a5a182ead2f0eb07f94e4a38c6288bc7ac4c1559ee54afce6f981e0717bc8bcc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核晚间105父并保存日界.py",
+      "fresh_sha256": "6451d776a21bf31a62466732756ee8ff590e36cd79ed0399e2e45a51b2405d3f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核最终H740并保存停点.py",
+      "fresh_sha256": "7db18f2dce1a85131ff6be832a32a32c57ffd776eefee1ae30190b668dcc114c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核本段.py",
+      "fresh_sha256": "229371c9ec5113df1606e630819771cff91df221ef5ae221119d44dfc663e253"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\核验修正前_系统事件身份口径.py",
+      "fresh_sha256": "4479112446f9e8e29938c8616f7510b401381fbcc1c62751cdc6d26d78df6c2b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\派生8月30后180有限副本.py",
+      "fresh_sha256": "2e5e0240c7fa0c2f1ed28d8da05235d3516cffdc443980dd27583acd503f470f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\派生8月30末138有限副本.py",
+      "fresh_sha256": "f1a2b78458683ea8965d19d5ffcbdb17f111fda2cace1e550a0edf43896a95c6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\生成9月3至1400适配.py",
+      "fresh_sha256": "c05b84b1e4166bccba9e587bc80890ae15381141f0fb557b8ec212c7701c87b4"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\生成9月3至1440适配.py",
+      "fresh_sha256": "abd7086ab18e2bc52eb681b5c097ff8928c6f84765f40e5ccb4fb688ea9d49a2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\生成H823至H828校验脚本.py",
+      "fresh_sha256": "7ecb6a764c8933bcbc38d51b7a9115a39a55c49d40f417eb25413ef19a6699bb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\生成H829至H831校验脚本.py",
+      "fresh_sha256": "fe8ad5ae63c47be7efd1bd076e60a2b1ef77d08a623fb5420bac3c7994b0c6c2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\生成核8月26日13点前.py",
+      "fresh_sha256": "e7ccf71bc1d90be899d9ed636e7be195f13ad73b7f00a56c55d057b6d1a8ed6f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\生成核8月26日14点40前.py",
+      "fresh_sha256": "db92e65fc12b9d2809169f06913e743bd53c6b1a5b48757cba42d41e6ba54a68"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\生成核8月26日15点30前.py",
+      "fresh_sha256": "dde12a42ae73b91de8984ceeef5212b0d98281752df48107eaf12b1d8486e72a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\生成核8月26日15点前.py",
+      "fresh_sha256": "523d1fd4a4c9203fd8ec54c9359bb9b4b5a11b3d400ec8ffc37868e705297866"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\生成核8月26日16点10前.py",
+      "fresh_sha256": "fa8fa7a49f8571ff0c43bfcc7071c2d3fc3324a16417307355a06e0d9b98305c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\生成核8月26日16点30前.py",
+      "fresh_sha256": "5739ee8102fc58e5772aab1a3a2b0ac851a4ec7f2573912b472f4ca9dd051847"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\生成核8月26日16点前.py",
+      "fresh_sha256": "86092d584233756dc155deb90ad2c093aef6a2cb5900542cbf70b3311c29e666"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\生成核8月26日17点前.py",
+      "fresh_sha256": "b2bdd6a4a62fd7a567457c1899de50c205b9ebd1d968106c06be24168dd1bc57"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记H678并封13点.py",
+      "fresh_sha256": "a5134d98edddafc23bf100002b56920543ee27c94b60240a2f28a5ffb0c4d8ad"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_8月27支持.py",
+      "fresh_sha256": "82bc26e8681e189627ba0508873cf89254e18376f9566e0b880417df2b32d467"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_8月28支持.py",
+      "fresh_sha256": "314a943d088706276c0bfb1e25308c5445509423e7b7b2907c6912834f2a50cb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_8月29有限支持.py",
+      "fresh_sha256": "073f9357dd015a60b0c8c3da8df88785dd5caabfcca1896594ca1adcfc5c8a13"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_8月30前120有限支持.py",
+      "fresh_sha256": "8ece37d83cf23d0e7e4ed73c98ed70321cb0b28031c5a16613f6b7abcaa8edca"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_8月30后180有限支持.py",
+      "fresh_sha256": "94e540a443d06faa50293d7ed1056849a2ce9fb3a449f3676401ac52de9a6a93"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_8月30末138有限支持.py",
+      "fresh_sha256": "b3d0336a02a6798969bbd470c541761bf31955a88b4da6806cca1bbcf75097e2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_8月31余185父有限支持.py",
+      "fresh_sha256": "20f46b00b7ecb9409dff2b4b82f3400c441baa1bc66f475015830abde818b89b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_8月31开盘有限支持.py",
+      "fresh_sha256": "ca1665720db1a2032da5b533e0e3b0752974e819b7cd24af816332d4011a709a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_8月31收盘前有限支持.py",
+      "fresh_sha256": "2ac351d7527e9d111ca1f88497d6147dc0cb3677393c11b729fc7d3ee6757d57"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_8月31早段有限支持.py",
+      "fresh_sha256": "f8e4610bcb13463af662a790d025734f74350ce65f75558221ffa40250653c34"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_8月31至1030有限支持.py",
+      "fresh_sha256": "83a63f2158d39104df59ae192608da8465c756ef14ebcbd98c73f823cda94a62"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_8月31至1130有限支持.py",
+      "fresh_sha256": "3bb71e9c71250cb7ba8c4c447cc545abb663abb8a0c5828b1935fe99d4bb51a0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_8月31至1300有限支持.py",
+      "fresh_sha256": "a1645305a9fac4878a8e9a72ce89debedbeb0521b551362325876ab4ee1658d6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_8月31至1400有限支持.py",
+      "fresh_sha256": "7dc9ae219d924c703b1a794c79fe108a4f51a1a98e870d12809f8c7be9661e04"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_8月31至1500有限支持.py",
+      "fresh_sha256": "6a548c4af8484b27acb7acbe7b3a76dc9cc6ab20b9cbeb216ea5d2a21ea36d0a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月10日H973240有限支持.py",
+      "fresh_sha256": "d6afd50c22831f7748d50cc72bd8fde6f0e846af90da7b95bb6485c9d00c13ea"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月10日H974240有限支持.py",
+      "fresh_sha256": "6ffd37d0da74395e2af5221252652c4b7b0c2064204845da51e4a24d5f8c4ad8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月10日H975240有限支持.py",
+      "fresh_sha256": "adf46fdd17fac19ff99d8e7c03ae9abf1a6d489e73e5fc4f410e9f4aa12f79f3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月10日H976240有限支持.py",
+      "fresh_sha256": "2562c65758d8b6db87fa1423b319acb787e052605d9f6335fd97e206ecff819d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月10日H977240有限支持.py",
+      "fresh_sha256": "96d05f153bf3fdf25fa31aa54c25369cb4034b4af0fa24153432bc0076999a82"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月1日末有限支持.py",
+      "fresh_sha256": "fa319b0a8f9fac3c62270d502a95a64b92c5a501465fac0abf774e04b9daab6a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月1早段有限支持.py",
+      "fresh_sha256": "c1f3f668b1303d33c0d6152631a9117014afb22560edb189f6cb9e1664b20ef4"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月1至1000有限支持.py",
+      "fresh_sha256": "067f5c3be254c4f196bcf8066f67650143ecb05a9655517e4c9c5ff6258162e9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月1至1100有限支持.py",
+      "fresh_sha256": "50a422a322c473a33ca360c5bf0816da83e0c5f4f89c45f3ef6566775da39adc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月1至1300有限支持.py",
+      "fresh_sha256": "d9faf0320815571d1c5cb8638e03e0e2e3453cdc6fa798f2e986f1f2d1f8c0e3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月1至1400有限支持.py",
+      "fresh_sha256": "34f2286914cb4b73a5324deb0b383c8c6823de32fe5d355147f0b0bf33ffb7eb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月1至1500有限支持.py",
+      "fresh_sha256": "0a276961eb879ab93abbb8b401185673c5f19f272ad6bb84e3b85c1f1f7e3da1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月1至1600有限支持.py",
+      "fresh_sha256": "d816be564630b71b00a58d970c8337901d71ef199c0b8d0351929809a179afc2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月1至1700有限支持.py",
+      "fresh_sha256": "8c3f837238fc9ce0d75aa4bf47974b67cc12bfbb74d342801b92690bff7b51ab"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月1至1800有限支持.py",
+      "fresh_sha256": "a7374b3c5b236523c8c7436f8fcfcf1711f144561ff1328a2a5ecdaf2e34f6fe"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月2日末有限支持.py",
+      "fresh_sha256": "737be5907b4d464239263ff8c888ae6e932651dc9f94a2d56d78613769abbb7f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月2至0930有限支持.py",
+      "fresh_sha256": "8596b67caa0c5cc5ffdd064b0517eba55f510b02d44521e36f95393b34038a7a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月2至1030有限支持.py",
+      "fresh_sha256": "47d8dfceb45ac169d23b08bb9238b2ccab5fc519cf70dc3f4bc7c9fd219ad838"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月2至1130有限支持.py",
+      "fresh_sha256": "01610d9e8f2eaef29958527d741d8798ce8aa87e5ac5af94e1a34ed44dbbee8b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月2至1400有限支持.py",
+      "fresh_sha256": "0793c8fa5e42277470b0204074c26c7684b3afb21f183f9823578411a188d9cc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月3日末有限支持.py",
+      "fresh_sha256": "8fe642d0096d0339d8a37f854d692236bab9555bf2730d1b3e5321e3c4c6d78d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月3至0930有限支持.py",
+      "fresh_sha256": "6e36ac554c9a75e5e3f6a3c464ea9f85e6dd5e44de0b3c55babc5007e9c2435f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月3至1000有限支持.py",
+      "fresh_sha256": "4c4e25ded7d457d2e4ede427c1bbe6671e4759a473e649956f5bbe27fb5d0fae"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月3至1030有限支持.py",
+      "fresh_sha256": "20a21c2f5ae199ce924fedb8990723af8c873657b022b52a5411296363038065"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月3至1100有限支持.py",
+      "fresh_sha256": "c54548be178d06e8e7ece0312f7959a2614c6a6687552c221eae0a5ea8788436"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月3至1115有限支持.py",
+      "fresh_sha256": "a1c1c4f6d1b26307cade1063bcb5e8d873bb8b4ce0ce23280f1c0d3cfd89188b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月3至1130有限支持.py",
+      "fresh_sha256": "488ef2832d446198e4ae97419c31b37c507e53a797617a8ea6705e6a679d91ac"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月3至1300有限支持.py",
+      "fresh_sha256": "a92143e5f5f2abd7f1938a0cac83f069fdf987d229caf7bcdbeb12b2b5e68385"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月3至1400有限支持.py",
+      "fresh_sha256": "f308e0f1ca78025fda8944a21ed8a95de070c953410ea43330c5d1f625f58929"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月3至1440有限支持.py",
+      "fresh_sha256": "29db3df93fbea5abc9a7ba8cfbd4bb1863bb223b1e7ad981410e0728f09a4ab2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月4日末有限支持.py",
+      "fresh_sha256": "0dc81738b22e7be7b6b2dd1f42d04060f469e8597b4c4e84723378eb7e3fdc81"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月4盘前有限支持.py",
+      "fresh_sha256": "036870dff1db57c34bd743627643e91bb5d0698a32e4c3119408c2945ff0906e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月4至1000有限支持.py",
+      "fresh_sha256": "d44a21db217078a7ccd2ecb7e3bbba86d60ea1d606df6a1c9f3bba7edaea4afd"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月4至1030有限支持.py",
+      "fresh_sha256": "7cc090e4213cc8bf4681c43feb47cff3dee9a0b6f975592d01043284cfc2effb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月4至1100有限支持.py",
+      "fresh_sha256": "691a016ff07ca28341eb94d71022b1b0ff81e184bc5d13cdad60d9045ca3575d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月4至1130有限支持.py",
+      "fresh_sha256": "474381041d0c6ec7bfc7a88602fd7fa20ca2af957db8dbca6adf38a8b714915f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月4至1300有限支持.py",
+      "fresh_sha256": "2f3d4c3125d49c833dd4dec87632e590fab16a9758bc7758a31990b1470f99bc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月4至1330有限支持.py",
+      "fresh_sha256": "32d028f820a77ee16bb44fcc6cea21053f3736b2f672fa41cf2055a75aa356d7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月4至1400有限支持.py",
+      "fresh_sha256": "cd97f7490b0069dac75079b9d91e06696f1ae7c0a2f8af54ea79818ffd2df3f2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月4至1430有限支持.py",
+      "fresh_sha256": "8f17c0f9a6ff72f6ecf2635f860944f5be9ced49b5947be1fec4b679b1be99b2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月4至1500有限支持.py",
+      "fresh_sha256": "4acc18c37eaec3786e49ccf50bc9bb5b1a32e5264fe9a27fab950ac80d5d55b5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月4至1600有限支持.py",
+      "fresh_sha256": "f37408cc1211a61a7c84ad7e102de392da026cb9288b157f89c9dc6f73b56f57"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月5至6有限支持.py",
+      "fresh_sha256": "c6a706ac4b15f5918afd2761e2734ed025846ffe424c3dfe9921514061293ced"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月7上午240有限支持.py",
+      "fresh_sha256": "e7bcf95825c231074cebed1ce2807b4809299455a333fe18688ec6c88a94b2d3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月7午休前146有限支持.py",
+      "fresh_sha256": "98df7b036731a43e522ea9d77ccb8cdabb549d3020031a8b3fc75a88e23555d6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月7午后至1400有限支持.py",
+      "fresh_sha256": "d0f4e83fd6bce1503ba9b304784f54ba5a06de485d376f52c9bb65c86ed43a6a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月7午后至1430有限支持.py",
+      "fresh_sha256": "ab75e1370394a2855448d14d03735937b2d9061b29d52eb1ce412f346426d781"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月7午间240至1330有限支持.py",
+      "fresh_sha256": "e228f2045b718bdacd949afd04e8b16c73996113c469cec3eb00046c2422c890"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月7收盘前至1500有限支持.py",
+      "fresh_sha256": "05b4bdef172b7b3067bd75d52a0442e3207ddd26c41e71c159fd93b1afc4be6c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月7日末152有限支持.py",
+      "fresh_sha256": "90b1213175de9fe21e6de2b42c6594ea5e20d9ff7d1a52a1ea590fbcd30e32e1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月7至0940有限支持.py",
+      "fresh_sha256": "9b2e1307d2c3c095eace30d9a390181afe95dc807408b08353b771a1f03cdabf"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日0925前58有限支持.py",
+      "fresh_sha256": "92ca655a6c7705a9cf1ee3c1326c72de30f6c34f640c8941891fc4472f141099"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日0940前20有限支持.py",
+      "fresh_sha256": "b9bfaa233a5820823eeec5114995781d8c5eeaf4da1fc29bd787c8b5e1e163b1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日1030前240有限支持.py",
+      "fresh_sha256": "53860a202dfa353987a3258029c2aee8a906ebb4faafdf2926b894353b4c0b38"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日1100前149有限支持.py",
+      "fresh_sha256": "56193a58520260bfb613d0a4a3399bb9d83d34e31b934cfe48f4b583843d45ba"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日1130前170有限支持.py",
+      "fresh_sha256": "433aaaae331340e45cfa973993cc5e581e521f8cd34f8d855cafc558e142aa4a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日1305前140有限支持.py",
+      "fresh_sha256": "7fe57c8771c5dfe465eebc11f2d94de3124e09864c2cb3de247db96f14406bba"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日1330前125有限支持.py",
+      "fresh_sha256": "03919a1b429f07128de6ab213a881de295d97697fd1559bd1c1e42789b69840f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日1400前175有限支持.py",
+      "fresh_sha256": "ea092870fcb47b458e4529f2d12ee4ae6c2a53a6b12b98f674cbe54a3cb308d6"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日1430前92有限支持.py",
+      "fresh_sha256": "977232541e169c0e5915c07f70360824b3d5606f89c343ae36d0175cf51c7352"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日1500前123有限支持.py",
+      "fresh_sha256": "38fac693a1cfcfff3303d771fec33841bbb0540e2a31d61b78bf50a573087f98"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日1600前130有限支持.py",
+      "fresh_sha256": "53b4d61e8643e256d82e6674ca35f8fce13f3eddd437b1be4fd2aa9a4496386b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日1800前133有限支持.py",
+      "fresh_sha256": "acee9d8b6cb4e63a29a795258562a78c736a4fe16e8cbaa40584c1a1f56c6916"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日1800前240有限支持.py",
+      "fresh_sha256": "50bc9373e4c4bb1746faa5be20aa104fd00c2bf05a22ab38af4cbb769ff19f49"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日2000前21有限支持.py",
+      "fresh_sha256": "6b6400b5640059286a4ac5cf78e142bca37e3ac361634e2d5d7936e60cb22a3a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日日末240有限支持.py",
+      "fresh_sha256": "3328097c3fea8258a6b44a219f3621917a078f0e00a39a8dfc94d9c8f21de9e4"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月8日日末54有限支持.py",
+      "fresh_sha256": "83b1eb2f891823091589887ae8c240abe7b2adb52974a8a4f35e89a906c2f62c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月9日H966240有限支持.py",
+      "fresh_sha256": "de5e4f8e3f6fc66e540156d1c76718426836750cf0d77844d643141386d296fc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月9日H967240有限支持.py",
+      "fresh_sha256": "d5196ac96dc1ff4b709c71e2a1454a0f8479cd54a7519104c8ff5de361cb0c77"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月9日H968240有限支持.py",
+      "fresh_sha256": "b8124d60a7c31c98dca68cfb3da507a2a944e249892be932fdc9a3e3c1a1f153"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月9日H969240有限支持.py",
+      "fresh_sha256": "501528feddacb8414ddb7af7431091e396189d21bb0d2334bcdad8b5aa0ab4da"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月9日H970240有限支持.py",
+      "fresh_sha256": "0caaaa4f69932e54ab966ff84fb58feb9c9e7b3b2a1a76efe14e0932e74ab2f7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月9日H971240有限支持.py",
+      "fresh_sha256": "8cc74ad1b00f5a1ee8dd6a1fdc0f74e347ab40d5fabfa4921a1d073dd840915a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月9日H972227有限支持.py",
+      "fresh_sha256": "fba898116b7b7ce236b563c35c8264bccfc9ea31bde3f7dcaf8ada69c3bd9fa0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月9日续240有限支持.py",
+      "fresh_sha256": "c95be42f4679649e85d748015e2ffcf7b8978cd7f56916bc0501f6603ae20039"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月9日首240有限支持.py",
+      "fresh_sha256": "c930e37f113f2181c1968a2a248c8c9dd275ea004a7769a1c12b06c7327e0972"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_H813七图专用.py",
+      "fresh_sha256": "2f8e012474a1501c3f8b787b50c3c31d47568b5811c712ccd095e06eac088400"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_H833十一父.py",
+      "fresh_sha256": "48b881f725742500368b68a9de7859ce1d3e7bbf6c63a2a5526501702db29553"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_H834十八父.py",
+      "fresh_sha256": "bd4f7270d090a96cf527bcb952929ff0b1534378cb25c11f08f5e638beb0ad46"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_H835一父.py",
+      "fresh_sha256": "8341068f8380037a1ce54e26d255b594f5f429858ad0aef798db18933b07ea8b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续.py",
+      "fresh_sha256": "723bde4a091c7a4f230b4c73dae2f3e15aaa3cc72e06140ade70984c3d40a132"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_8月27.py",
+      "fresh_sha256": "eb12d351cd12f876c84fb743e251478024f351b8703e1811af850d88009854d3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_8月28.py",
+      "fresh_sha256": "915ee9f90b0b4cc5e840dd34ebb27f213fb3bc5d8d278d5f4218a694d07f3306"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_8月29有限.py",
+      "fresh_sha256": "6d20559c85bde345dd94c5461baaa2162e262e84c6d6f9821428f89b6834f89e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_8月30前120有限.py",
+      "fresh_sha256": "0ad0baad5bbcce6deefddaed1fdf3dce5f62e9301504a8dca49543fb03c1cf9b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_8月30后180有限.py",
+      "fresh_sha256": "fe3e84082faac48b7885e7c5c1eca417714389b48f986afed1902cee2dd9b511"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_8月30末138有限.py",
+      "fresh_sha256": "53b1ffee9f9450a2d169a7d63a35186108ce5ad6ef4a81092f60e344bdad4a2c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_8月31余185父有限.py",
+      "fresh_sha256": "96d98e76ba8248e06318fc7bd0f542338ac13cd72444fb32e715d93def9c41b4"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_8月31开盘有限.py",
+      "fresh_sha256": "7f9fa21c5b2645ba78cec3a8cc7fe850fee5e159edf72f2acc1f62524fe41809"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_8月31收盘前有限.py",
+      "fresh_sha256": "0818667455c6b1eb3be2038fc269adec2538280f2ffae8e0f6d4f94e213ac8d1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_8月31早段有限.py",
+      "fresh_sha256": "5bed7a1989cf336e744e518b15638ef1c3901ade4cb9473a1db87e00b633f15b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_8月31至1030有限.py",
+      "fresh_sha256": "4989d646d12482dc23c7fef917debd59371cf20a1a5a0205c77a2b9aee6823c3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_8月31至1130有限.py",
+      "fresh_sha256": "58af9c19a0f517945fca2e5d229ad39988ce11eda03bb8b061752b99c49839e2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_8月31至1300有限.py",
+      "fresh_sha256": "e03c3e70265acacfff325bc39d003daaef9c2a4dca51ef04789ed53e039c7d43"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_8月31至1400有限.py",
+      "fresh_sha256": "220e2188ffeece8ba8260dd51a8cd7fb5b9d391bca7743d8ca71c41c5e7c8b41"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_8月31至1500有限.py",
+      "fresh_sha256": "1df5db1bd77501b81291ff800d86e78530f963962dcf21dbc6f7329cd209f024"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月10日H973240有限.py",
+      "fresh_sha256": "32d7a657316800d622e6c699ad5beca1cfde3b9499c1269490e0554aed3cf54f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月10日H974240有限.py",
+      "fresh_sha256": "452cc1da7385f699c39a4d42315f16d64d1dd1f6ab3b26f0491891dde70fa8a1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月10日H975240有限.py",
+      "fresh_sha256": "19a440b3b2c8d1b13ba8399fc06ac83c4e4c1e5fc08e3e9c7a89f5dca7871c2e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月10日H976240有限.py",
+      "fresh_sha256": "35fa22e5bc1113804a148a0dc324dd058dc4dd8e26bf7a9f74f4898954446274"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月10日H977240有限.py",
+      "fresh_sha256": "a5aa562f6e53a8660f40bfd9415b86a0e2d844daf968b404b6ea1b8bc33fc716"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月1日末有限.py",
+      "fresh_sha256": "c331e3f91add29e3e6ab005f9c5341d0fdf66e88193660453f12e72654aa4e77"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月1早段有限.py",
+      "fresh_sha256": "45d0c30038f646af3790b8bc363f0d5c0f3b4a15d11ba8aec60ef0b95ee22e1d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月1至1000有限.py",
+      "fresh_sha256": "6915fa50d1ac2ad4c301da40fd0363e817b3f4887e3a03b8445bb8b556c03c25"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月1至1100有限.py",
+      "fresh_sha256": "ee260d9d9dc89ccd5fc504faaf9857b356784604c020e9da5111685e8c9a2ab1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月1至1300有限.py",
+      "fresh_sha256": "c4bf380c4cc890e0020dc2ab43b40866e8a836af91de11d2e94a0dfbe2879c00"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月1至1400有限.py",
+      "fresh_sha256": "2a2a3edb4f27110d84b8549fa28a049146132ee227e861daf2b8fd22f1450da4"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月1至1500有限.py",
+      "fresh_sha256": "a6d1c635f4bd27ec5c065936e95360fa1cb5d3168c095c7402d706bd44b52b4e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月1至1600有限.py",
+      "fresh_sha256": "c8d1c887b1b567fd177462427514b98140d52504c376761ae0a9b603afd78208"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月1至1700有限.py",
+      "fresh_sha256": "ba24ef039ab303a7ca402d0e246d12d9c93709c54e1fb30631023e955db715cd"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月1至1800有限.py",
+      "fresh_sha256": "890a8550be8c3506820283fc81255148957dd3b1dee6fce3ed7046285054ee1c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月2日末有限.py",
+      "fresh_sha256": "40203e39f90510942fa28e667aaa43659c250c3e2e537832bdc25112a46527d3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月2至0930有限.py",
+      "fresh_sha256": "4623eb748e1eca685e90bfa531db2216a377df265ff19cbf027c7fe28c9d6e54"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月2至1030有限.py",
+      "fresh_sha256": "498a12e79da73325c4d86b48e3e1cad4afb24f3b9b4d5eb12e79f64f9d74568c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月2至1130有限.py",
+      "fresh_sha256": "2e35d20466005448e260a202580ca62594ca8b9b6da9404464762cc24573b795"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月2至1400有限.py",
+      "fresh_sha256": "9b44cb08a04120ba0075cda23e1db9ded70931f1ed7e41c9b267c66ee8dc5f8d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月3日末有限.py",
+      "fresh_sha256": "9ef3d0f1daa9157f4cc69b15765696659e5f4eddb9d3abacea39cdc506a614ba"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月3至0930有限.py",
+      "fresh_sha256": "d10fb48e11e798bc11b2c25938f9a5e9c09a631fe308a8206fd0a6626393e710"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月3至1000有限.py",
+      "fresh_sha256": "b46548798477b2cdd90ba07ef29ea53529249fd9d1e30a0cfa1f64169c83c47d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月3至1030有限.py",
+      "fresh_sha256": "92d2888cc5ec627785727365d72635d15f580852ebe0d2dc297cf8ffda0a1ead"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月3至1100有限.py",
+      "fresh_sha256": "baa0f0a1367547d902e90897f8a28b99853af36fb5f7c99e8155dea59560e3ce"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月3至1115有限.py",
+      "fresh_sha256": "5d5a804747af63a09210be373fa980f0c1ec27dce90de8af4412b1a148d9d4df"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月3至1130有限.py",
+      "fresh_sha256": "efe01dea17dc37f9d5ab88353cfc5545c7688ae99d25bbe34063244ac12eb716"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月3至1300有限.py",
+      "fresh_sha256": "17159d8f8a4d4ee363cb7879babad3dc75b50ab4b8131b1d480b38401bb309b3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月3至1400有限.py",
+      "fresh_sha256": "5a6d80e9147185be14946899ced5eb9f34cae10dc4c867f93741c42479d2069e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月3至1440有限.py",
+      "fresh_sha256": "715144d748598be0813ba76891a4b10533da40d3ef2936120bfb6c93091b3693"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月4日末有限.py",
+      "fresh_sha256": "cb50cc4ea1330121c80c5402931ce4bba028864947d38c6b2538ac4423509925"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月4盘前有限.py",
+      "fresh_sha256": "4bc57f299ac5c104c875d084ef37896252db5fa5005a2b0e3cf9bd6ae1832775"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月4至1000有限.py",
+      "fresh_sha256": "1ee87e839f24a30172dac6f7742870f59b3ad400a1c1bdb2833bcd089627d81e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月4至1030有限.py",
+      "fresh_sha256": "bd8af9876e2b598a0359a839a5123cd1e32c5eb66fab561649baebcb7c5b716b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月4至1100有限.py",
+      "fresh_sha256": "551ecc6629deeb1c448dc09ba1a3790663f10bcdd7bbacae1dbdcbd3a0502597"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月4至1130有限.py",
+      "fresh_sha256": "9f2714716e29cbcceaecf891702c077347e5ed22bff8a32b15306263ac91515c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月4至1300有限.py",
+      "fresh_sha256": "82ed6930fa4fa4c19b9b2cd67f1a42f9fce59b6a2f950f1cf0e375be6490d426"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月4至1330有限.py",
+      "fresh_sha256": "2a811befaa4a8eb1d377f011606363d6f08cbcec7a7d429f2e7e08339c96cb96"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月4至1400有限.py",
+      "fresh_sha256": "dd8cf6b12c6015ffec692e6112b45440177b603e3553bae01f91fa83a1673d0a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月4至1430有限.py",
+      "fresh_sha256": "f5156400298e95b1525ba0f12a82fb4cd352311788b4da6e01a982ce6561d3c0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月4至1500有限.py",
+      "fresh_sha256": "ea1a7a02951df1074e2e56c25f720d84eedddc305f0ae3d3079c33bb1f413b6f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月4至1600有限.py",
+      "fresh_sha256": "a9f88e7e3c766a03b7025d50f3f9a5f91f197a26e11fbf9a07c78b6fb9cb4b2e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月5至6有限.py",
+      "fresh_sha256": "adab2c9a4d9754e0a406401c3855fd0a38a77e76f3ca63b73bc2226edcb8ed3f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月7上午240有限.py",
+      "fresh_sha256": "d9152fe9660ddad1414325cb6d10ef11a81b291bc117ceb4a93421067d63dad9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月7午休前146有限.py",
+      "fresh_sha256": "b0c14a6d3d778f216b8732d431a4c478c9931b3691ca658f1fc9191fcd6d7c5b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月7午后至1400有限.py",
+      "fresh_sha256": "37194c15bcb929f7acd32a4798b089dd16479cf55463f446ec8e99d280679c50"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月7午后至1430有限.py",
+      "fresh_sha256": "050161053af94dc8db1dfd06bb4b49718e925e41e47e80e04f8eb58462b72dbf"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月7午间240至1330有限.py",
+      "fresh_sha256": "a174de596b7de544a465701a77fe2a189687f66f7cc7ce38911a515aceb7eba9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月7收盘前至1500有限.py",
+      "fresh_sha256": "a717b5b989bee4d2a42132fef5a6f033e473cf8d9eda3b61a60d2abe445599ce"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月7日末152有限.py",
+      "fresh_sha256": "8cf3edc9bb9558d18163eeafd9464985a7cd84f48b3e406944ea6a6f5520cc66"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月7至0940有限.py",
+      "fresh_sha256": "7ef523852ddcbb314bcbf342712d522e21a619e30ea15226a1867c922bdd2f50"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日0925前58有限.py",
+      "fresh_sha256": "4e6479f915130c3dfe86e7f62ac4d1ab65827bb6cac4a015d1df5d22bd7cdd0d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日0940前20有限.py",
+      "fresh_sha256": "eed1a0d71389d507f17846f839d9efb3016e378da6623fcbc2af7cc63ec010ea"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日1030前240有限.py",
+      "fresh_sha256": "ea74e61c1f4351f6709bc08bcf85daf4b7972a49b80c956c0180dd5dcae81bd0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日1100前149有限.py",
+      "fresh_sha256": "04bdbf7c92d1eb22dc1f04d029106c5d30aee979a41f42925f190e3695c25f8b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日1130前170有限.py",
+      "fresh_sha256": "a0131d62915b96ac50affa890b6f4f67e7fe902c1ee391f6c80356f7bf1d61c9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日1305前140有限.py",
+      "fresh_sha256": "bae2928d644c8bb2fd2d41b51b6dbbd02a6f666135072e6efadbcf5e036e157a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日1330前125有限.py",
+      "fresh_sha256": "728d03c1bab4897ca7a3d7cf78045a27f0b105fe317d70db321d07371fad63c3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日1400前175有限.py",
+      "fresh_sha256": "6028ac6be2503bdbf913bb329fbbc9336911826015a1e701973832f94c97a1ff"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日1430前92有限.py",
+      "fresh_sha256": "a08ef8f1a45bc1e95d19e96c51d314b714ec1e579a55d9f7c2dd9aebdd938402"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日1500前123有限.py",
+      "fresh_sha256": "62198dc38a91e929e76c377bb83be954a71c12ef6c2acf3b96f0dd63e39704ad"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日1600前130有限.py",
+      "fresh_sha256": "3443efbbd1b9a11202519597ff027290f843fc79db97f00c73090389d5ed33cb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日1800前133有限.py",
+      "fresh_sha256": "18996b4a88803783c964d944a71be7fadc9a1929a01d09a9d2abb538e52331c2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日1800前240有限.py",
+      "fresh_sha256": "878fd8d4d41871f7fd65ab7b4de9a50d22d655e7e5d019bc8abe985d8c75b429"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日2000前21有限.py",
+      "fresh_sha256": "a5b54f1940083496a7bb6f3eb03f1e9bd1287cd42efb0074bb60b16572530b71"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日日末240有限.py",
+      "fresh_sha256": "4a94eba6aac1163afb8a1ddb2d1e64d484814b10811d8312337a45f2d3c39929"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月8日日末54有限.py",
+      "fresh_sha256": "6f509d02554a7310b83b3ecdea58ce74ca1e7f7a6c6fa0096535c7d979d879e1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月9日H966240有限.py",
+      "fresh_sha256": "9972b862f823da28a1a4c067c8c8a0aa88df5c279d68868ceaed4d3aa65f902c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月9日H967240有限.py",
+      "fresh_sha256": "2ba6e512909aa1970d35a9a7d7f23ffa1c73297448fa337397879f4f5d75b528"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月9日H968240有限.py",
+      "fresh_sha256": "da61256f4ad73afb5e268a9d92ef562b9eb84b1467aa0e44e23c7b3b2293c1aa"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月9日H969240有限.py",
+      "fresh_sha256": "592d98b414357438d8ca35462fefd3c4f10e1d1e3d9970ee7ef6fb39c44c4610"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月9日H970240有限.py",
+      "fresh_sha256": "b754378491f97813319acb5800e03f7e24be75ca209d7ce25e3d68a7116f567e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月9日H971240有限.py",
+      "fresh_sha256": "1e6ac53eb4a31591ce5e364b17f1f8dc9626c26bf218bf436b3e6ee0a203eba4"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月9日H972227有限.py",
+      "fresh_sha256": "687c2cbc75d42b1ca6d844379f7e93c496fbe06b98b1a7ade3e4b10cf64181a1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月9日续240有限.py",
+      "fresh_sha256": "1aca10b8368092bc909c479027103719ed5e26c1ff2c4f97f17eee8a5f038922"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月9日首240有限.py",
+      "fresh_sha256": "e7f9e6225c6624b1a9fece6c289e6949522386356f4d9d2370dbba360e6bd142"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_H833十一父.py",
+      "fresh_sha256": "9811c3fd8a71b4e84fe73673865d088aa3b95e9b5773c0146a80821d3890fa73"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_H834十八父.py",
+      "fresh_sha256": "d4b19027a4a723576c339d74e50ec3cf2628dd3d2d680094b5e6ebdaf7aa2e36"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_H835一父.py",
+      "fresh_sha256": "6b55ea6a604c9aa6291cf47b6fffe19033b74393bbce19eed04c6e607403f305"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记.py",
+      "fresh_sha256": "64751a9659f3323b5bdf4491f18c2adc18689b538dea7c973720927a3a17ec0f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_8月27.py",
+      "fresh_sha256": "06847bd22d0f91d9cc232cd5ff8ac78e5f2bdc7adc0f83fb26bf11c3b67be55c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_8月28.py",
+      "fresh_sha256": "542635c4494e209a16a47fc8bedd0ffb1d38a658848aee5e5c9909fa7d1d903f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_8月29有限.py",
+      "fresh_sha256": "d01c6e498dc3d49c6a73fb3cd58b4df3443b6e8a8fa2bb0a7f2adf8e98d94b03"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_8月30前120有限.py",
+      "fresh_sha256": "3ddd7f4d1d0f399fa162fce6d51e31a926e36d704d89555d2c4bc80e10980d26"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_8月30后180有限.py",
+      "fresh_sha256": "dd9d5ae4198fe0554e79a50400ec2d33eda3fa535059f40eef71c4a0cab9d14c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_8月30末138有限.py",
+      "fresh_sha256": "cc9b868232eb9ece796812b96d6d03e8f25a4adee0d1f5d04928a4f046089f49"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_8月31余185父有限.py",
+      "fresh_sha256": "cf7c30148c23ac549891eab3ba2ae11d3c67f20f0eec10a0948821a34841795e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_8月31开盘有限.py",
+      "fresh_sha256": "500f90a0bc0edc9cf7a522222a36f4ac0f3ce153b3296a9d46c65a752778b02f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_8月31收盘前有限.py",
+      "fresh_sha256": "de703ac2393fe080bed5000daed639e258493804fa6cf7a2a39994072fc645f0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_8月31早段有限.py",
+      "fresh_sha256": "75a10bc3aa30eee043cbd26a4aaac024ec10af927f77193997d8914708ca5653"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_8月31至1030有限.py",
+      "fresh_sha256": "4ac225246ab329f8b791ad0b6964050650a547842c619750c8ad1b2e44473038"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_8月31至1130有限.py",
+      "fresh_sha256": "d7ae0899eea70b6fc3f27d08a491221f6a284e581582a24ca87713d64aeb7cc3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_8月31至1300有限.py",
+      "fresh_sha256": "f243b25f062e7ad9416d54c4dfe91896d31be301530a012a400d90fe790d6dc5"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_8月31至1400有限.py",
+      "fresh_sha256": "e1ca9f1186841a157e2ffbcca3522854619a4c03f4d61fbf02085bffc900e641"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_8月31至1500有限.py",
+      "fresh_sha256": "06fa6f9788a60a2092f4c38f1b6672f29e4b516129e186395035108971ec3620"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月10日H973240有限.py",
+      "fresh_sha256": "cd5d974a1c665b8ce41103434ba86f7f8cece159da1c400186bfef5b19f2d664"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月10日H974240有限.py",
+      "fresh_sha256": "de7e1e424c6dfcb0dcdd35fa5d267472b24f503582a2e8cd0cfa062f445818a7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月10日H975240有限.py",
+      "fresh_sha256": "26b26c894b2f1be93d2a9fda066499bca1400240b7de1bb0b5c56f8ef57c343e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月10日H976240有限.py",
+      "fresh_sha256": "9859badd70bbd9b636d020fbfc274896aa9af8f3a137b70f1f4b7821f5245038"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月10日H977240有限.py",
+      "fresh_sha256": "1fb0cd72681c2089fd22404836c41eee25ed7666873d7535e7305cd1a7c0a708"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月1日末有限.py",
+      "fresh_sha256": "c25945b33c17c05d3280fbf86e4b9dc35e674cfd6a729c24e40e02b6a7290b89"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月1早段有限.py",
+      "fresh_sha256": "59d05290f8807ff46c49bddf7d905962567cf8cfd1185b58389b6efca83732fc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月1至1000有限.py",
+      "fresh_sha256": "6aa5d880d83d13406965192f1aa072ac9b5492ef8bbfee6bea15a380c59db4b8"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月1至1100有限.py",
+      "fresh_sha256": "94177cdfcb3f8edd910761c34049d76ca139f499b455ce06e409ddcaa7d7bc9b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月1至1300有限.py",
+      "fresh_sha256": "1004cfd96e93ee238e17f3b02b684314a04fa8a9460b409be38bdd48c988d260"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月1至1400有限.py",
+      "fresh_sha256": "f3dc341c9522a2118279d5ba5b6eadc4c86be33280f01a4a9df92200388d19bd"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月1至1500有限.py",
+      "fresh_sha256": "b2cf64483450a774d4527eb6ab4c1b0de1385aac021cb2e8afeb33560b26dc87"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月1至1600有限.py",
+      "fresh_sha256": "5a53a35369f60d7f6cbe6c4a0ac0ec6d7f436b6a061b4f8b975ab010c3928167"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月1至1700有限.py",
+      "fresh_sha256": "6aa07150d29a207e3b51c3f530c2ce5cc1736f2a50ae0189b512076a680dfaad"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月1至1800有限.py",
+      "fresh_sha256": "f2e8cfb9337dd4c73203e8342cea481185ef9d1e97441f9838a7af231a74ebca"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月2日末有限.py",
+      "fresh_sha256": "6e6930544a31396a903e6c37cf067bfd63f1afa55aabc40903a0a3fa7584ce64"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月2至0930有限.py",
+      "fresh_sha256": "275884bf9b5c928398b4afeb292c3e95a475bed230f634754320127e253aad14"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月2至1030有限.py",
+      "fresh_sha256": "eb93de68df4c38600310f87139510cd93656a92a99089638d2bcb17ade72455a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月2至1130有限.py",
+      "fresh_sha256": "95530948db06a77545e2cb9ee2c1c0294b2e7b6f398273e16b8effd33877e459"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月2至1400有限.py",
+      "fresh_sha256": "b0b02030f592c7f8837a711d67525c7f286a14fa56019aaea717484cdea1ee56"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月3日末有限.py",
+      "fresh_sha256": "e7a4cece012e40dba57235ffd35defa0ed573ef8ece31a943dea98f5c2fa5e56"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月3至0930有限.py",
+      "fresh_sha256": "33e609bcff71e761f915e967e72966ce25cfe6436cc2c98ad9f7fb221558858f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月3至1000有限.py",
+      "fresh_sha256": "1c553caa09d71d5374fa842a8ddcdb8dae40601c29c068d026ffc4f82d2ee848"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月3至1030有限.py",
+      "fresh_sha256": "395d01ffe95cf54a8a9c5ec3d2d02cb45c44030b7165fee311160d46e41a84d0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月3至1100有限.py",
+      "fresh_sha256": "2e84a82c33109351b3c7e422d587515779b8ae09734e5aa4b34056f85e8e89b7"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月3至1115有限.py",
+      "fresh_sha256": "39501418e1aa0aa8a2f044225ab405b363ec0c3c7d3be77e666a62edf384c292"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月3至1130有限.py",
+      "fresh_sha256": "555098f2f22e819cf286797845f79972b21e86ec70aa13e6b0ace5f2aa5877b0"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月3至1300有限.py",
+      "fresh_sha256": "bff752935fc3ad95431c321256c9e35f909fbdb6abb75c6b7b0c7ced9639ee9a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月3至1400有限.py",
+      "fresh_sha256": "5a0daf63916c7da07a492c5e60e84fb240e38ae4431e7b47a50cb708d7189929"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月3至1440有限.py",
+      "fresh_sha256": "dc0a22f090021bd147ab2c92e67c4eff18e550ec199f90fbb0ffb1f9fef78ada"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月4日末有限.py",
+      "fresh_sha256": "1cda651f56eb05cfdcc36a394c2e34d7bce7a98261ba2adc3d7a6ab3bee93143"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月4盘前有限.py",
+      "fresh_sha256": "6070fb70acd80aa7b2a76c09517178fe64867ce4ba97b84f4afca61950cfe507"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月4至1000有限.py",
+      "fresh_sha256": "de6e079e5760de1acebbffd23e3a6ba364d3aa4aee201cd50a70c0d2e65c4d38"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月4至1030有限.py",
+      "fresh_sha256": "7b16d7446aee76a4994ab84616e1c020f86f3c78fc17fb1f79d1f874728fcc6f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月4至1100有限.py",
+      "fresh_sha256": "64734327f27c408c7723e656d58c26e04556e1b8252b6a3d84a11d99797f3a63"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月4至1130有限.py",
+      "fresh_sha256": "486a804028c05de4ecd6474982ae848199c7579ebd410fe1c14a710f87b89f8a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月4至1300有限.py",
+      "fresh_sha256": "5e54c44ca61dcc1cfca209d09cd4939a5960be0191d76f1b7f806dde0cd6b166"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月4至1330有限.py",
+      "fresh_sha256": "df0da87983ce58e152c222dbcea19d54a287b8df33e7fdd21a0bf46fbcee3546"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月4至1400有限.py",
+      "fresh_sha256": "5e505d1cdd53c5ca04b03bf2134fe6031fbe4b37d83763cb4314b096e3cfbc20"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月4至1430有限.py",
+      "fresh_sha256": "08dc5331f832eae56533ca0aaf2a9d20bb1469fb339799af6fe05ea3b266e9d3"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月4至1500有限.py",
+      "fresh_sha256": "324de183059ceb4cba252a6b891eddcf27190dfaaf6c667f1acf1d7376a1a8da"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月4至1600有限.py",
+      "fresh_sha256": "30790a9d25f053a3fabc2c3826fb81cdd16cf0c96b6ff9f4f77249f64035f87d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月5至6有限.py",
+      "fresh_sha256": "497a4af79f0e1a773f6f07fef470c5392ed523967e631c9f645d214c1f500bd4"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月7上午240有限.py",
+      "fresh_sha256": "2aacafa362d3ea44e94840e12a857b477c714e0e45d7e790f598059bc5493591"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月7午休前146有限.py",
+      "fresh_sha256": "b1ef1412a670ae56c21bbe8aadf6989be03100beebad2d04174d2d94b1d53f19"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月7午后至1400有限.py",
+      "fresh_sha256": "8762a8830b9b0dcf99bb7ac4959bf3605222387a8e1a9dcb301e03b04aee658d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月7午后至1430有限.py",
+      "fresh_sha256": "43e806192a2fd25edcc0cd986417de7ca1c40b02d6baaaaacf2c3116a231a064"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月7午间240至1330有限.py",
+      "fresh_sha256": "dd6f6ccd24b503c619e8972cb2738e3ee94ea87529ba45d0465c0703cdeb5fcd"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月7收盘前至1500有限.py",
+      "fresh_sha256": "f809532c2da33852fe7264258cbc61d556c8525f2053503c523fbe74b403c607"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月7日末152有限.py",
+      "fresh_sha256": "d295b54b1dd0c73802f6063bde3b57dfcc324d2262ef68840a9503ed3bdaf5a4"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月7至0940有限.py",
+      "fresh_sha256": "0454086f435de26741007bd953cb4d46dd69e12d98644532e6a226fbb6d8e148"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日0925前58有限.py",
+      "fresh_sha256": "7526dc92331a977db8c83d357e196b034a5671f641ff7e297449d90e2256ba1a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日0940前20有限.py",
+      "fresh_sha256": "5dbd2a90bdb47d6c5a7244dde276d2e35ba103ac3aa63ae769dea3582c656b5e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日1030前240有限.py",
+      "fresh_sha256": "fada801c1446de7c8e5a6f1f78d18bf62630ef4da48e2e6b15f3c1219dc11fba"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日1100前149有限.py",
+      "fresh_sha256": "702a4404d48686f6b28e2c4fa719e1b5c1a210701ed67428c66c4335b0095732"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日1130前170有限.py",
+      "fresh_sha256": "4043894b90278ec585218b1b258f0a74ef5f639b76a8e6194a07291b0f9bae61"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日1305前140有限.py",
+      "fresh_sha256": "1fcdf0d32c18ce3b1e23c23f7ce1870cec34bf55de1c7307d524ca5aa2db2a19"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日1330前125有限.py",
+      "fresh_sha256": "e9512c7bc0dee015a99c932cdf49231d9ddd6c04255a3fadc2fd7f06103c9dbb"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日1400前175有限.py",
+      "fresh_sha256": "0ef1ed32a97080924db4fbbcc2997fb2c57d9c6f2ddf43df18967451d0671f00"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日1430前92有限.py",
+      "fresh_sha256": "289f2cbcf3988989e2d32a6896dcee65c98d92bce1e789e73b30dac2a1e1325d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日1500前123有限.py",
+      "fresh_sha256": "7535265e180af206d4eee79fbfc40684ddc7e1a70d2274ce996ab18c8b6ae373"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日1600前130有限.py",
+      "fresh_sha256": "d7581c6ab5a1e3aa7f9bfcef88370f407357b2fc5664fa52bdf6e028422c0e47"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日1800前133有限.py",
+      "fresh_sha256": "3133df86a5d66de17f93d652c344a53dd522ad6853c5e1ebe7770ebec5a18433"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日1800前240有限.py",
+      "fresh_sha256": "3ebb2b5be648a9ad9ce086ab237a4b4590d35a217dd3931ee87b1fed03ea2e3d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日2000前21有限.py",
+      "fresh_sha256": "6afd0ddac6f488f21191658cd4632e2e535d5e99f4908318d08d6c595a9c0bd1"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日日末240有限.py",
+      "fresh_sha256": "a7e807d488ae76f0c5c5d27e470a5047aca260310299cb9228ad8bbdf59d5cd2"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月8日日末54有限.py",
+      "fresh_sha256": "87a8805e4e58a98a0b94e1037c920afa2e98bc3d69d6086b9520567e069fe514"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月9日H966240有限.py",
+      "fresh_sha256": "4ca5a5cd55d3595d9929fc03b1899d4d74c1919c2ccaa8d0ddb3f69464a1485b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月9日H967240有限.py",
+      "fresh_sha256": "43d0e47ebfdcbdc95f96244b5901eed47a37141b9309802e46de34ac55ab885a"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月9日H968240有限.py",
+      "fresh_sha256": "a134063b220ed25a50681c94f03802b0f1ec9813810de025184856ad4d668baa"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月9日H969240有限.py",
+      "fresh_sha256": "50d263345754a4ccb512a3c289008ddc32c5c03fc44ae9532618b40b3bf1eb88"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月9日H970240有限.py",
+      "fresh_sha256": "f30d6228a2e2e287f33654967aaf1d9062d5998a1f5bbd96f1aee46b06378ff4"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月9日H971240有限.py",
+      "fresh_sha256": "11367c7eda00e0ef25170a61eb4e3bbfb8320bdd0ca716e901a37646490d17ee"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月9日H972227有限.py",
+      "fresh_sha256": "5777f50e39f3cd20080da18ed00e7767eedc5dd02f3a1936b9f96ff87a773154"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月9日续240有限.py",
+      "fresh_sha256": "43e420797ab84430ab2d50dc0e113ad4c0e4013e6ecb1b726314865580fd0160"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月9日首240有限.py",
+      "fresh_sha256": "a87d4fe1bfa3ec2277c645fcb240b932fe14d4ce2e51f2308b2ee2b8ee21e068"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_H833十一父.py",
+      "fresh_sha256": "bf76667ad690140eebbb79dc79cd858d68e4050501963daabda74a0db1059973"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_H834十八父.py",
+      "fresh_sha256": "764c351bef5c430a9448edb561aa196f0958e11e1813c792b15723b4853c2273"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_H835一父.py",
+      "fresh_sha256": "33dd21e70bb0990f88fae51e471cc050e09ef55aeb0ffb7694e4756df485c50d"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\适配8月26日.py",
+      "fresh_sha256": "412b6a61f9df09241b7855c6a18dfd0dd656c72eecc98d954f27d7f4d098283b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\适配前_8月25日\\准备接续阅读段.py",
+      "fresh_sha256": "18c3ae32bff66d1b41937b750e4152bcb7e61181c683e4f578422f112c35e1de"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\适配前_8月25日\\登记已实际阅读段.py",
+      "fresh_sha256": "bee6a818c4ab4242fa5870b07cc92f05c03a129a4f486372a8918372f073df1c"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\适配前_8月25日\\登记接续.py",
+      "fresh_sha256": "55ad2a058c0cd4b289761ec29170fee175c34106d061a865318d848ba297241e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\适配前_8月25日收盘15父\\准备接续阅读段.py",
+      "fresh_sha256": "0db5840476e57128f1919cf30c0f664c12da81abf7e73e8abc6f504c251351da"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\适配前_8月25日收盘15父\\登记已实际阅读段.py",
+      "fresh_sha256": "06ba4d7853d5da651ea2d0cd60a0c13e57e9dc67389f47b0b03e7354d59f673b"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\适配前_8月26日\\准备接续阅读段.py",
+      "fresh_sha256": "297b84e9fbc55f486d6264b99e5f218f75515597ec7e23c895573d1dcc94643f"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\适配前_8月26日\\登记已实际阅读段.py",
+      "fresh_sha256": "280774e2c2103cb666745d88e41ebad5fe15c8e5d678ae838a51dcdba07ba021"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\适配前_8月26日\\登记接续.py",
+      "fresh_sha256": "8ee10e8e1a6d6cf1fa0eea34b1c0e7edb5603fc6f4c5b1a1dd5ac8e84ffb7aca"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\适配前_8月26日\\追加理解并登记.py",
+      "fresh_sha256": "1932923758aefd35ead6034100cca52c6cfadd4df73de382ee248af22e9f6029"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\适配收盘15父.py",
+      "fresh_sha256": "3a610626a16d06079cad23637cea552c96acf68b9cf23b383f9fde138ed15294"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\银之杰13时30至14时00_迟到原价核验与追加.py",
+      "fresh_sha256": "87b42c28b5c71db152e8d77784a22a67500db4870ca5cb1c52cca2610292fcf9"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\银之杰14时至14时30_迟到比较闭合.py",
+      "fresh_sha256": "6b2858261c68733f1fc1b5664693ff5e0e7bf5aa4e5dd1b63fa17a11e40191a8"
+    }
+  ],
+  "last_used_H977_helpers": [
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H977_分段图像核查.py",
+      "fresh_sha256": "71ee87ca0b5d1904a438fb127a6f23ed1ecccc0421e882826ffcdfa8de2eac60"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\H977_安全分段显示.py",
+      "fresh_sha256": "b97a69efc0af43a9f8484d55cb612af677edda08709a067e64fe2921025b704e"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\准备接续阅读段_9月10日H977240有限支持.py",
+      "fresh_sha256": "4390fc311a34d3108295f3bcf6fb741709d0174f6e6bdedf13aecd179a7a6993"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\接续阅读_9月10日H977240有限.py",
+      "fresh_sha256": "aeda7f0c93f3df034ca8143486cb91f05577d94d1541e9e5b574d3ec30baf9fc"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记已实际阅读段_9月10日H977240有限支持.py",
+      "fresh_sha256": "96d05f153bf3fdf25fa31aa54c25369cb4034b4af0fa24153432bc0076999a82"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\登记接续_9月10日H977240有限.py",
+      "fresh_sha256": "a5aa562f6e53a8660f40bfd9415b86a0e2d844daf968b404b6ea1b8bc33fc716"
+    },
+    {
+      "path": "E:\\Xuntian\\Research\\2026-10-21_主动学习\\接班_111913_连续承接\\追加理解并登记_9月10日H977240有限.py",
+      "fresh_sha256": "1fb0cd72681c2089fd22404836c41eee25ed7666873d7535e7305cd1a7c0a708"
+    }
+  ],
+  "helper_execution_while_paused": "DO_NOT_RUN_PREPARE_OR_REGISTER_OR_VIEW_MEDIA",
+  "future_resume": "当前H977 helper为有限范围白名单，不可直接把batch改H978重跑。明确恢复后在新工作副本适配精确下一范围，保留当前哈希和原状态。",
+  "source_path_roots": [
+    {
+      "original_prefix": "E:\\Xuntian",
+      "transfer_mapping": "UNASSIGNED_BY_ANALYST_PRESERVE_ORIGINAL_PATH_COLUMN"
+    },
+    {
+      "original_prefix": "D:\\17835\\Documents\\证券比赛",
+      "transfer_mapping": "UNASSIGNED_BY_ANALYST_PRESERVE_ORIGINAL_PATH_COLUMN"
+    },
+    {
+      "original_prefix": "C:\\Users\\17835\\OneDrive\\文档\\QQChatExporter\\exports",
+      "transfer_mapping": "UNASSIGNED_BY_ANALYST_PRESERVE_ORIGINAL_PATH_COLUMN"
+    }
+  ],
+  "cloud_path_adaptation": "Windows路径在Python、SQLite sources/messages、JSON与Markdown内均存在。迁移方先搬原字节并核SHA，再另存路径映射/适配副本；不得直接重写冻结原件或拿新路径哈希冒原哈希。",
+  "isolated_JJ_path": "E:\\Xuntian\\Research\\2026-10-19_夜间全市场剧本研究\\91_日本贸易与承接再选择\\JJ研究新副本_1.2.11\\jj-skill",
+  "deployed_Skill_modified": false,
+  "database_or_progress_modified": false,
+  "paid_models_or_new_inference_called": false,
+  "transport_credentials": "Not read, copied, printed or inventoried by this handoff. Root must use existing authorized connection."
+}

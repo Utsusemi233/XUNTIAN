@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-10-22T15:46:37.354717+08:00",
+  "status": "TEMPLATE_NOT_EXECUTED",
+  "role": "verifier",
+  "challenge": "verifier-migration-20261022-01a15f8b",
+  "originalThreadId": "01a15f8b-b0d9-7b70-a3b8-9844f42e2d53",
+  "commanderThreadId": "01a1548d-9822-7e01-8860-c56df3551eb1",
+  "researchThreadId": "01a15c73-f03f-7533-a046-1164fe65b28e",
+  "requiredActualReplyFields": [
+    "challenge",
+    "role",
+    "actualThreadId",
+    "actualHostId",
+    "actualCwd",
+    "gitRemoteUrl",
+    "gitBranch",
+    "gitCommit",
+    "readmeSha256",
+    "formalSourceHashes",
+    "accountId",
+    "journalEvents",
+    "journalTip",
+    "cash",
+    "positions",
+    "ordersByStatus",
+    "trades",
+    "fees",
+    "accountFilesBeforeAfterEqual",
+    "actionsActuallyPerformed"
+  ],
+  "mustBeDifferentThreadFromCommanderAndResearch": true,
+  "expected": {
+    "accountId": "paper_cny_10000000_v1",
+    "journalEvents": 13,
+    "journalTip": "8728ac3e30f55ff9d8c79b239053ac5370c328f7168c14f5b26d603159b75c88",
+    "cash": 10000000,
+    "positions": 0,
+    "ordersByStatus": {
+      "CANCELLED": 1
+    },
+    "activeOrders": 0,
+    "trades": 0,
+    "fees": 0
+  },
+  "allowedForIdentityChallenge": "read existing copied artifacts and return their hashes; no market/model/order/experiment",
+  "verifiedBy": "commander must inspect actual destination chat and destination files; echoing this template is insufficient",
+  "actualDestinationThreadId": null,
+  "actualRepositoryUrl": null,
+  "actualCommit": null,
+  "passed": false
+}

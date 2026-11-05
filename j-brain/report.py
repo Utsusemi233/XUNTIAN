@@ -66,7 +66,7 @@ def main():
           f'续补成功：'+('、'.join(resumed) or '暂无')+'。分段失败：'+failure_text+'。其余未完成：'+('、'.join(unfiltered_missing) or '无')+'。\n\n'
           f'用量：'+usage_text+gate.get('resume_note','')+'\n\n'
           f'缺口与口径：{vm}条语音、{im}条图片消息缺原件；已转写{vok}条语音、描述{len(pictures):,}张图片。概念成分为{concepts["snapshot_date"]}快照，历史使用有前视偏差；标注只输入当日及前一交易日状态，不输入次日行情。\n\n'
-          f'下一步：{next_step}每天20:20在本聊天接续，周五20:40并入现有周报。\n\n'
+          f'下一步：{next_step}现有20:20任务先做today标注，P1放行后去重接human-j；输入时间缺证据或未在出题前固定则弃答，不回填历史时间。周五20:40并入原周报。\n\n'
           '文件：data/quality_gate.json、data/label_parts/、labels/、teach/教学段.jsonl；市场状态取../tournament/env_features.parquet。\n')
     (HERE/'reports/数据与标注.md').write_text(text,'utf8')
     baseline={}
@@ -119,7 +119,7 @@ def main():
         old=old[3:]
     update=[f'{today}｜已归档{coverage["rows"]:,}条，状态{len(states):,}日，标注{len(labels)}/{len(expected)}日（动作{actions:,}、预判{predictions:,}）；质量关{passed}：动作{action_rate:.1f}%、预判{prediction_rate:.1f}%，错归属{gate.get("wrong_speaker","待查")}。把握：高。',
             '明天：'+next_step,
-            f'卡在哪：'+(gate.get('blocked_reason','')+'；' if missing_days else '')+f'{vm}条语音、{im}条图片消息缺原件。每日20:20接续，周五20:40并入周报。']
+            f'卡在哪：'+(gate.get('blocked_reason','')+'；' if missing_days else '')+f'{vm}条语音、{im}条图片消息缺原件。20:20当日标注后按P1放行条件接human-j，周五20:40周报。']
     note.write_text('\n'.join(update+old)+'\n','utf8')
     if not missing_days:
         gate.pop('blocked_reason',None)

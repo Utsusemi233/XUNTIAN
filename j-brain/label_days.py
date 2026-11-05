@@ -5,9 +5,12 @@ import csv
 from copy import deepcopy
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed, CancelledError
-from datetime import timedelta
+from datetime import datetime, timedelta
+import importlib.util
 import json
 import re
+import subprocess
+import sys
 from bisect import bisect_left
 
 from data_pipeline import HERE, WORK, UID, TZ, jsonl, local_day, stamp, write, trading_calendar, closed_days
@@ -107,6 +110,42 @@ def states_by_date():
     return {r['date']:r for r in json.loads(frame.to_json(orient='records',force_ascii=False))}
 
 
+def input_cutoff(content, allowed):
+    times=[stamp(r['time']) for r in allowed.values()]
+    header=json.loads(content.splitlines()[0])
+    for key in ('state','state_prev'):
+        state=header.get(key)
+        if state:
+            if not state.get('source_observed_at'):
+                return None
+            try:
+                times.append(stamp(state['source_observed_at']))
+            except (TypeError,ValueError):
+                return None
+    # Peer context is strictly earlier than the J message that introduces it.
+    return max(times).astimezone(TZ).isoformat() if times else None
+
+
+def input_provenance(clocks):
+    # A reused paid segment without a clock remains unproven; never backfill it.
+    return {key:max(stamp(c[key]) for c in clocks).astimezone(TZ).isoformat()
+            if clocks and all(c.get(key) for c in clocks) else None
+            for key in ('input_cutoff','input_snapshot_at')}
+
+
+def forward_today(day):
+    if day!=datetime.now(TZ).date().isoformat():
+        return
+    spec=importlib.util.spec_from_file_location('jbrain_p1_phase',WORK/'tournament/p1_phase.py')
+    phase=importlib.util.module_from_spec(spec);spec.loader.exec_module(phase)
+    if not phase.released(day):
+        print(json.dumps(dict(date=day,status='p1_not_released')),flush=True)
+        return
+    # The existing consumer checks question clocks and deduplicates its writes.
+    subprocess.run([sys.executable,'-X','utf8',str(WORK/'tournament/p1_human.py'),
+                    'forward','--day',day],check=True)
+
+
 def code_lookup():
     mapping=defaultdict(set)
     with (WORK/'handoff/claude/j_mentioned_codes.csv').open(encoding='utf-8-sig',newline='') as f:
@@ -181,12 +220,13 @@ def label(day, rows=None, states=None, force=False, model_id=MODEL, stop_after_p
         for subset in (refs[:middle],refs[middle:]):
             divide(*build_input(day,rows,states,selected_refs=set(subset)))
     divide(content,allowed)
+    snapshot_at=datetime.now(TZ).isoformat()
     partial_path=HERE/'data/label_parts'/f'{day}.json'
     partial=json.loads(partial_path.read_text('utf8')) if partial_path.exists() and not force else dict(parts=[],failures=[])
     if any(f.get('model')==model_id and f.get('finish_reason')=='content_filter' for f in partial.get('failures',[])):
         raise RuntimeError('该日已有接口内容过滤，保留成功分段，不自动重试')
     merged = {k:[] for k in ('阶段判断','动作','可检验预判','教学','自述战绩与认错')}
-    usages, attribution_issues = [], []
+    usages, attribution_issues, clocks = [], [], []
     for index,(content,allowed) in enumerate(parts,1):
         refs=[r['gid']+':'+r['id'] for r in allowed.values()]
         saved=next((p for p in partial['parts'] if p['model']==model_id and p['source_ids']==refs),None)
@@ -194,6 +234,7 @@ def label(day, rows=None, states=None, force=False, model_id=MODEL, stop_after_p
             value,usage=saved['value'],saved['usage']
             print(json.dumps(dict(date=day,part=index,parts=len(parts),status='reused')),flush=True)
         else:
+            part_cutoff=input_cutoff(content,allowed)
             print(json.dumps(dict(date=day,part=index,parts=len(parts),status='calling',input_chars=len(content))),flush=True)
             try:
                 value, usage = call(PROMPT+'\n\n'+FORMAT+'\n只输出一个紧凑JSON对象，不加解释或代码围栏。', content, model_id=model_id)
@@ -201,9 +242,12 @@ def label(day, rows=None, states=None, force=False, model_id=MODEL, stop_after_p
                 partial['failures'].append(dict(model=model_id,part=index,source_ids=refs,**e.details))
                 write(partial_path,partial)
                 raise
-            partial['parts'].append(dict(model=model_id,source_ids=refs,value=value,usage=usage))
+            partial['parts'].append(dict(model=model_id,source_ids=refs,value=value,usage=usage,
+                                        input_cutoff=part_cutoff,input_snapshot_at=snapshot_at))
             write(partial_path,partial)
+            saved=partial['parts'][-1]
         usages.append(usage)
+        clocks.append({key:saved.get(key) for key in ('input_cutoff','input_snapshot_at')})
         value=deepcopy(value)
         for key in merged:
             items=value.get(key,[])
@@ -228,11 +272,12 @@ def label(day, rows=None, states=None, force=False, model_id=MODEL, stop_after_p
     voice_done={(r['gid'],r['id']) for r in jsonl(HERE/'data/voice_asr.jsonl') if r.get('status')=='completed'}
     image_done={(r['gid'],r['id'],r.get('path')) for r in jsonl(HERE/'data/image_captions.jsonl') if r.get('status')=='completed'}
     media=[r for r in jsonl(HERE/'data/j_media.jsonl') if local_day(r)==day and r['type'] in ('audio','image')]
-    merged.update(date=day, model=model_id, usage=usages, source_j_messages=len([r for r in rows if local_day(r)==day and r['sender_uid']==UID]),
+    merged.update(date=day, model=model_id, usage=usages, **input_provenance(clocks), source_j_messages=len([r for r in rows if local_day(r)==day and r['sender_uid']==UID]),
                   attribution_issues=attribution_issues, next_day_market_in_input=False,
                   media_complete=all((r['gid'],r['id']) in voice_done if r['type']=='audio' else (r['gid'],r['id'],r.get('path')) in image_done for r in media))
     write(output, merged)
     print(json.dumps(dict(date=day,actions=len(merged['动作']),predictions=len(merged['可检验预判']),source_id_issues=len(attribution_issues)),ensure_ascii=False),flush=True)
+    forward_today(day)
 
 
 def teaching(rows):
@@ -265,7 +310,7 @@ def teaching(rows):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('command', choices=['quality','batch','teach'])
+    parser.add_argument('command', choices=['quality','batch','today','teach'])
     parser.add_argument('--redo',action='store_true')
     parser.add_argument('--model',default=MODEL,choices=ALLOWED_MODELS)
     parser.add_argument('--workers',type=int,default=2)
@@ -286,6 +331,16 @@ def main():
         calendar=set(closed_days(trading_calendar()))
         days=sorted({local_day(r) for r in rows if r['sender_uid']==UID and local_day(r) in calendar})
         days=[day for day in days if not (HERE/'labels'/f'{day}.json').exists()]
+        if args.command=='today':
+            today=datetime.now(TZ).date().isoformat()
+            if (HERE/'labels'/f'{today}.json').exists():
+                forward_today(today)
+                print(json.dumps(dict(date=today,status='existing_today_label')),flush=True)
+                return
+            days=[day for day in days if day==today]
+            if not days:
+                print(json.dumps(dict(date=today,status='no_closed_today_j_messages')),flush=True)
+                return
         gate_result=json.loads(gate.read_text('utf8'))
         chosen=gate_result.get('batch_model',PRO_MODEL)
         if chosen not in ALLOWED_MODELS:

@@ -46,12 +46,14 @@ def main():
         usage_text+=f'另有{len(parts)+len(errors)-len(reported)}次未返回用量，不能按零计。'
     filtered=sorted({day for day,f in errors if f.get('finish_reason')=='content_filter'})
     failure_text='、'.join(f'{day}第{f["part"]}段（{f.get("finish_reason") or f["reason"]}）' for day,f in sorted(errors,key=lambda x:(x[0],x[1]['part']))) or '无'
+    if errors and all(f.get('finish_reason')=='content_filter' for _,f in errors):
+        failure_text='、'.join(f'{day}（第{f["part"]}段）' for day,f in sorted(errors,key=lambda x:(x[0],x[1]['part'])))+'；均为接口内容过滤'
     passed='通过' if gate.get('passed') else '未通过'
     missing_days=sorted(expected-set(labels))
     unfiltered_missing=sorted(set(missing_days)-set(filtered))
     needs_balance='402' in gate.get('blocked_reason','')
     if filtered and not needs_balance:
-        gate['blocked_reason']=f'{len(filtered)}日出现接口内容过滤，已停止这些日期并保留成功分段；其余{len(unfiltered_missing)}日待补'
+        gate['blocked_reason']=f'{len(filtered)}日出现接口内容过滤，已停止并保留成功分段'+(f'；其余{len(unfiltered_missing)}日待补' if unfiltered_missing else '；其余原缺失日期已完成')
     next_step=(f'余额恢复后只补剩余{len(missing_days)}日标注，随后归纳方法库与案例库。' if missing_days and needs_balance else
                f'{len(filtered)}日过滤段留待处理，不自动重试；基于已完成标注继续归纳方法库和案例库。' if missing_days and filtered and not unfiltered_missing else
                f'顺序续补其余{len(unfiltered_missing)}日；{len(filtered)}日过滤段已记入全局接续，不自动重试。' if missing_days and filtered else

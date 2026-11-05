@@ -9,7 +9,16 @@ import urllib.error
 class InsufficientBalanceError(RuntimeError):
     pass
 
+
+class ModelOutputError(RuntimeError):
+    def __init__(self, reason, usage, finish, output_chars, reasoning_chars):
+        self.details = dict(reason=reason, usage=usage, finish_reason=finish,
+                            output_chars=output_chars, reasoning_chars=reasoning_chars)
+        super().__init__(json.dumps(self.details, ensure_ascii=False))
+
 MODEL = 'mimo-v2.6-flash'
+PRO_MODEL = 'mimo-v2.6-pro'
+ALLOWED_MODELS = (MODEL, PRO_MODEL)
 ENDPOINT = 'https://api.xiaomimimo.com/v1/chat/completions'
 
 
@@ -23,12 +32,14 @@ def credential():
 
 
 def call(system, content, max_tokens=14000, model_id=MODEL):
+    if model_id not in ALLOWED_MODELS:
+        raise ValueError('Owner 仅允许 MiMo Pro 和 Flash，已在发送前停止。')
     body = dict(model=model_id, messages=[dict(role='system', content=system), dict(role='user', content=content)],
-                thinking={'type':'disabled'}, temperature=0, max_tokens=max_tokens)
+                thinking={'type':'disabled'}, temperature=0, max_completion_tokens=max_tokens)
     if model_id.startswith('mimo-v2.6-pro'):
         body['thinking']={'type':'enabled'}
         body.pop('temperature')
-        body['max_tokens']=max(max_tokens,48000)
+        body['max_completion_tokens']=max(max_tokens,48000)
     body['stream']=True
     body['response_format']={'type':'json_object'}
     req = urllib.request.Request(ENDPOINT, data=json.dumps(body, ensure_ascii=False).encode('utf8'),
@@ -46,11 +57,12 @@ def call(system, content, max_tokens=14000, model_id=MODEL):
             except json.JSONDecodeError as e:
                 raise RuntimeError('provider_json_invalid') from e
             choice=response['choices'][0]
-            text=choice['message']['content'].strip()
+            text=(choice['message'].get('content') or '').strip()
+            reasoning_chars=len(choice['message'].get('reasoning_content') or '')
             usage=response.get('usage',{})
             finish=choice.get('finish_reason')
         else:
-            chunks=[];usage={};finish=None;done=False
+            chunks=[];usage={};finish=None;done=False;reasoning_chars=0
             for line in f:
                 line=line.decode('utf8').strip()
                 if not line.startswith('data:'):
@@ -65,6 +77,7 @@ def call(system, content, max_tokens=14000, model_id=MODEL):
                 if packet.get('usage'):
                     usage=packet['usage']
                 for choice in packet.get('choices',[]):
+                    reasoning_chars+=len(choice.get('delta',{}).get('reasoning_content') or '')
                     content=choice.get('delta',{}).get('content')
                     if content:
                         chunks.append(content)
@@ -74,17 +87,21 @@ def call(system, content, max_tokens=14000, model_id=MODEL):
                 raise RuntimeError('provider_stream_incomplete')
             text=''.join(chunks).strip()
     text = re.sub(r'^```(?:json)?\s*|\s*```$', '', text, flags=re.I)
+    def invalid(reason):
+        return ModelOutputError(reason, usage, finish, len(text), reasoning_chars)
+    if finish == 'content_filter':
+        raise invalid('provider_content_filter')
     if finish == 'length':
-        raise RuntimeError('model_output_truncated')
+        raise invalid('model_output_truncated')
     try:
         parsed=json.loads(text,strict=False)
     except json.JSONDecodeError:
         # Accept only a complete JSON object surrounded by a model's prose/fence.
         start,end=text.find('{'),text.rfind('}')
         if start<0 or end<start:
-            raise RuntimeError('model_json_invalid') from None
+            raise invalid('model_json_invalid') from None
         try:
             parsed=json.loads(text[start:end+1],strict=False)
-        except json.JSONDecodeError as e:
-            raise RuntimeError('model_json_invalid') from e
+        except json.JSONDecodeError:
+            raise invalid('model_json_invalid') from None
     return parsed,usage

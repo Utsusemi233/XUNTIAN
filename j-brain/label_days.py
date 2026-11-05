@@ -2,6 +2,7 @@
 from __future__ import annotations
 import argparse
 import csv
+from copy import deepcopy
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed, CancelledError
 from datetime import timedelta
@@ -10,7 +11,7 @@ import re
 from bisect import bisect_left
 
 from data_pipeline import HERE, WORK, UID, TZ, jsonl, local_day, stamp, write, trading_calendar, closed_days
-from model_io import MODEL, call, InsufficientBalanceError
+from model_io import MODEL, PRO_MODEL, ALLOWED_MODELS, call, InsufficientBalanceError, ModelOutputError
 
 PROMPT = '''你是研究助理。下面是 A 股短线交易者 J 在某个交易日的全部群聊发言（“前:”后是他人发言，仅帮助理解代词），以及当天收盘的市场状态。请只根据 J 本人的话，输出 JSON：
 1. 阶段判断：J 对市场阶段、节点、情绪的判断（时间、原话、你归纳的阶段：出手节点/观望/高潮该卖/退潮管住手/冰点等反转/不清）。
@@ -37,13 +38,15 @@ def corpus():
     return list(jsonl(HERE/'data/chat_all.jsonl'))
 
 
-def build_input(day, rows, states, part=None):
+def build_input(day, rows, states, part=None, selected_refs=None):
     selected = [r for r in rows if local_day(r)==day and r['sender_uid']==UID
                 and not r.get('system') and not r.get('recalled') and not r.get('forwarded')]
     if part == 'am':
         selected = [r for r in selected if stamp(r['time']).astimezone(TZ).hour<12]
     if part == 'pm':
         selected = [r for r in selected if stamp(r['time']).astimezone(TZ).hour>=12]
+    if selected_refs is not None:
+        selected = [r for r in selected if r['gid']+':'+r['id'] in selected_refs]
     voices = {(r['gid'],r['id']):r.get('text','') for r in jsonl(HERE/'data/voice_asr.jsonl') if r.get('status')=='completed'}
     images = defaultdict(list)
     for r in jsonl(HERE/'data/image_captions.jsonl'):
@@ -100,7 +103,7 @@ def build_input(day, rows, states, part=None):
 
 def states_by_date():
     import pandas as pd
-    frame = pd.read_parquet(HERE/'data/state_daily.parquet')
+    frame = pd.read_parquet(WORK/'tournament/env_features.parquet')
     return {r['date']:r for r in json.loads(frame.to_json(orient='records',force_ascii=False))}
 
 
@@ -160,7 +163,7 @@ def normalize_values(value,rows):
     return value
 
 
-def label(day, rows=None, states=None, force=False, model_id=MODEL):
+def label(day, rows=None, states=None, force=False, model_id=MODEL, stop_after_parts=None):
     output = HERE/'labels'/f'{day}.json'
     if output.exists() and not force:
         print(json.dumps(dict(date=day,status='existing')),flush=True)
@@ -168,18 +171,44 @@ def label(day, rows=None, states=None, force=False, model_id=MODEL):
     rows = corpus() if rows is None else rows
     states = states_by_date() if states is None else states
     content, allowed = build_input(day, rows, states)
-    parts = [None] if len(content)<100000 else ['am','pm']
+    parts=[]
+    def divide(content, allowed):
+        if len(content)<=24000 or len(allowed)<=1:
+            parts.append((content,allowed))
+            return
+        refs=[r['gid']+':'+r['id'] for r in allowed.values()]
+        middle=len(refs)//2
+        for subset in (refs[:middle],refs[middle:]):
+            divide(*build_input(day,rows,states,selected_refs=set(subset)))
+    divide(content,allowed)
+    partial_path=HERE/'data/label_parts'/f'{day}.json'
+    partial=json.loads(partial_path.read_text('utf8')) if partial_path.exists() and not force else dict(parts=[],failures=[])
+    if any(f.get('model')==model_id and f.get('finish_reason')=='content_filter' for f in partial.get('failures',[])):
+        raise RuntimeError('该日已有接口内容过滤，保留成功分段，不自动重试')
     merged = {k:[] for k in ('阶段判断','动作','可检验预判','教学','自述战绩与认错')}
     usages, attribution_issues = [], []
-    for part in parts:
-        content, allowed = build_input(day, rows, states, part)
-        print(json.dumps(dict(date=day,part=part or 'all',status='calling',input_chars=len(content))),flush=True)
-        value, usage = call(PROMPT+'\n\n'+FORMAT, content, model_id=model_id)
+    for index,(content,allowed) in enumerate(parts,1):
+        refs=[r['gid']+':'+r['id'] for r in allowed.values()]
+        saved=next((p for p in partial['parts'] if p['model']==model_id and p['source_ids']==refs),None)
+        if saved:
+            value,usage=saved['value'],saved['usage']
+            print(json.dumps(dict(date=day,part=index,parts=len(parts),status='reused')),flush=True)
+        else:
+            print(json.dumps(dict(date=day,part=index,parts=len(parts),status='calling',input_chars=len(content))),flush=True)
+            try:
+                value, usage = call(PROMPT+'\n\n'+FORMAT+'\n只输出一个紧凑JSON对象，不加解释或代码围栏。', content, model_id=model_id)
+            except ModelOutputError as e:
+                partial['failures'].append(dict(model=model_id,part=index,source_ids=refs,**e.details))
+                write(partial_path,partial)
+                raise
+            partial['parts'].append(dict(model=model_id,source_ids=refs,value=value,usage=usage))
+            write(partial_path,partial)
         usages.append(usage)
+        value=deepcopy(value)
         for key in merged:
             items=value.get(key,[])
-            if key=='教学' and len(parts)==2:
-                items=items[:8 if part=='am' else 7]
+            if key=='教学' and len(parts)>1:
+                items=items[:max(1,(15+len(parts)-1)//len(parts))]
             for item in items:
                 ids = [str(s).removeprefix('J:') for s in item.get('source_ids',[])]
                 if not ids or any(s not in allowed for s in ids):
@@ -190,7 +219,9 @@ def label(day, rows=None, states=None, force=False, model_id=MODEL):
                 if native:
                     item['quote']=' / '.join(dict.fromkeys(native))
                 merged[key].append(item)
-        print(json.dumps(dict(date=day,part=part or 'all',status='received')),flush=True)
+        print(json.dumps(dict(date=day,part=index,parts=len(parts),status='received')),flush=True)
+        if stop_after_parts and index>=stop_after_parts and index<len(parts):
+            return
     # Selecting the day's most useful teaching passages is the model's task; cap each daily output.
     merged['教学'] = merged['教学'][:15]
     normalize_values(merged,rows)
@@ -236,7 +267,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('command', choices=['quality','batch','teach'])
     parser.add_argument('--redo',action='store_true')
-    parser.add_argument('--model',default=MODEL,choices=[MODEL,'mimo-v2.6-pro','mimo-v2.6-pro-ultraspeed'])
+    parser.add_argument('--model',default=MODEL,choices=ALLOWED_MODELS)
     parser.add_argument('--workers',type=int,default=2)
     args = parser.parse_args()
     rows=corpus()
@@ -256,7 +287,16 @@ def main():
         days=sorted({local_day(r) for r in rows if r['sender_uid']==UID and local_day(r) in calendar})
         days=[day for day in days if not (HERE/'labels'/f'{day}.json').exists()]
         gate_result=json.loads(gate.read_text('utf8'))
-        chosen=gate_result.get('batch_model',gate_result['model'])
+        chosen=gate_result.get('batch_model',PRO_MODEL)
+        if chosen not in ALLOWED_MODELS:
+            raise ValueError('批次模型不在 Owner 允许的 Pro / Flash 范围内')
+        stopped={p.stem for p in (HERE/'data/label_parts').glob('*.json')
+                 if any(f.get('model')==chosen and f.get('finish_reason')=='content_filter'
+                        for f in json.loads(p.read_text('utf8')).get('failures',[]))}
+        if stopped:
+            print(json.dumps(dict(status='stopped_content_filter',dates=sorted(stopped))),flush=True)
+        pending_filtered=sorted(set(days)&stopped)
+        days=[day for day in days if day not in stopped]
         if gate_result.get('blocked_reason') and days:
             # One actual pending day checks a restored balance, without a fan-out of failed calls.
             label(days[0],rows,states,False,chosen)
@@ -280,11 +320,13 @@ def main():
                             pending.cancel()
         if balance_failed:
             gate_result['blocked_reason']='MiMo返回HTTP 402，账户余额不足；只补未完成日期'
+        elif pending_filtered:
+            gate_result['blocked_reason']=f'{len(pending_filtered)}日已有接口内容过滤，不自动重试；成功分段已保留'
         else:
             gate_result.pop('blocked_reason',None)
         write(gate,gate_result)
-        if failures:
-            raise RuntimeError('以下日期标注失败，保留已完成结果：'+','.join(failures))
+        if failures or pending_filtered:
+            raise RuntimeError('以下日期尚未完成，保留成功结果：'+','.join(sorted(set(failures+pending_filtered))))
 
 
 if __name__=='__main__':

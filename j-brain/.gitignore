@@ -1,0 +1,7 @@
+/data/
+/labels/
+/teach/
+/cases/
+/reports/旧标注差异.md
+__pycache__/
+*.pyc

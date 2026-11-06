@@ -7,9 +7,13 @@ from datetime import datetime, timedelta
 import json
 from pathlib import Path
 import re
+import sys
 
 from data_pipeline import HERE, UID, TZ, jsonl, local_day, stamp, trading_calendar, write
 from model_io import call, MODEL
+
+sys.path.insert(0,str(HERE.parent))
+from trader.teaching_context import read_teaching_context
 
 OUT=HERE/'data/learning'
 BOOK=HERE.parent/'trader/带教/J解读本.md'
@@ -125,7 +129,7 @@ def learn(day):
     if path.exists():
         print(json.dumps(dict(day=day,status='existing_paid_interpretation_for_review')),flush=True);return
     source=prepare(day)
-    book=BOOK.read_text('utf-8-sig')
+    book=read_teaching_context(BOOK,datetime.now(TZ),decision_day=day)['body']
     lines=[f'来源日：{day}，北京时间。每行：ref|时刻|speaker|原文；媒体描述另列。']
     for r in source['items']:
         flags=(' 转发' if r['forwarded'] else '')+(' 撤回' if r['recalled'] else '')
@@ -135,7 +139,7 @@ def learn(day):
     lines += ['既有标注（供复用核对）：'+json.dumps(source['annotations'],ensure_ascii=False,separators=(',',':')),
               '媒体缺口：'+json.dumps([{'kind':r['kind'],'published_at':r['published_at']} for r in source['missing_media']],ensure_ascii=False)]
     print(json.dumps(dict(day=day,status='interpreting_with_flash',j=source['j_input_messages'],peers=source['discussion_input_messages'])),flush=True)
-    result,usage=call(PROMPT+'\n当前J解读本：\n'+book,'\n'.join(lines),max_tokens=20000,model_id=MODEL)
+    result,usage=call(PROMPT+'\n当前J带教摘录：\n'+book,'\n'.join(lines),max_tokens=20000,model_id=MODEL)
     write(path,dict(day=day,model=MODEL,generated_at=datetime.now(TZ).isoformat(),usage=usage,result=result))
     print(json.dumps(dict(day=day,status='ready_for_source_review',counts={k:len(v) for k,v in result.items() if isinstance(v,list)},usage=usage),ensure_ascii=False),flush=True)
 

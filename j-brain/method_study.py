@@ -9,10 +9,14 @@ import os
 from pathlib import Path
 import re
 import subprocess
+import sys
 import time
 from urllib.request import Request, build_opener, ProxyHandler
 
 from data_pipeline import HERE, UID, UIN, DB, TZ, jsonl, stamp, write
+
+sys.path.insert(0,str(HERE.parent))
+from trader.teaching_context import read_teaching_context
 
 OUT = HERE / 'data/methods'
 KEYWORDS = re.compile(r'焚诀|焚决|模式|教你们|记住|主题思想|预案')
@@ -270,7 +274,8 @@ def draft(month, bounded=False, retry_schema=False):
     print(json.dumps(dict(month=month, status='calling_ordinary_pro', started_at=started, rows=len(inputs))), flush=True)
     try:
         owner_path = HERE.parent / 'trader/带教/J解读本.md'
-        owner = owner_path.read_text('utf-8-sig') if owner_path.exists() else 'Owner解读本尚未建立；所有黑话只列原句和待确认问题，不自行定义。'
+        source_day=max(r['published_at'][:10] for r in inputs)
+        owner = read_teaching_context(owner_path,datetime.now(TZ),decision_day=source_day)['body'] if owner_path.exists() else 'Owner解读本尚未建立；所有黑话只列原句和待确认问题，不自行定义。'
         content = '北京时间。每行格式为 ref|published_at|speaker|text，text中的换行用\\n表示。\n' + '\n'.join(
             '|'.join((r['ref'], r['published_at'], r['speaker'], r['text'].replace('\n', '\\n'))) for r in inputs)
         limit = '\n交付长度硬约束：只挑最有代表性的最多8张卡，每卡不超过500中文字；最多6个同学问答，每案不超过200字；黑话最多12项，只列term和refs，不定义含义；deferred最多6项。所有数组有限，合计JSON不超过18000字。不复写输入，不逐条列举无关发言，不重复卡片。' if bounded else ''

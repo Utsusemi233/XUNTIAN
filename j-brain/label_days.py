@@ -16,6 +16,9 @@ from bisect import bisect_left
 from data_pipeline import HERE, WORK, UID, TZ, jsonl, local_day, stamp, write, trading_calendar, closed_days
 from model_io import MODEL, PRO_MODEL, ALLOWED_MODELS, call, InsufficientBalanceError, ModelOutputError
 
+sys.path.insert(0,str(WORK))
+from trader.teaching_context import read_teaching_context
+
 PROMPT = '''你是研究助理。下面是 A 股短线交易者 J 在某个交易日的全部群聊发言（“前:”后是他人发言，仅帮助理解代词），以及当天收盘的市场状态。请只根据 J 本人的话，输出 JSON：
 1. 阶段判断：J 对市场阶段、节点、情绪的判断（时间、原话、你归纳的阶段：出手节点/观望/高潮该卖/退潮管住手/冰点等反转/不清）。
 2. 动作：J 本人已买(buy)、已卖(sell)、计划买(plan)、叫群友买(call)。每条写时间、标的（名称和代码，查不到填 null）、买法（五日线/十日线低吸、深水、地板、埋伏同梯队、隔夜、竞价、打板、新高、一字套利、30cm 加强、其他）、原话、确定性（明确/推断，推断要写理由）。“昨天买的”要换算成实际日期。
@@ -241,7 +244,7 @@ def label(day, rows=None, states=None, force=False, model_id=MODEL, stop_after_p
                 if day==datetime.now(TZ).date().isoformat():
                     book=WORK/'trader/带教/J解读本.md'
                     teaching='\nOwner带教解释优先；它只解释语义，不是J当日消息，不得变成新预判、成交或提前的消息时间。空本不算已接受带教。\n'
-                    teaching+=book.read_text('utf-8-sig') if book.exists() else '当前尚无Owner解读本，不自行发明黑话释义。'
+                    teaching+=read_teaching_context(book,datetime.now(TZ),decision_day=day)['body'] if book.exists() else '当前尚无Owner解读本，不自行发明黑话释义。'
                 value, usage = call(PROMPT+'\n\n'+FORMAT+teaching+'\n只输出一个紧凑JSON对象，不加解释或代码围栏。', content, model_id=model_id)
             except ModelOutputError as e:
                 partial['failures'].append(dict(model=model_id,part=index,source_ids=refs,**e.details))

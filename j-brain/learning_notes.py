@@ -12,7 +12,7 @@ def daily_path(book, day):
 
 
 def namespace_archive(body):
-    return re.sub(r'\b([JM])(\d+)\b',lambda m:f'旧档局部号{m[2]}({m[1]})',body,flags=re.ASCII)
+    return re.sub(r'\b([JM])(\d+)\b(?!:\d{2})',lambda m:f'旧档局部号{m[2]}({m[1]})',body,flags=re.ASCII)
 
 
 def teaching_for_history(body, day):
@@ -115,7 +115,7 @@ def render(day, doc, source, title=None):
     questions=result.get('teaching_questions',result.get('unresolved',[]))
     count=0
     for item in questions:
-        text=str(item.get('question') or item.get('note') or item.get('item') or item) if isinstance(item,dict) else str(item)
+        text=str(item.get('question') or item.get('issue') or item.get('note') or item.get('item') or item) if isinstance(item,dict) else str(item)
         if len(text.strip())<6:continue
         if count==5:break
         lines.append('- '+text)
@@ -163,7 +163,7 @@ def reasoning_chain(item, lookup):
     """Later explanations are review evidence, not the original forecast's reason."""
     chain=item.get('reasoning_chain') or '原话未给理由。'
     support=[lookup[r] for r in item.get('source_refs',[]) if r in lookup]
-    cited=set(item.get('reasoning_source_refs',[]))|set(re.findall(r'\b[JM]\d+\b',chain,flags=re.ASCII))
+    cited=set(item.get('reasoning_source_refs',[]))|set(re.findall(r'\b[JM]\d+\b(?!:\d{2})',chain,flags=re.ASCII))
     cutoff=max((stamp(r['published_at']) for r in support),default=None)
     if cited and (cutoff is None or any(r not in lookup or stamp(lookup[r]['published_at'])>cutoff for r in cited)):
         return '原话未给理由（模型混入后来的解释或未定位引用，留作复盘，不倒作发言时已明说）。'

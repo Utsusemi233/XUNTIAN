@@ -56,6 +56,7 @@ def run(*,audio_gaps=False,groups=None):
             gid=r['gid'];at=stamp(r['time'])
             latest[gid]=max(latest.get(gid,at),at)
         windows=incremental_windows(latest,state,groups,now)
+    failures=[]
     for gid,(start,end) in sorted(windows.items()):
         current=state.get(gid,{})
         if audio_gaps and current.get('status')=='completed' and current.get('audio_gaps') and current.get('start')==start.isoformat() and current.get('end')==end.isoformat():
@@ -72,7 +73,12 @@ def run(*,audio_gaps=False,groups=None):
             try:
                 created=call('/api/messages/export',body)
             except Exception as e:
-                print(json.dumps(dict(gid=gid,status='start_failed',error_type=type(e).__name__)),flush=True)
+                failure=dict(status='start_failed',error_type=type(e).__name__,
+                    http_status=getattr(e,'code',None),attempted_at=datetime.now(timezone.utc).isoformat())
+                current['latest_attempt']=failure
+                state[gid]=current;write(path,state)
+                failures.append(gid)
+                print(json.dumps(dict(gid=gid,**failure)),flush=True)
                 continue
             current=dict(task_id=created['taskId'],status='running',start=start.isoformat(),end=end.isoformat(),audio_gaps=audio_gaps)
             state[gid]=current;write(path,state)
@@ -91,6 +97,8 @@ def run(*,audio_gaps=False,groups=None):
                 return
             time.sleep(3)
     ingest()
+    if failures:
+        raise RuntimeError('群聊增量采集未完成：'+','.join(failures))
 
 
 def main():

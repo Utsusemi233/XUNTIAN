@@ -63,6 +63,7 @@ def checked_result(payload, body):
         'forecasts':[('source_refs','J')], 'experiences':[('source_refs','J')],
         'discussions':[('question_refs','同学'),('answer_refs','J')],
         'slang':[('source_refs',None)], 'annotation_corrections':[('source_refs',None)],
+        'processes':[('source_refs',None)],
         'plan_learning':[('source_refs',None)], 'revisions':[('source_refs',None)]}
     for category,fields in schema.items():
         accepted=[]

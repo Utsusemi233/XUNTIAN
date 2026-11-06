@@ -30,12 +30,13 @@ def caption_names():
 
 
 def prepare(day, rows=None):
-    all_rows=[r for r in jsonl(HERE/'data/chat_all.jsonl') if local_day(r)==day] if rows is None else list(rows)
+    archive=list(jsonl(HERE/'data/chat_all.jsonl')) if rows is None else list(rows)
+    all_rows=[r for r in archive if local_day(r)==day] if rows is None else archive
     by_group=defaultdict(list)
     for r in all_rows:by_group[r['gid']].append(r)
     selected={r['gid']+':'+r['id']:r for r in all_rows if r['sender_uid']==UID}
     jkeys=set(selected)
-    originals={r['gid']+':'+r['id']:r for r in all_rows}
+    originals={r['gid']+':'+r['id']:r for r in archive}
     for r in list(selected.values()):
         parent=originals.get(r['gid']+':'+str(r.get('reply_to_id')))
         if parent and stamp(parent['time'])<=stamp(r['time']):
@@ -134,6 +135,7 @@ def prepare(day, rows=None):
                 missing.append(dict(source_id=key,published_at=r['time'],kind=typ,filename=name,status='占位可见，尚无描述或已定位原件'))
     data=dict(day=day,prepared_at=datetime.now(TZ).isoformat(),j_original_messages=len(jkeys),
               j_input_messages=sum(r['speaker']=='J' for r in items),discussion_input_messages=sum(r['speaker']!='J' for r in items),
+              prior_reply_context_messages=sum(r['published_at'][:10]<day for r in items),
               items=items,annotations=annotations,missing_media=missing,
               voice_transcripts=sum(bool(r['media']) and any(v['kind']=='语音自动转写' for v in r['media']) for r in items),
               image_descriptions=sum(any(v['kind']=='既有图片描述' for v in r['media']) for r in items))
@@ -175,6 +177,11 @@ def learn(day, *, resume_unsent=False):
         if not (resume_unsent and details.get('request_sent') is False and details.get('errno')==11001):
             raise RuntimeError('本日已有失败记录及原响应，不自动重发')
     source=prepare(day)
+    if not source['items']:
+        result={k:[] for k in ('decision_improvements','forecasts','experiences','discussions','slang','annotation_corrections','unresolved','processes')}
+        result['summary']='现存归档本日没有J原话或可选讨论；空日过页，不计交易日学习成果。'
+        write(path,dict(day=day,model=None,generated_at=datetime.now(TZ).isoformat(),usage={},result=result))
+        print(json.dumps(dict(day=day,status='empty_source_no_model',model_calls=0)),flush=True);return
     book=read_teaching_context(BOOK,datetime.now(TZ),decision_day=day)['body']
     print(json.dumps(dict(day=day,status='interpreting_with_flash',j=source['j_input_messages'],peers=source['discussion_input_messages'])),flush=True)
     try:
@@ -197,6 +204,8 @@ def chapter(day, *, doc=None, source=None, title=None):
     result=doc['result']
     lines=[title or f'## 历史逐日解读｜{day}（待确认）','',f"本日判断：{result.get('summary','')} 把握：中（语义待Owner带教）。",'',
            f"原J消息{source['j_original_messages']}条；跨群近时重复合并后{source['j_input_messages']}条，相关同学发言{source['discussion_input_messages']}条；提供既有标注{len(source.get('annotations',[]))}条供对照，本次按原话重新解释。模型原答生成于{doc['generated_at']}；本节整理/可用时间：{datetime.now(TZ).isoformat()}。",'']
+    if source.get('prior_reply_context_messages'):
+        lines += [f"上述输入另含{source['prior_reply_context_messages']}条跨日回复上下文，逐条保留原日期，不当本日新发言。",'']
     used=[]
     def originals(refs,expected=None):
         if isinstance(refs,str):refs=[refs]
@@ -285,7 +294,8 @@ def append(day):
     head=[f'{datetime.now(TZ).date().isoformat()}｜历史已消化到{day}，现存{completed+remaining}个历史交易日已推进{completed}个，剩余{remaining}个（原话截至{latest}）；解读均待确认。',
           f'接着：从{next_day}连续往后读，每天至少推进5个历史交易日，11/8晚前先到9/30；复用原付费响应、标注及媒体描述。',
           f'卡在哪：本日媒体缺口{len(source["missing_media"])}条，逐条列在解读本；Owner尚未确认，分钟走势另待行情对齐。']
-    progress_path.write_text('\n'.join(head+previous[3:])+'\n','utf8')
+    same_day=bool(previous and previous[0].startswith(datetime.now(TZ).date().isoformat()))
+    progress_path.write_text('\n'.join(head+(previous[3:] if same_day else previous))+'\n','utf8')
     print(json.dumps(dict(day=day,status='appended_unconfirmed',remaining_historical_sessions=remaining)),flush=True)
 
 

@@ -11,6 +11,16 @@ import daily_learning as learning
 
 
 class LearningBillingTests(unittest.TestCase):
+    def test_empty_day_does_not_send_teaching_context_or_call_model(self):
+        with TemporaryDirectory() as folder,patch.object(learning,'OUT',Path(folder)),\
+             patch.object(learning,'prepare',return_value=dict(items=[])),\
+             patch.object(learning,'read_teaching_context',side_effect=AssertionError('no source')),\
+             patch.object(learning,'call',side_effect=AssertionError('no empty paid request')):
+            learning.learn('2026-08-22')
+            result=json.loads((Path(folder)/'2026-08-22.json').read_text('utf8'))
+            self.assertIsNone(result['model'])
+            self.assertEqual(result['usage'],{})
+
     def test_existing_paid_day_never_calls_again(self):
         with TemporaryDirectory() as folder,patch.object(learning,'OUT',Path(folder)),\
              patch.object(learning,'call',side_effect=AssertionError('no repeated payment')):
@@ -27,7 +37,7 @@ class LearningBillingTests(unittest.TestCase):
 
     def test_unsent_dns_requires_explicit_resume_then_cache_stops_further_calls(self):
         with TemporaryDirectory() as folder,patch.object(learning,'OUT',Path(folder)),\
-             patch.object(learning,'prepare',return_value=dict(j_input_messages=1,discussion_input_messages=0)),\
+             patch.object(learning,'prepare',return_value=dict(j_input_messages=1,discussion_input_messages=0,items=[{}])),\
              patch.object(learning,'read_teaching_context',return_value={'body':'local teaching'}),\
              patch.object(learning,'format_input',return_value='new source'),\
              patch.object(learning,'call',return_value=({'summary':'review'},{'total_tokens':1})) as model:

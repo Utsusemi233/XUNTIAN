@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import re
 
-from data_pipeline import HERE, TZ
+from data_pipeline import HERE, TZ, stamp
 
 
 def daily_path(book, day):
@@ -74,7 +74,7 @@ def render(day, doc, source, title=None):
             if category=='forecasts':
                 lines += [f"对象：{item.get('target','未明')}；主张：{item.get('claim','')}；期限：{item.get('horizon','未明')}；语气：{item.get('tone','未明')}。",
                     '解读：'+item.get('interpretation',''),
-                    'J的推理链：'+(item.get('reasoning_chain') or '原话未给理由（本条引用段落未形成完整链，不补写）。'),
+                    'J的推理链：'+reasoning_chain(item,lookup),
                     '后续走势：'+item.get('path_summary','尚未收到此条当日/次日/3交易日结构化行情；不判命中。')]
             else:lines.append(f"经验：{item.get('lesson','')}；改善的决定：{item.get('decision','')}；去向：{item.get('destination','待确认')}。")
             lines.append('')
@@ -94,12 +94,12 @@ def render(day, doc, source, title=None):
         lines.append('')
     lines+=['### 本日黑话记录','']
     for item in result.get('slang',[]):
-        lines.append(f"- {item.get('term','')}｜{refs(item.get('source_refs',[]))}：{item.get('question_for_owner','待确认语义。')}")
+        lines.append(f"- {item.get('term','')}｜{refs(item.get('source_refs',[]))}：{item.get('meaning','语义保留本段原话，待确认；带教问题集中列在下方。')}")
     lines+=['','### 待带教（最多5条）','']
     questions=result.get('teaching_questions',result.get('unresolved',[]))
     count=0
     for item in questions:
-        text=str(item.get('note') or item.get('item') or item) if isinstance(item,dict) else str(item)
+        text=str(item.get('question') or item.get('note') or item.get('item') or item) if isinstance(item,dict) else str(item)
         if len(text.strip())<6:continue
         if count==5:break
         lines.append('- '+text)
@@ -123,6 +123,7 @@ def render(day, doc, source, title=None):
             if not row.get('forwarded') and len(row['text'])<400:used[row['ref']]=row
     lines+=['','### 原话索引（各条只保留一次）','']
     for ref,row in sorted(used.items(),key=lambda x:x[1]['published_at']):
+        if ref in doc.get('reference_only_refs',[]):continue
         actor='（'+row['participant']+'）' if row.get('participant') and row['speaker']!='J' else ''
         text=row['text'] or '无文字，见媒体描述'
         if row.get('forwarded'):
@@ -136,5 +137,18 @@ def render(day, doc, source, title=None):
         lines+=['','碎片归档（不列待带教）：'+'；'.join(f"{r['ref']} {r['text']!r} 消息ID{','.join(r['source_ids'])}" for r in noise.values())]
     lines+=['','### 媒体缺口','']
     lines+=([f"- {r['published_at']} {r['kind']}；消息ID：{r['source_id']}" for r in source['missing_media']] or ['本日媒体索引无缺口记录。'])
+    for row in doc.get('media_resolved_later',[]):
+        lines.append(f"- 后来定位：{row['filename']}；消息ID：{row['source_id']}；可见时间：{row['resolved_at']}。原付费输入保持原样；原件定位不等于正文已学完。")
     if source.get('prior_reply_context_messages'):lines+=['',f"输入另含{source['prior_reply_context_messages']}条跨日父消息；保留原日期，不当本日新发言。"]
     return '\n'.join(lines)+'\n'
+
+
+def reasoning_chain(item, lookup):
+    """Later explanations are review evidence, not the original forecast's reason."""
+    chain=item.get('reasoning_chain') or '原话未给理由。'
+    support=[lookup[r] for r in item.get('source_refs',[]) if r in lookup]
+    cited=set(item.get('reasoning_source_refs',[]))|set(re.findall(r'\b[JM]\d+\b',chain))
+    cutoff=max((stamp(r['published_at']) for r in support),default=None)
+    if cited and (cutoff is None or any(r not in lookup or stamp(lookup[r]['published_at'])>cutoff for r in cited)):
+        return '原话未给理由（模型混入后来的解释或未定位引用，留作复盘，不倒作发言时已明说）。'
+    return chain

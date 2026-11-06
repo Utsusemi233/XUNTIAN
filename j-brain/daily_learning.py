@@ -153,7 +153,7 @@ PROMPT='''你是巡天J解读模型，按一天一天把历史聊天真正读懂
 不复写原文，程序会按refs附完整原话。解释每项最多60中文字，保留改变决定的条件。JSON对象：summary一句，decision_improvements数组；forecasts数组每项source_refs,target,claim,horizon,tone,interpretation；experiences数组每项source_refs,lesson,decision,destination(模式库/守则建议/环境报告)；discussions数组每项question_refs,answer_refs,interpretation,lesson；slang数组每项term,source_refs,question_for_owner；annotation_corrections数组每项source_refs,correction；unresolved数组。没有的类别空数组。尽量紧凑，勿列无意义闲聊。'''
 PROMPT+='\n必须含processes数组：每项source_refs、topic、selection、strength_volume、entry、holding_exit、review。挑出有依据的J或同学过程案例，部分链条也保留，缺环写未说明；无案例才空数组。优先有推理的案例，也留买错、卖飞、亏损反例，不因为不能统计打板命中率而丢弃。逐环只写来源已说明的过程，不拼接不同人或不明标的。annotation_corrections仅列实质差异，不罗列重复发送或表情图。涉及收益算式须核算，J口头认可也不等于数学正确。'
 
-PROMPT+='\n补充market_view对象：summary写J本日情绪、主线、打法，source_refs；comparison对照输入环境行，仅区分收盘事后对照与发言时已知，未给指标留未知。每条forecasts加reasoning_chain，只用该条发言时已出现的上下文串环境→题材→买卖点，缺理由写原话未给理由；不得补编。unresolved最多5个影响理解的问题，单字和缺上下文碎片不列问题；转发材料只摘要。'
+PROMPT+='\n补充market_view对象：summary写J本日情绪、主线、打法，source_refs；comparison对照输入环境行，仅区分收盘事后对照与发言时已知，未给指标留未知。每条forecasts加reasoning_chain和reasoning_source_refs，所有理由引用必须不晚于该条原始预判发言；晚间解说只能另记复盘，不移入盘前/盘中理由。只用该条发言时已出现的上下文串环境→题材→买卖点，缺理由写原话未给理由；不得补编。unresolved最多5个影响理解的问题，单字和缺上下文碎片不列问题；转发材料只摘要，放references数组（source_refs、interpretation）；不用“焚诀/其他词”重复造词，黑话不另堆带教问题。'
 
 def format_input(source):
     lines=[f'整理日：{source["day"]}，北京时间。每行：ref|原话完整时间|speaker|原文；补收原话保留原日期。候选同学沿既有候选清单，其他本次编号仅对本次有效。媒体描述另列。']

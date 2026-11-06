@@ -88,8 +88,14 @@ class DailyUpdateTests(unittest.TestCase):
     def test_late_source_keeps_its_publication_date_and_actual_visibility(self):
         with TemporaryDirectory() as folder,patch.object(live,'datetime',Clock):
             root=Path(folder);book=root/'book.md';book.write_text(BOOK,'utf8')
-            label=live.compatible_label(payload(),BOOK)
+            raw=payload()
+            raw['result']['forecasts'][0]['reasoning_chain']='J3今天的回答是昨天判断的理由'
+            raw['result']['forecasts'][0]['reasoning_source_refs']=['J3']
+            label=live.compatible_label(raw,BOOK)
             live.publish(label,book=book,signals=root/'teacher-signals')
+            note=(root/'逐日/2026-11-09.md').read_text('utf8')
+            self.assertNotIn('J3今天的回答是昨天判断的理由',note)
+            self.assertIn('模型混入后来的解释',note)
             self.assertEqual(label['可检验预判'][0]['published_at'],'2026-11-08T21:00:00+08:00')
             self.assertEqual(label['可检验预判'][0]['interpretation_available_at'],AT.isoformat())
             row=json.loads((root/'teacher-signals/2026-11-09.json').read_text('utf8'))['sanitized_summaries'][0]

@@ -1,0 +1,44 @@
+version: j-learning-proposal-20261106
+pattern_id: j-price-entry-bounds
+name: 不追高：追高的在割
+status: proposal_not_active
+sleeve: short
+source_card_id: j-no-chase-high
+source_published_at:
+- '2026-09-11T12:39:01+08:00'
+- '2026-09-11T12:39:20+08:00'
+- '2026-10-08T13:26:33+08:00'
+source_generated_at: '2026-11-06T17:05:57.154579+08:00'
+generated_at: '2026-11-06T17:13:19.167565+08:00'
+available_at: '2026-11-06T17:13:19.167565+08:00'
+source_library: j-brain/methods/J经验库.md
+model: mimo-v2.6-pro
+owner_confirmed: false
+development: null
+exam: null
+parameter_policy: '#29-5: prior three years then following quarter; undefined J parameters
+  remain null; no performance claim'
+trigger:
+  scenario_date: '2026-10-08'
+  new_theme_intraday_max_return: 0.03
+  ambush_max_return: -0.03
+  return_reference: null
+  environment_definition: null
+entry: conditional price filter only; define return reference and scenario before
+  replay
+max_open_gap: null
+max_holding_sessions: null
+take_profit_pct: null
+stop_loss_pct: null
+target_weight: null
+fee_per_side: 0.001
+entry_opening_limit: void
+exit_clock: 'inherit originating trade plan; A-share T+1; apply #29-4 before any replay'
+exit_rules:
+- 未说明
+requires: '"行情好/行情差"判定、"0轴""-5"的参照系'
+unresolved_parameters:
+- 参照系（均价/昨收/开盘）
+- 行情分级
+evaluation_scope: dated scenario proposal; definitions and rolling exam required;
+  never presume performance

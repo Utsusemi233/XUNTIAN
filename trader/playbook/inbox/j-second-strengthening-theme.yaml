@@ -1,0 +1,38 @@
+version: j-learning-proposal-20261106
+pattern_id: j-second-strengthening-theme
+name: 做每天的第二个加强题材
+status: proposal_not_active
+sleeve: short
+source_card_id: j-second-strengthening-theme
+source_published_at:
+- '2026-10-20T13:50:10+08:00'
+- '2026-10-20T13:50:30+08:00'
+- '2026-10-21T11:22:07+08:00'
+source_generated_at: '2026-11-06T17:05:57.154579+08:00'
+generated_at: '2026-11-06T17:13:19.167565+08:00'
+available_at: '2026-11-06T17:13:19.167565+08:00'
+source_library: j-brain/methods/J经验库.md
+model: mimo-v2.6-pro
+owner_confirmed: false
+development: null
+exam: null
+parameter_policy: '#29-5: prior three years then following quarter; undefined J parameters
+  remain null; no performance claim'
+trigger:
+  description: 当日出现≥2个题材，第一题材早盘冲高回落
+  definitions_complete: false
+entry: 第二题材（指数回落后加强）确认后切入
+max_open_gap: null
+max_holding_sessions: null
+take_profit_pct: null
+stop_loss_pct: null
+target_weight: null
+fee_per_side: 0.001
+entry_opening_limit: void
+exit_clock: 'inherit originating trade plan; A-share T+1; apply #29-4 before any replay'
+exit_rules:
+- 未说明
+requires: 识别题材加强时点、排除早盘冲高题材
+unresolved_parameters: “加强”量化定义、卖点、仓位未说明
+evaluation_scope: dated scenario proposal; definitions and rolling exam required;
+  never presume performance

@@ -1,0 +1,38 @@
+version: j-learning-proposal-20261106
+pattern_id: j-friday-new-theme
+name: 周五买新题材、周一吃溢价
+status: proposal_not_active
+sleeve: short
+source_card_id: j-friday-new-theme
+source_published_at:
+- '2026-10-26T11:48:29+08:00'
+- '2026-10-16T12:32:23+08:00'
+- '2026-10-16T12:36:31+08:00'
+source_generated_at: '2026-11-06T17:05:57.154579+08:00'
+generated_at: '2026-11-06T17:13:19.167565+08:00'
+available_at: '2026-11-06T17:13:19.167565+08:00'
+source_library: j-brain/methods/J经验库.md
+model: mimo-v2.6-pro
+owner_confirmed: false
+development: null
+exam: null
+parameter_policy: '#29-5: prior three years then following quarter; undefined J parameters
+  remain null; no performance claim'
+trigger:
+  description: 周五出现新题材启动（叠加强度/催化/位置/股性评估，E06822-06825）
+  definitions_complete: false
+entry: 周五买入；周一做分歧低吸
+max_open_gap: null
+max_holding_sessions: null
+take_profit_pct: null
+stop_loss_pct: null
+target_weight: null
+fee_per_side: 0.001
+entry_opening_limit: void
+exit_clock: 'inherit originating trade plan; A-share T+1; apply #29-4 before any replay'
+exit_rules:
+- 周一高溢价兑现
+requires: 识别新题材、评估赔率四项（强度、催化、位置、股性）
+unresolved_parameters: “新题材”判定、周一兑现时点未量化
+evaluation_scope: dated scenario proposal; definitions and rolling exam required;
+  never presume performance

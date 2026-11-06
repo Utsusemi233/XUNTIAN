@@ -88,7 +88,11 @@ def call(system, content, max_tokens=14000, model_id=MODEL):
             text=''.join(chunks).strip()
     text = re.sub(r'^```(?:json)?\s*|\s*```$', '', text, flags=re.I)
     def invalid(reason):
-        return ModelOutputError(reason, usage, finish, len(text), reasoning_chars)
+        error=ModelOutputError(reason, usage, finish, len(text), reasoning_chars)
+        # Callers may preserve an incomplete paid answer privately without
+        # putting source material or model reasoning in exception logs.
+        error.partial_text=text
+        return error
     if finish == 'content_filter':
         raise invalid('provider_content_filter')
     if finish == 'length':

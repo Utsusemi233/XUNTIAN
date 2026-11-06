@@ -1,0 +1,39 @@
+version: j-learning-proposal-20261106
+pattern_id: j-floor-buy
+name: 反核/翘板：地板附近小仓位博弈
+status: proposal_not_active
+sleeve: short
+source_card_id: j-fan-he-floor-buy
+source_published_at:
+- '2026-10-27T09:32:30+08:00'
+- '2026-10-27T09:34:24+08:00'
+- '2026-10-27T17:25:35+08:00'
+source_generated_at: '2026-11-06T17:05:57.154579+08:00'
+generated_at: '2026-11-06T17:13:19.167565+08:00'
+available_at: '2026-11-06T17:13:19.167565+08:00'
+source_library: j-brain/methods/J经验库.md
+model: mimo-v2.6-pro
+owner_confirmed: false
+development: null
+exam: null
+parameter_policy: '#29-5: prior three years then following quarter; undefined J parameters
+  remain null; no performance claim'
+trigger:
+  description: 情绪票跌停或-8%附近且有撬板迹象
+  definitions_complete: false
+entry: -8至地板之间小仓买入
+max_open_gap: null
+max_holding_sessions: null
+take_profit_pct: null
+stop_loss_pct: null
+target_weight: null
+fee_per_side: 0.001
+entry_opening_limit: void
+exit_clock: 'inherit originating trade plan; A-share T+1; apply #29-4 before any replay'
+exit_rules:
+- 次日冲高卖出，可小亏离场
+requires: 识别量化/情绪票、撬板确认（E08376“撬开 不撬不去”）
+unresolved_parameters: 撬板确认标准、具体卖点未量化
+evaluation_scope: dated scenario proposal; definitions and rolling exam required;
+  never presume performance
+position_note: 1c不到：单位和边界待Owner确认，不能转写为10%

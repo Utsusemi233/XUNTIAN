@@ -237,7 +237,12 @@ def label(day, rows=None, states=None, force=False, model_id=MODEL, stop_after_p
             part_cutoff=input_cutoff(content,allowed)
             print(json.dumps(dict(date=day,part=index,parts=len(parts),status='calling',input_chars=len(content))),flush=True)
             try:
-                value, usage = call(PROMPT+'\n\n'+FORMAT+'\n只输出一个紧凑JSON对象，不加解释或代码围栏。', content, model_id=model_id)
+                teaching=''
+                if day==datetime.now(TZ).date().isoformat():
+                    book=WORK/'trader/带教/J解读本.md'
+                    teaching='\nOwner带教解释优先；它只解释语义，不是J当日消息，不得变成新预判、成交或提前的消息时间。空本不算已接受带教。\n'
+                    teaching+=book.read_text('utf-8-sig') if book.exists() else '当前尚无Owner解读本，不自行发明黑话释义。'
+                value, usage = call(PROMPT+'\n\n'+FORMAT+teaching+'\n只输出一个紧凑JSON对象，不加解释或代码围栏。', content, model_id=model_id)
             except ModelOutputError as e:
                 partial['failures'].append(dict(model=model_id,part=index,source_ids=refs,**e.details))
                 write(partial_path,partial)

@@ -1,0 +1,41 @@
+version: j-learning-proposal-20261106
+pattern_id: j-plan-membership-gate
+name: 预案先行＋临盘确认
+status: proposal_not_active
+sleeve: short
+source_card_id: j-plan-and-intraday-response
+source_published_at:
+- '2026-09-04T09:49:05+08:00'
+- '2026-09-08T15:13:22+08:00'
+- '2026-09-14T12:56:42+08:00'
+source_generated_at: '2026-11-06T16:49:11.756681+08:00'
+generated_at: '2026-11-06T17:13:19.167565+08:00'
+available_at: '2026-11-06T17:13:19.167565+08:00'
+source_library: j-brain/methods/J经验库.md
+model: mimo-v2.6-pro
+owner_confirmed: false
+development: null
+exam: null
+parameter_policy: '#29-5: prior three years then following quarter; undefined J parameters
+  remain null; no performance claim'
+trigger:
+  entry_style: chase
+  symbol_in_dated_plan: false
+entry: require_recorded_plan_update_before_chase
+max_open_gap: null
+max_holding_sessions: null
+take_profit_pct: null
+stop_loss_pct: null
+target_weight: null
+fee_per_side: 0.001
+entry_opening_limit: void
+exit_clock: 'inherit originating trade plan; A-share T+1; apply #29-4 before any replay'
+exit_rules: []
+requires:
+- dated plan and its actual available_at
+- recorded intraday plan amendments
+unresolved_parameters:
+- 确认信号（开盘多少分钟/涨幅/量能）
+- 仓位
+- 卖出时限
+evaluation_scope: plan compliance gate, not standalone return strategy

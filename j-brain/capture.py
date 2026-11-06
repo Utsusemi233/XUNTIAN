@@ -10,10 +10,22 @@ from urllib.request import Request, ProxyHandler, build_opener
 from data_pipeline import HERE, DB, GROUPS, jsonl, stamp, read, write, ingest
 
 
-def main():
-    parser=argparse.ArgumentParser()
-    parser.add_argument('--audio-gaps',action='store_true')
-    args=parser.parse_args()
+def incremental_windows(latest,state,groups,now):
+    windows={}
+    for gid in groups:
+        if gid not in latest:continue
+        previous=state.get(gid,{})
+        if previous.get('status')=='running' and previous.get('task_id'):
+            windows[gid]=(stamp(previous['start']),stamp(previous['end']))
+            continue
+        end_seen=stamp(previous['end']) if previous.get('status')=='completed' and not previous.get('audio_gaps') else latest[gid]
+        windows[gid]=(max(latest[gid],end_seen)-timedelta(minutes=10),now)
+    return windows
+
+
+def run(*,audio_gaps=False,groups=None):
+    groups=GROUPS if groups is None else set(groups)
+    if not groups<=GROUPS:raise ValueError('采集范围不是既有J群')
     config=read(DB.parent/'runtime-config.json')
     token=read(config['qceSecurityPath'])['accessToken']
     opener=build_opener(ProxyHandler({}))
@@ -31,27 +43,22 @@ def main():
     now=datetime.now(timezone.utc)
     path=HERE/'data/capture_current.json'
     state=read(path) if path.exists() else {}
-    if args.audio_gaps:
+    if audio_gaps:
         grouped=defaultdict(list)
         for r in jsonl(HERE/'data/j_media.jsonl'):
             if r['type']=='audio' and not r['path']:
                 grouped[r['gid']].append(stamp(r['time']))
         for gid,values in grouped.items():
-            windows[gid]=(min(values)-timedelta(minutes=1),max(values)+timedelta(minutes=1))
+            if gid in groups:windows[gid]=(min(values)-timedelta(minutes=1),max(values)+timedelta(minutes=1))
     else:
         latest={}
         for r in jsonl(HERE/'data/chat_all.jsonl'):
             gid=r['gid'];at=stamp(r['time'])
             latest[gid]=max(latest.get(gid,at),at)
-        for gid in GROUPS:
-            if gid not in latest:
-                continue
-            previous=state.get(gid,{})
-            end_seen=stamp(previous['end']) if previous.get('status')=='completed' and not previous.get('audio_gaps') else latest[gid]
-            windows[gid]=(max(latest[gid],end_seen)-timedelta(minutes=10),now)
+        windows=incremental_windows(latest,state,groups,now)
     for gid,(start,end) in sorted(windows.items()):
         current=state.get(gid,{})
-        if args.audio_gaps and current.get('status')=='completed' and current.get('audio_gaps') and current.get('start')==start.isoformat() and current.get('end')==end.isoformat():
+        if audio_gaps and current.get('status')=='completed' and current.get('audio_gaps') and current.get('start')==start.isoformat() and current.get('end')==end.isoformat():
             print(json.dumps(dict(gid=gid,status='same_audio_window_already_completed')),flush=True)
             continue
         if current.get('status') in ('completed','failed','cancelled') or not current.get('task_id'):
@@ -60,14 +67,14 @@ def main():
                 filter=dict(startTime=int(start.timestamp()),endTime=int(end.timestamp()),includeRecalled=True),
                 options=dict(batchSize=5000,includeResourceLinks=True,includeSystemMessages=True,
                     filterPureImageMessages=False,prettyFormat=True,preferGroupMemberName=True,
-                    skipDownloadResourceTypes=['image','video','file'] if args.audio_gaps else ['video','file'],
+                    skipDownloadResourceTypes=['image','video','file'] if audio_gaps else ['video','file'],
                     outputDir=str(DB.parent/'qce_exports')))
             try:
                 created=call('/api/messages/export',body)
             except Exception as e:
                 print(json.dumps(dict(gid=gid,status='start_failed',error_type=type(e).__name__)),flush=True)
                 continue
-            current=dict(task_id=created['taskId'],status='running',start=start.isoformat(),end=end.isoformat(),audio_gaps=args.audio_gaps)
+            current=dict(task_id=created['taskId'],status='running',start=start.isoformat(),end=end.isoformat(),audio_gaps=audio_gaps)
             state[gid]=current;write(path,state)
         print(json.dumps(dict(gid=gid,status='polling_existing_task')),flush=True)
         deadline=time.monotonic()+1800
@@ -84,6 +91,13 @@ def main():
                 return
             time.sleep(3)
     ingest()
+
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--audio-gaps',action='store_true')
+    args=parser.parse_args()
+    run(audio_gaps=args.audio_gaps)
 
 
 if __name__=='__main__':

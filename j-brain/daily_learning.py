@@ -236,9 +236,13 @@ def append(day):
     completed=len([d for d in trading_calendar() if earliest<=d<=day])
     progress_path=HERE/'进度.md';previous=progress_path.read_text('utf-8-sig').splitlines()
     next_day=(datetime.fromisoformat(day)+timedelta(days=1)).date().isoformat()
+    capture_path=HERE/'data/capture_current.json'
+    capture_state=json.loads(capture_path.read_text('utf8')) if capture_path.exists() else {}
+    capture_block='群聊增量启动失败（现有采集状态有失败记录）；' if any(
+        r.get('latest_attempt',{}).get('status')=='start_failed' for r in capture_state.values()) else ''
     head=[f'{datetime.now(TZ).date().isoformat()}｜历史已消化到{day}，现存{completed+remaining}个历史交易日已推进{completed}个，剩余{remaining}个（原话截至{latest}）；解读均待确认。',
           f'接着：从{next_day}连续往后读，每天至少推进5个历史交易日，11/8晚前先到9/30；复用原付费响应、标注及媒体描述。',
-          f'卡在哪：本日媒体缺口{len(source["missing_media"])}条，逐条列在当日档案；Owner尚未确认，当日/次日/3交易日走势等行情Sol增量结果。']
+          f'卡在哪：{capture_block}本日媒体缺口{len(source["missing_media"])}条；解读待Owner确认，行情增量已接，部分对象/期限及命中定义未齐。']
     same_day=bool(previous and previous[0].startswith(datetime.now(TZ).date().isoformat()))
     progress_path.write_text('\n'.join(head+(previous[3:] if same_day else previous))+'\n','utf8')
     from daily_update import refresh_followups

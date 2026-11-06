@@ -13,10 +13,11 @@ def main():
     states=states_by_date()
     concepts=read(HERE/'data/concepts/coverage.json')
     gate=read(HERE/'data/quality_gate.json')
-    labels={p.stem:read(p) for p in (HERE/'labels').glob('*.json')}
     chats=list(jsonl(HERE/'data/chat_all.jsonl'))
     calendar=set(closed_days(trading_calendar()))
     expected={local_day(r) for r in chats if r['sender_uid']==UID and local_day(r) in calendar}
+    # Weekend teaching can be delivered daily without inflating the trading-day denominator.
+    labels={p.stem:read(p) for p in (HERE/'labels').glob('*.json') if p.stem in expected}
     gap_rows=sum('2026-09-28'<=local_day(r)<='2026-10-14' for r in chats)
     first=local_day({'time':coverage['earliest']})
     last=local_day({'time':coverage['latest']})

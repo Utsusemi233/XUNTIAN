@@ -29,8 +29,8 @@ def caption_names():
     return names
 
 
-def prepare(day):
-    all_rows=[r for r in jsonl(HERE/'data/chat_all.jsonl') if local_day(r)==day]
+def prepare(day, rows=None):
+    all_rows=[r for r in jsonl(HERE/'data/chat_all.jsonl') if local_day(r)==day] if rows is None else list(rows)
     by_group=defaultdict(list)
     for r in all_rows:by_group[r['gid']].append(r)
     selected={r['gid']+':'+r['id']:r for r in all_rows if r['sender_uid']==UID}
@@ -57,7 +57,7 @@ def prepare(day):
         if captions.get(key,{}).get('status')=='completed':continue
         for filename in re.findall(r'\[图片:([^\]]+)\]',r.get('text','')):
             if filename.lower() in by_name:captions[key]=by_name[filename.lower()]
-    media=[r for r in jsonl(HERE/'data/j_media.jsonl') if local_day(r)==day]
+    media=[r for r in jsonl(HERE/'data/j_media.jsonl') if r['gid']+':'+r['id'] in jkeys]
     lookup={};items=[];dedup={}
     for key,r in sorted(selected.items(),key=lambda x:(stamp(x[1]['time']),x[0])):
         at=stamp(r['time']);text=r.get('text','')
@@ -97,7 +97,13 @@ def prepare(day):
     for a in annotations:
         a['item']['refs']=list(dict.fromkeys(aliases[s] for s in a['item'].get('source_ids',[]) if s in aliases))
         a['item'].pop('source_ids',None)
-    missing=[dict(source_id=r['gid']+':'+r['id'],published_at=r['time'],kind=r['type'],filename=r.get('filename')) for r in media if not r.get('path')]
+    missing=[]
+    for r in media:
+        key=r['gid']+':'+r['id']
+        described=(r['type']=='image' and captions.get(key,{}).get('status')=='completed') or (r['type']=='audio' and voices.get(key,{}).get('status')=='completed')
+        if not r.get('path') or (r['type'] in ('image','audio') and not described):
+            missing.append(dict(source_id=key,published_at=r['time'],kind=r['type'],filename=r.get('filename'),
+                                status='本地原件已有，描述待补' if r.get('path') else '原件未定位'))
     indexed={r['source_id'] for r in missing}
     for r in all_rows:
         key=r['gid']+':'+r['id']
@@ -124,31 +130,36 @@ PROMPT='''你是巡天J解读模型，按一天一天把历史聊天真正读懂
 不复写原文，程序会按refs附完整原话。解释每项最多60中文字，保留改变决定的条件。JSON对象：summary一句，decision_improvements数组；forecasts数组每项source_refs,target,claim,horizon,tone,interpretation；experiences数组每项source_refs,lesson,decision,destination(模式库/守则建议/环境报告)；discussions数组每项question_refs,answer_refs,interpretation,lesson；slang数组每项term,source_refs,question_for_owner；annotation_corrections数组每项source_refs,correction；unresolved数组。没有的类别空数组。尽量紧凑，勿列无意义闲聊。'''
 
 
+def format_input(source):
+    lines=[f'整理日：{source["day"]}，北京时间。每行：ref|原话完整时间|speaker|原文；补收原话保留原日期。媒体描述另列。']
+    for r in source['items']:
+        flags=(' 转发' if r['forwarded'] else '')+(' 撤回' if r['recalled'] else '')
+        reply=' 回复'+r['reply_to_ref'] if r['reply_to_ref'] else ''
+        lines.append('|'.join((r['ref'],r['published_at'],r['speaker']+flags+reply,r['text'].replace('\n','\\n'))))
+        for m in r['media']:lines.append('  '+m['kind']+'（不是J逐字原话）：'+m['text'])
+    lines += ['既有标注（供复用核对）：'+json.dumps(source['annotations'],ensure_ascii=False,separators=(',',':')),
+              '媒体缺口：'+json.dumps([{'kind':r['kind'],'published_at':r['published_at']} for r in source['missing_media']],ensure_ascii=False)]
+    return '\n'.join(lines)
+
+
 def learn(day):
     path=OUT/f'{day}.json'
     if path.exists():
         print(json.dumps(dict(day=day,status='existing_paid_interpretation_for_review')),flush=True);return
     source=prepare(day)
     book=read_teaching_context(BOOK,datetime.now(TZ),decision_day=day)['body']
-    lines=[f'来源日：{day}，北京时间。每行：ref|时刻|speaker|原文；媒体描述另列。']
-    for r in source['items']:
-        flags=(' 转发' if r['forwarded'] else '')+(' 撤回' if r['recalled'] else '')
-        reply=' 回复'+r['reply_to_ref'] if r['reply_to_ref'] else ''
-        lines.append('|'.join((r['ref'],r['published_at'][11:19],r['speaker']+flags+reply,r['text'].replace('\n','\\n'))))
-        for m in r['media']:lines.append('  '+m['kind']+'（不是J逐字原话）：'+m['text'])
-    lines += ['既有标注（供复用核对）：'+json.dumps(source['annotations'],ensure_ascii=False,separators=(',',':')),
-              '媒体缺口：'+json.dumps([{'kind':r['kind'],'published_at':r['published_at']} for r in source['missing_media']],ensure_ascii=False)]
     print(json.dumps(dict(day=day,status='interpreting_with_flash',j=source['j_input_messages'],peers=source['discussion_input_messages'])),flush=True)
-    result,usage=call(PROMPT+'\n当前J带教摘录：\n'+book,'\n'.join(lines),max_tokens=20000,model_id=MODEL)
+    result,usage=call(PROMPT+'\n当前J带教摘录：\n'+book,format_input(source),max_tokens=20000,model_id=MODEL)
     write(path,dict(day=day,model=MODEL,generated_at=datetime.now(TZ).isoformat(),usage=usage,result=result))
     print(json.dumps(dict(day=day,status='ready_for_source_review',counts={k:len(v) for k,v in result.items() if isinstance(v,list)},usage=usage),ensure_ascii=False),flush=True)
 
 
-def chapter(day):
-    doc=json.loads((OUT/f'{day}.json').read_text('utf8'));source=json.loads((OUT/f'{day}-input.json').read_text('utf8'))
+def chapter(day, *, doc=None, source=None, title=None):
+    if doc is None:doc=json.loads((OUT/f'{day}.json').read_text('utf8'))
+    if source is None:source=json.loads((OUT/f'{day}-input.json').read_text('utf8'))
     lookup={r['ref']:r for r in source['items']}
     result=doc['result']
-    lines=[f'## 历史逐日解读｜{day}（待确认）','',f"本日判断：{result.get('summary','')} 把握：中（语义待Owner带教）。",'',
+    lines=[title or f'## 历史逐日解读｜{day}（待确认）','',f"本日判断：{result.get('summary','')} 把握：中（语义待Owner带教）。",'',
            f"原J消息{source['j_original_messages']}条；跨群近时重复合并后{source['j_input_messages']}条，相关同学发言{source['discussion_input_messages']}条；既有标注已对照当天全文重新解释。模型原答生成于{doc['generated_at']}；本节整理/可用时间：{datetime.now(TZ).isoformat()}。",'']
     used=[]
     def originals(refs,expected=None):
@@ -158,12 +169,12 @@ def chapter(day):
             r=lookup[ref]
             if expected and r['speaker']!=expected:raise ValueError('Speaker mismatch '+ref)
             used.append(ref)
-            lines.append(f"- {r['published_at']}｜{r['speaker']}｜消息ID：{', '.join(r['source_ids'])}｜{r['text'] or '无文字，见媒体情况'}")
+            lines.append(f"- {r['published_at']}｜{r['speaker']}｜消息ID：{', '.join(r['source_ids'])}｜"+(r['text'] or '无文字，见媒体情况').replace('\n','\n  '))
             for media in r['media']:lines.append(f"  {media['kind']}（非逐字原话）：{media['text']}")
     for name,section in [('马前炮与解读','forecasts'),('经验分享','experiences')]:
         lines += [f'### {name}','']
         for i,item in enumerate(result.get(section,[]),1):
-            lines.append(f'**{i}. 待确认**')
+            lines.append(f'**{i}. {item.get("status","待确认")}**')
             originals(item.get('source_refs',[]),'J')
             if section=='forecasts':
                 lead=('解读：'+item['interpretation']+'；') if item.get('interpretation') else ''
@@ -174,13 +185,14 @@ def chapter(day):
         if not result.get(section):lines += ['本日未提取到。','']
     lines += ['### 同学讨论与J答','']
     for i,item in enumerate(result.get('discussions',[]),1):
-        lines.append(f'**{i}. 待确认**')
+        lines.append(f'**{i}. {item.get("status","待确认")}**')
         originals(item.get('question_refs',[]),'同学');originals(item.get('answer_refs',[]),'J')
+        if not item.get('answer_refs'):lines.append('本段没有J答复，不推断其认可。')
         lines += [f"语境解读：{item.get('interpretation','')}"+(f"；交易员应学：{item['lesson']}。" if item.get('lesson') else ''),'']
     if not result.get('discussions'):lines += ['本日未提取到有据的问答。','']
     lines += ['### 黑话（全部待Owner确认）','']
     for item in result.get('slang',[]):
-        lines.append(f"**{item.get('term','')}｜待确认**：{item.get('question_for_owner','请Owner解释具体含义与边界。')}")
+        lines.append(f"**{item.get('term','')}｜{item.get('status','待确认')}**：{item.get('question_for_owner','请Owner解释具体含义与边界。')}")
         originals(item.get('source_refs',[]));lines.append('')
     lines += ['### 当日消化结论','']
     lines += ['- '+s for s in result.get('decision_improvements',[])]

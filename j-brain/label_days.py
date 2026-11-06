@@ -336,9 +336,30 @@ def main():
         gate=HERE/'data/quality_gate.json'
         if not gate.exists() or not json.loads(gate.read_text('utf8')).get('passed') or not json.loads(gate.read_text('utf8')).get('batch_ready'):
             raise RuntimeError('质量关未通过，不能批量标注')
+        gate_result=json.loads(gate.read_text('utf8'))
+        if args.command=='today' and datetime.now(TZ).date().isoformat()>='2026-11-09':
+            from daily_update import run
+            try:
+                result=run(datetime.now(TZ).date().isoformat(),rows,states,
+                           model_id=gate_result.get('batch_model',PRO_MODEL))
+            except InsufficientBalanceError:
+                gate_result['blocked_reason']='MiMo返回HTTP 402，账户余额不足；本轮停止模型调用'
+                write(gate,gate_result)
+                raise
+            if result.get('model_calls')==1 and '402' in gate_result.get('blocked_reason',''):
+                gate_result.pop('blocked_reason',None)
+                write(gate,gate_result)
+            print(json.dumps(result,ensure_ascii=False),flush=True)
+            return
         calendar=set(closed_days(trading_calendar()))
         days=sorted({local_day(r) for r in rows if r['sender_uid']==UID and local_day(r) in calendar})
         days=[day for day in days if not (HERE/'labels'/f'{day}.json').exists()]
+        if args.command=='batch':
+            # A saved daily interpretation is repaired locally, not relabelled through the old batch schema.
+            daily_saved={p.stem for p in (HERE/'data/label_parts').glob('*.json')
+                         if any(v.get('purpose')=='daily_learning' for v in
+                                (json.loads(p.read_text('utf8')).get('parts',[])+json.loads(p.read_text('utf8')).get('failures',[])))}
+            days=[day for day in days if day not in daily_saved]
         if args.command=='today':
             today=datetime.now(TZ).date().isoformat()
             if (HERE/'labels'/f'{today}.json').exists():
@@ -349,7 +370,6 @@ def main():
             if not days:
                 print(json.dumps(dict(date=today,status='no_closed_today_j_messages')),flush=True)
                 return
-        gate_result=json.loads(gate.read_text('utf8'))
         chosen=gate_result.get('batch_model',PRO_MODEL)
         if chosen not in ALLOWED_MODELS:
             raise ValueError('批次模型不在 Owner 允许的 Pro / Flash 范围内')

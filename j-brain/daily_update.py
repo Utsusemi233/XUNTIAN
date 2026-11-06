@@ -149,8 +149,9 @@ def refresh_followups():
     delivered=[];bodies={}
     for line in (ROOT/'results.jsonl').read_text('utf8').splitlines():
         row=json.loads(line);day=row['candidate']['published_at'][:10];path=daily_path(BOOK,day)
-        if not path.exists() or not row.get('objects'):continue
+        if not path.exists():continue
         body=bodies.setdefault(day,path.read_text('utf-8-sig'))
+        if not row.get('objects') and f"<!-- j-market-followup:{row['candidate']['id']}:" not in body:continue
         token=f"<!-- j-market-followup:{row['candidate']['id']}:{row['formed_at']} -->"
         if token not in body:delivered.append(read_forecast_followup(row['candidate']['id']))
     summary['learning_notes']=consume(BOOK,records=delivered)

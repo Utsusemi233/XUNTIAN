@@ -26,11 +26,20 @@ def consume(book, *, through=None, source=SOURCE, records=None):
         candidate=row['candidate'];day=candidate['published_at'][:10]
         if through and day>through:continue
         path=daily_path(book,day)
-        if not path.exists() or not row.get('objects'):continue
+        if not path.exists():continue
         formed=row.get('formed_at')
         if not formed or stamp(formed)>now:continue
         token=f"<!-- j-market-followup:{candidate['id']}:{formed} -->"
-        if token in path.read_text('utf-8-sig'):continue
+        body=path.read_text('utf-8-sig')
+        if token in body:continue
+        if not row.get('objects'):
+            if f"<!-- j-market-followup:{candidate['id']}:" not in body:continue
+            old_title=f"### 后续行情观察｜{candidate['id']}"
+            body=body.replace(old_title,f"### 已撤销的行情观察｜{candidate['id']}\n**对象映射已撤销；本段价格不再作为原判断的后续走势。**")
+            reasons='；'.join(dict.fromkeys(g.get('status','对象未确认') for g in row.get('object_gaps',[])))
+            body+='\n\n'+token+f"\n### 后续行情更正｜{candidate['id']}\n整理/可用时间：{now.isoformat()}；行情材料形成于{formed}。\n原对象：{candidate.get('target')}。当前没有可靠行情对象；旧映射撤销，后续走势仍待定位。\n依据：{reasons}。不由旧板块价格判个股结果，未生成命中或收益。\n"
+            path.write_text(body,'utf8');count+=1;days.add(day)
+            continue
         lines=['',token,f"### 后续行情观察｜{candidate['id']}",
             f"整理/可用时间：{now.isoformat()}；行情材料形成于{formed}。",
             f"原发言：{candidate['published_at']}；原对象：{candidate.get('target')}；原期限：{candidate.get('horizon')}。",

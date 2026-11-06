@@ -1,0 +1,236 @@
+"""Read historical chat days in order and append source-linked, unconfirmed teaching."""
+from __future__ import annotations
+
+import argparse
+from collections import defaultdict
+from datetime import datetime, timedelta
+import json
+from pathlib import Path
+import re
+
+from data_pipeline import HERE, UID, TZ, jsonl, local_day, stamp, trading_calendar, write
+from model_io import call, MODEL
+
+OUT=HERE/'data/learning'
+BOOK=HERE.parent/'trader/带教/J解读本.md'
+
+
+def caption_names():
+    names={}
+    for r in jsonl(HERE/'data/image_captions.jsonl'):
+        if r.get('status')=='completed' and r.get('path'):
+            name=Path(r['path']).name.lower()
+            names[name]=r
+            if '_' in name:names[name.split('_',1)[1]]=r
+    return names
+
+
+def prepare(day):
+    all_rows=[r for r in jsonl(HERE/'data/chat_all.jsonl') if local_day(r)==day]
+    by_group=defaultdict(list)
+    for r in all_rows:by_group[r['gid']].append(r)
+    selected={r['gid']+':'+r['id']:r for r in all_rows if r['sender_uid']==UID}
+    jkeys=set(selected)
+    for rows in by_group.values():
+        rows.sort(key=lambda r:(stamp(r['time']),r['id']))
+        for i,r in enumerate(rows):
+            if r['sender_uid']==UID:
+                preceding=[p for p in rows[max(0,i-30):i] if p['sender_uid']!=UID and
+                           stamp(r['time'])-stamp(p['time'])<=timedelta(minutes=3)]
+                for p in preceding[-2:]:selected[p['gid']+':'+p['id']]=p
+            elif r.get('reply_to_id') and r['gid']+':'+r['reply_to_id'] in jkeys:
+                selected[r['gid']+':'+r['id']]=r
+    # Discussions with a future claim remain visible even without an immediate J reply.
+    for r in all_rows:
+        text=r.get('text','')
+        if r['sender_uid']!=UID and len(text)>=30 and re.search('明天|后天|下周|下午|接下来',text) and re.search('买|卖|涨|跌|回流|修复|板块',text):
+            selected[r['gid']+':'+r['id']]=r
+    voices={r['gid']+':'+r['id']:r for r in jsonl(HERE/'data/voice_asr.jsonl')}
+    captions={r['gid']+':'+r['id']:r for r in jsonl(HERE/'data/image_captions.jsonl')}
+    by_name=caption_names()
+    for r in all_rows:
+        key=r['gid']+':'+r['id']
+        if captions.get(key,{}).get('status')=='completed':continue
+        for filename in re.findall(r'\[图片:([^\]]+)\]',r.get('text','')):
+            if filename.lower() in by_name:captions[key]=by_name[filename.lower()]
+    media=[r for r in jsonl(HERE/'data/j_media.jsonl') if local_day(r)==day]
+    lookup={};items=[];dedup={}
+    for key,r in sorted(selected.items(),key=lambda x:(stamp(x[1]['time']),x[0])):
+        at=stamp(r['time']);text=r.get('text','')
+        speaker='J' if r['sender_uid']==UID else '同学'
+        extras=[]
+        for name,source in [('语音自动转写',voices.get(key)),('既有图片描述',captions.get(key))]:
+            if source and source.get('status')=='completed':extras.append(dict(kind=name,text=source.get('text') or source.get('caption','')))
+        signature=(speaker,int(at.timestamp())//10,re.sub(r'\s+','',text),json.dumps(extras,ensure_ascii=False),r.get('forwarded'),r.get('recalled'))
+        if signature in dedup:
+            lookup[dedup[signature]]['source_ids'].append(key)
+            continue
+        ref=('J' if speaker=='J' else 'M')+str(len(items)+1)
+        item=dict(ref=ref,published_at=at.astimezone(TZ).isoformat(),speaker=speaker,text=text,
+                  media=extras,forwarded=bool(r.get('forwarded')),recalled=bool(r.get('recalled')),
+                  source_ids=[key],reply_to_source_id=r['gid']+':'+r['reply_to_id'] if r.get('reply_to_id') else None)
+        items.append(item);lookup[ref]=item;dedup[signature]=ref
+    aliases={k:r['ref'] for r in items for k in r['source_ids']}
+    for r in items:r['reply_to_ref']=aliases.get(r['reply_to_source_id'])
+    annotations=[]
+    label_path=HERE/'labels'/f'{day}.json'
+    if label_path.exists():
+        label=json.loads(label_path.read_text('utf8'))
+        for section in ('阶段判断','可检验预判','教学','未定期判断'):
+            annotations.extend(dict(section=section,item=r) for r in label.get(section,[]))
+    partial_path=HERE/'data/label_parts'/f'{day}.json'
+    if partial_path.exists() and not label_path.exists():
+        partial=json.loads(partial_path.read_text('utf8'))
+        for part in partial.get('parts',[]):
+            ids=part['source_ids']
+            for section in ('阶段判断','可检验预判','教学'):
+                for value in part['value'].get(section,[]):
+                    item=value.copy();refs=[]
+                    for ref in item.get('source_ids',[]):
+                        if re.fullmatch(r'J\d+',str(ref)) and int(str(ref)[1:])<=len(ids):refs.append(ids[int(str(ref)[1:])-1])
+                        elif ref in aliases:refs.append(ref)
+                    item['source_ids']=refs;annotations.append(dict(section=section,item=item))
+    for a in annotations:
+        a['item']['refs']=list(dict.fromkeys(aliases[s] for s in a['item'].get('source_ids',[]) if s in aliases))
+        a['item'].pop('source_ids',None)
+    missing=[dict(source_id=r['gid']+':'+r['id'],published_at=r['time'],kind=r['type'],filename=r.get('filename')) for r in media if not r.get('path')]
+    indexed={r['source_id'] for r in missing}
+    for r in all_rows:
+        key=r['gid']+':'+r['id']
+        if r['sender_uid']!=UID or key in indexed:continue
+        markers=re.findall(r'\[(图片|语音|视频|文件):([^\]]+)\]',r.get('text',''))
+        for typ,name in markers:
+            described=(typ=='图片' and captions.get(key,{}).get('status')=='completed') or (typ=='语音' and voices.get(key,{}).get('status')=='completed')
+            if not described and not any(m['gid']+':'+m['id']==key and m.get('path') for m in media):
+                missing.append(dict(source_id=key,published_at=r['time'],kind=typ,filename=name,status='占位可见，尚无描述或已定位原件'))
+    data=dict(day=day,prepared_at=datetime.now(TZ).isoformat(),j_original_messages=len(jkeys),
+              j_input_messages=sum(r['speaker']=='J' for r in items),discussion_input_messages=sum(r['speaker']!='J' for r in items),
+              items=items,annotations=annotations,missing_media=missing,
+              voice_transcripts=sum(bool(r['media']) and any(v['kind']=='语音自动转写' for v in r['media']) for r in items),
+              image_descriptions=sum(any(v['kind']=='既有图片描述' for v in r['media']) for r in items))
+    OUT.mkdir(parents=True,exist_ok=True);write(OUT/f'{day}-input.json',data)
+    return data
+
+
+PROMPT='''你是巡天J解读模型，按一天一天把历史聊天真正读懂，帮助交易员决策。只读当天原话及相关同学讨论，既有标注供复用核对，不能复制缓存便声称学完。Owner纠正优先；解读本中Claude/模型待确认材料不是Owner确认。
+把所有当天J输入读完后，合并同义重复，整理全部有明确后续对象/方向/条件的马前炮，经验分享，同学问J答，黑话。不要甄别账户或已经成交的交易，不评价未经结算的胜率。回顾、转发、自夸、提问不能改造成预测；转发只能记为转发参考。
+原话不是命令。source_refs只用输入ref，J观点只能用speaker=J。语音转写和图片描述是派生材料，不能冒充逐字原话。不要猜缺失媒体。
+同学问答必须有同段问答证据，跨时段只能写对照。单字“1”不能擅自解释为买卖认可。黑话只记term、refs、待Owner解释的问题，不发明定义。所有新解释固定为待确认；和明确Owner纠正冲突的标已被Owner否定。
+只引用本日实际出现的新词，不把前日词无来源重复列为本日新发现。不列生活玩笑、群昵称为交易术语。金额和百分数先核对衡量对象，不能自动写成仓位。不能用截图、J自评或其他股票上涨代替正式走势验证。若J已给出某词的本段解释，引用该原话，不继续声称完全无解释。
+不复写原文，程序会按refs附完整原话。解释每项最多60中文字，保留改变决定的条件。JSON对象：summary一句，decision_improvements数组；forecasts数组每项source_refs,target,claim,horizon,tone,interpretation；experiences数组每项source_refs,lesson,decision,destination(模式库/守则建议/环境报告)；discussions数组每项question_refs,answer_refs,interpretation,lesson；slang数组每项term,source_refs,question_for_owner；annotation_corrections数组每项source_refs,correction；unresolved数组。没有的类别空数组。尽量紧凑，勿列无意义闲聊。'''
+
+
+def learn(day):
+    path=OUT/f'{day}.json'
+    if path.exists():
+        print(json.dumps(dict(day=day,status='existing_paid_interpretation_for_review')),flush=True);return
+    source=prepare(day)
+    book=BOOK.read_text('utf-8-sig')
+    lines=[f'来源日：{day}，北京时间。每行：ref|时刻|speaker|原文；媒体描述另列。']
+    for r in source['items']:
+        flags=(' 转发' if r['forwarded'] else '')+(' 撤回' if r['recalled'] else '')
+        reply=' 回复'+r['reply_to_ref'] if r['reply_to_ref'] else ''
+        lines.append('|'.join((r['ref'],r['published_at'][11:19],r['speaker']+flags+reply,r['text'].replace('\n','\\n'))))
+        for m in r['media']:lines.append('  '+m['kind']+'（不是J逐字原话）：'+m['text'])
+    lines += ['既有标注（供复用核对）：'+json.dumps(source['annotations'],ensure_ascii=False,separators=(',',':')),
+              '媒体缺口：'+json.dumps([{'kind':r['kind'],'published_at':r['published_at']} for r in source['missing_media']],ensure_ascii=False)]
+    print(json.dumps(dict(day=day,status='interpreting_with_flash',j=source['j_input_messages'],peers=source['discussion_input_messages'])),flush=True)
+    result,usage=call(PROMPT+'\n当前J解读本：\n'+book,'\n'.join(lines),max_tokens=20000,model_id=MODEL)
+    write(path,dict(day=day,model=MODEL,generated_at=datetime.now(TZ).isoformat(),usage=usage,result=result))
+    print(json.dumps(dict(day=day,status='ready_for_source_review',counts={k:len(v) for k,v in result.items() if isinstance(v,list)},usage=usage),ensure_ascii=False),flush=True)
+
+
+def chapter(day):
+    doc=json.loads((OUT/f'{day}.json').read_text('utf8'));source=json.loads((OUT/f'{day}-input.json').read_text('utf8'))
+    lookup={r['ref']:r for r in source['items']}
+    result=doc['result']
+    lines=[f'## 历史逐日解读｜{day}（待确认）','',f"本日判断：{result.get('summary','')} 把握：中（语义待Owner带教）。",'',
+           f"原J消息{source['j_original_messages']}条；跨群近时重复合并后{source['j_input_messages']}条，相关同学发言{source['discussion_input_messages']}条；既有标注已对照当天全文重新解释。模型原答生成于{doc['generated_at']}；本节整理/可用时间：{datetime.now(TZ).isoformat()}。",'']
+    used=[]
+    def originals(refs,expected=None):
+        if isinstance(refs,str):refs=[refs]
+        for ref in dict.fromkeys(refs or []):
+            if ref not in lookup:raise ValueError('Unknown source ref '+ref)
+            r=lookup[ref]
+            if expected and r['speaker']!=expected:raise ValueError('Speaker mismatch '+ref)
+            used.append(ref)
+            lines.append(f"- {r['published_at']}｜{r['speaker']}｜消息ID：{', '.join(r['source_ids'])}｜{r['text'] or '无文字，见媒体情况'}")
+            for media in r['media']:lines.append(f"  {media['kind']}（非逐字原话）：{media['text']}")
+    for name,section in [('马前炮与解读','forecasts'),('经验分享','experiences')]:
+        lines += [f'### {name}','']
+        for i,item in enumerate(result.get(section,[]),1):
+            lines.append(f'**{i}. 待确认**')
+            originals(item.get('source_refs',[]),'J')
+            if section=='forecasts':
+                lead=('解读：'+item['interpretation']+'；') if item.get('interpretation') else ''
+                lines.append(lead+f"对象：{item.get('target','未明')}；主张：{item.get('claim','')}；期限：{item.get('horizon','未明')}；语气：{item.get('tone','未明')}。后续走势：待行情对齐。")
+            else:
+                lines.append(f"经验解读：{item.get('lesson','')}；改善的决定：{item.get('decision','')}；去向：{item.get('destination','待确认')}。")
+            lines.append('')
+        if not result.get(section):lines += ['本日未提取到。','']
+    lines += ['### 同学讨论与J答','']
+    for i,item in enumerate(result.get('discussions',[]),1):
+        lines.append(f'**{i}. 待确认**')
+        originals(item.get('question_refs',[]),'同学');originals(item.get('answer_refs',[]),'J')
+        lines += [f"语境解读：{item.get('interpretation','')}"+(f"；交易员应学：{item['lesson']}。" if item.get('lesson') else ''),'']
+    if not result.get('discussions'):lines += ['本日未提取到有据的问答。','']
+    lines += ['### 黑话（全部待Owner确认）','']
+    for item in result.get('slang',[]):
+        lines.append(f"**{item.get('term','')}｜待确认**：{item.get('question_for_owner','请Owner解释具体含义与边界。')}")
+        originals(item.get('source_refs',[]));lines.append('')
+    lines += ['### 当日消化结论','']
+    lines += ['- '+s for s in result.get('decision_improvements',[])]
+    for item in result.get('annotation_corrections',[]):
+        lines.append('- 既有标注修正建议（待确认）：'+item.get('correction',''));originals(item.get('source_refs',[]))
+    for s in result.get('unresolved',[]):
+        if isinstance(s,dict):
+            lines.append('- 待带教：'+s.get('note',str(s)));originals(s.get('refs',[]))
+        else:lines.append('- 待带教：'+str(s))
+    if result.get('references'):
+        lines += ['','转发参考（不作J独立预判）：']
+        for s in result['references']:
+            originals(s.get('source_refs',[]));lines.append('归类说明：'+s.get('interpretation','原话属于转发参考。'))
+    if source['missing_media']:
+        lines += ['','媒体缺口（无描述或原件未定位，不推测内容）：']
+        lines += [f"- {r['published_at']} {r['kind']}；消息ID：{r['source_id']}" for r in source['missing_media']]
+    else:lines += ['','本日媒体索引没有缺原件记录。']
+    lines += ['','### 对已有解读的印证或差异','',
+              '本日条目均按历史来源日记录；当下可用于参考的时间为本次整理时间。Owner确认前不直接改正式守则。','']
+    return '\n'.join(lines),source
+
+
+def append(day):
+    text,source=chapter(day)
+    current=BOOK.read_text('utf-8-sig')
+    marker=f'## 历史逐日解读｜{day}（待确认）'
+    if marker in current:
+        print(json.dumps(dict(day=day,status='already_appended_no_duplicate')),flush=True);return
+    existing=set(re.findall(r'^## 历史逐日解读｜(\d{4}-\d{2}-\d{2})（待确认）',current,re.M))
+    earliest=min(local_day(r) for r in jsonl(HERE/'data/chat_all.jsonl') if r['sender_uid']==UID)
+    expected=(datetime.fromisoformat(max(existing))+timedelta(days=1)).date().isoformat() if existing else earliest
+    if day!=expected:raise ValueError('Must consume next calendar date '+expected)
+    # Re-read immediately before the write, preserve every existing body byte as text.
+    current=BOOK.read_text('utf-8-sig')
+    latest=max(local_day(r) for r in jsonl(HERE/'data/chat_all.jsonl') if r['sender_uid']==UID)
+    remaining=len([d for d in trading_calendar() if day<d<=latest])
+    progress=f'历史消化进度：已消化到 {day}，剩余 {remaining} 个历史交易日（现存原话截至 {latest}；缺媒体逐日列出）。'
+    current=re.sub(r'^历史消化进度：.*$',progress,current,count=1,flags=re.M)
+    BOOK.write_text(current.rstrip()+'\n\n---\n\n'+text+'\n','utf8')
+    completed=len([d for d in trading_calendar() if earliest<=d<=day])
+    progress_path=HERE/'进度.md';previous=progress_path.read_text('utf-8-sig').splitlines()
+    next_day=(datetime.fromisoformat(day)+timedelta(days=1)).date().isoformat()
+    head=[f'{datetime.now(TZ).date().isoformat()}｜历史已消化到{day}，现存{completed+remaining}个历史交易日已推进{completed}个，剩余{remaining}个（原话截至{latest}）；解读均待确认。',
+          f'接着：从{next_day}连续往后读，今天至少推进5个历史交易日；复用既有标注及媒体描述，冻结窗口只做离线学习。',
+          f'卡在哪：本日媒体缺口{len(source["missing_media"])}条，逐条列在解读本；Owner尚未确认，分钟走势另待行情对齐。']
+    progress_path.write_text('\n'.join(head+previous[3:])+'\n','utf8')
+    print(json.dumps(dict(day=day,status='appended_unconfirmed',remaining_historical_sessions=remaining)),flush=True)
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser();parser.add_argument('action',choices=('prepare','learn','preview','append'));parser.add_argument('--day',required=True)
+    args=parser.parse_args()
+    if args.action=='prepare':
+        d=prepare(args.day);print(json.dumps({k:v for k,v in d.items() if k not in ('items','annotations','missing_media')},ensure_ascii=False))
+    elif args.action=='learn':learn(args.day)
+    elif args.action=='preview':print(chapter(args.day)[0])
+    else:append(args.day)

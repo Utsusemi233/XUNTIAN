@@ -110,35 +110,6 @@ def _originals(refs, lookup):
     return '\n'.join(f"- {lookup[ref]['published_at']}｜{lookup[ref]['speaker']}｜消息ID：{', '.join(lookup[ref]['source_ids'])}｜"+lookup[ref]['text'].replace('\n','\n  ') for ref in refs)
 
 
-def _revisions(body, day, payload):
-    lookup={r['ref']:r for r in payload['source']['items']}
-    for update in payload['result'].get('revisions',[]):
-        target=update.get('target_message_id','');kind=update.get('kind','')
-        if not re.fullmatch(r'\d+:\d+',target) or kind not in ('印证','推翻','Owner否定'):continue
-        if kind=='Owner否定' and update['status']!='已被Owner否定':continue
-        token=f'<!-- j-live-revision:{day}:{target}:{kind} -->'
-        if token in body:continue
-        # Only generated entries are edited. Claude/Owner body remains untouched.
-        for match in list(re.finditer(r'^## (?:历史逐日解读|当日增量解读)｜[^\n]+',body,re.M)):
-            end=body.find('\n## ',match.end());end=len(body) if end<0 else end
-            section=body[match.start():end]
-            quote=re.search(r'^- [^\n]*消息ID：[^\n]*(?<!\d)'+re.escape(target)+r'(?!\d)[^\n]*',section,re.M)
-            if not quote:continue
-            start=section.rfind('\n**',0,quote.start())
-            if start<0:continue
-            following=re.search(r'\n(?:\*\*|### )',section[quote.end():])
-            boundary=quote.end()+following.start() if following else len(section)
-            status='已被Owner否定' if kind=='Owner否定' else '待确认'
-            addition=f"\n\n{token}\n{day}补记｜{status}｜{kind}：{update.get('note','')}\n"+_originals(update['source_refs'],lookup)+'\n'
-            revised=section[:boundary]+addition+section[boundary:]
-            if kind=='Owner否定':
-                line_end=revised.find('\n',start+1)
-                revised=revised[:start]+revised[start:line_end].replace('待确认**','已被Owner否定**',1)+revised[line_end:]
-            body=body[:match.start()]+revised+body[end:]
-            break
-    return body
-
-
 def publish(label, *, book=None, signals=None):
     """Replayable local delivery, with no model call and no historical cursor update."""
     payload=label.get('daily_learning')
@@ -148,16 +119,28 @@ def publish(label, *, book=None, signals=None):
     payload=dict(payload);payload['result'],issues=checked_result(payload,body)
     lookup={r['ref']:r for r in payload['source']['items']}
     plans=[r for r in payload['result']['plan_learning'] if r['status']!='已被Owner否定']
-    if marker(day) not in body:
+    from learning_notes import daily_path
+    target=daily_path(book,day)
+    existing=target.read_text('utf-8-sig') if target.exists() else ''
+    if marker(day) not in existing:
         text,_=learning.chapter(day,doc=payload,source=payload['source'],title=marker(day))
-        selection=[f'## 当日预案选读｜{day}（待确认）','',f'整理/可用时间：{now}。原话逐条保留来源日期；补收不作今日新发言。','']
+        selection=[f'## 当日预案选读｜{day}（待确认）','',f'整理/可用时间：{now}。补收原话保留原日期。','']
         for i,item in enumerate(plans,1):
             selection += [f"**{i}. 待确认**：{item['summary']}",_originals(item['source_refs'],lookup),'']
-        # Read again just before appending, preserving all current Owner writing.
-        body=book.read_text('utf-8-sig')
-        if marker(day) not in body:
-            body=_revisions(body,day,payload)
-            book.write_text(body.rstrip()+'\n\n---\n\n'+text+'\n\n'+'\n'.join(selection)+'\n','utf8')
+        target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_text(existing.rstrip()+'\n\n'+text+'\n'+'\n'.join(selection)+'\n','utf8')
+    # Old evidence remains verbatim. New interpretation is an explicit later addendum.
+    for old in target.parent.glob('????-??-??.md'):
+        if old==target:continue
+        old_body=old.read_text('utf-8-sig');addition=[]
+        for update in payload['result'].get('revisions',[]):
+            key=update.get('target_message_id','');kind=update.get('kind')
+            token=f'<!-- j-live-revision:{day}:{key}:{kind} -->'
+            if not re.fullmatch(r'\d+:\d+',key) or key not in old_body or token in old_body:continue
+            if kind not in ('印证','推翻','Owner否定') or (kind=='Owner否定' and update['status']!='已被Owner否定'):continue
+            addition += [token,f"{day}补记｜{update['status']}｜{kind}：{update.get('note','')}",_originals(update['source_refs'],lookup)]
+        if addition:
+            with old.open('ab') as handle:handle.write(('\n\n### 后续解读补记\n整理/可用时间：'+now+'\n'+'\n'.join(addition)+'\n').encode('utf8'))
     path=signals/f'{day}.json'
     prior=json.loads(path.read_text('utf-8-sig')) if path.exists() else {}
     if prior and prior.get('day')!=day:raise ValueError('teacher packet day mismatch')

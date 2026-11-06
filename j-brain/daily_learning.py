@@ -153,6 +153,7 @@ PROMPT='''你是巡天J解读模型，按一天一天把历史聊天真正读懂
 不复写原文，程序会按refs附完整原话。解释每项最多60中文字，保留改变决定的条件。JSON对象：summary一句，decision_improvements数组；forecasts数组每项source_refs,target,claim,horizon,tone,interpretation；experiences数组每项source_refs,lesson,decision,destination(模式库/守则建议/环境报告)；discussions数组每项question_refs,answer_refs,interpretation,lesson；slang数组每项term,source_refs,question_for_owner；annotation_corrections数组每项source_refs,correction；unresolved数组。没有的类别空数组。尽量紧凑，勿列无意义闲聊。'''
 PROMPT+='\n必须含processes数组：每项source_refs、topic、selection、strength_volume、entry、holding_exit、review。挑出有依据的J或同学过程案例，部分链条也保留，缺环写未说明；无案例才空数组。优先有推理的案例，也留买错、卖飞、亏损反例，不因为不能统计打板命中率而丢弃。逐环只写来源已说明的过程，不拼接不同人或不明标的。annotation_corrections仅列实质差异，不罗列重复发送或表情图。涉及收益算式须核算，J口头认可也不等于数学正确。'
 
+PROMPT+='\n补充market_view对象：summary写J本日情绪、主线、打法，source_refs；comparison对照输入环境行，仅区分收盘事后对照与发言时已知，未给指标留未知。每条forecasts加reasoning_chain，只用该条发言时已出现的上下文串环境→题材→买卖点，缺理由写原话未给理由；不得补编。unresolved最多5个影响理解的问题，单字和缺上下文碎片不列问题；转发材料只摘要。'
 
 def format_input(source):
     lines=[f'整理日：{source["day"]}，北京时间。每行：ref|原话完整时间|speaker|原文；补收原话保留原日期。候选同学沿既有候选清单，其他本次编号仅对本次有效。媒体描述另列。']
@@ -164,6 +165,8 @@ def format_input(source):
         for m in r['media']:lines.append('  '+m['kind']+'（不是J逐字原话）：'+m['text'])
     lines += ['既有标注（供复用核对）：'+json.dumps(source['annotations'],ensure_ascii=False,separators=(',',':')),
               '媒体缺口：'+json.dumps([{'kind':r['kind'],'published_at':r['published_at']} for r in source['missing_media']],ensure_ascii=False)]
+    from learning_notes import market_context
+    lines.append('当日环境收盘格（不是盘中已知，不能用来改写当时判断）：'+json.dumps(market_context(source['day']),ensure_ascii=False))
     return '\n'.join(lines)
 
 
@@ -198,102 +201,41 @@ def learn(day, *, resume_unsent=False):
 
 
 def chapter(day, *, doc=None, source=None, title=None):
+    from learning_notes import render
     if doc is None:doc=json.loads((OUT/f'{day}.json').read_text('utf8'))
     if source is None:source=json.loads((OUT/f'{day}-input.json').read_text('utf8'))
-    lookup={r['ref']:r for r in source['items']}
-    result=doc['result']
-    lines=[title or f'## 历史逐日解读｜{day}（待确认）','',f"本日判断：{result.get('summary','')} 把握：中（语义待Owner带教）。",'',
-           f"原J消息{source['j_original_messages']}条；跨群近时重复合并后{source['j_input_messages']}条，相关同学发言{source['discussion_input_messages']}条；提供既有标注{len(source.get('annotations',[]))}条供对照，本次按原话重新解释。模型原答生成于{doc['generated_at']}；本节整理/可用时间：{datetime.now(TZ).isoformat()}。",'']
-    if source.get('prior_reply_context_messages'):
-        lines += [f"上述输入另含{source['prior_reply_context_messages']}条跨日回复上下文，逐条保留原日期，不当本日新发言。",'']
-    used=[]
-    def originals(refs,expected=None):
-        if isinstance(refs,str):refs=[refs]
-        for ref in dict.fromkeys(refs or []):
-            if ref not in lookup:raise ValueError('Unknown source ref '+ref)
-            r=lookup[ref]
-            if expected and r['speaker']!=expected:raise ValueError('Speaker mismatch '+ref)
-            used.append(ref)
-            actor='（'+r['participant']+'）' if r['speaker']!='J' and r.get('participant') else ''
-            lines.append(f"- {r['published_at']}｜{r['speaker']}{actor}｜消息ID：{', '.join(r['source_ids'])}｜"+(r['text'] or '无文字，见媒体情况').replace('\n','\n  '))
-            for media in r['media']:lines.append(f"  {media['kind']}（非逐字原话）：{media['text']}")
-    for name,section in [('马前炮与解读','forecasts'),('经验分享','experiences')]:
-        lines += [f'### {name}','']
-        for i,item in enumerate(result.get(section,[]),1):
-            lines.append(f'**{i}. {item.get("status","待确认")}**')
-            originals(item.get('source_refs',[]),'J')
-            if section=='forecasts':
-                lead=('解读：'+item['interpretation']+'；') if item.get('interpretation') else ''
-                lines.append(lead+f"对象：{item.get('target','未明')}；主张：{item.get('claim','')}；期限：{item.get('horizon','未明')}；语气：{item.get('tone','未明')}。后续走势：待行情对齐。")
-            else:
-                lines.append(f"经验解读：{item.get('lesson','')}；改善的决定：{item.get('decision','')}；去向：{item.get('destination','待确认')}。")
-            lines.append('')
-        if not result.get(section):lines += ['本日未提取到。','']
-    for i,item in enumerate(result.get('processes',[]),1):
-        lines.append(f'**过程{i}. {item.get("status","待确认")}｜{item.get("topic","")}**')
-        refs=list(dict.fromkeys(item.get('source_refs',[])))
-        originals(sorted(refs,key=lambda ref:lookup[ref]['published_at']))
-        peers={lookup[ref].get('participant',ref) for ref in refs if lookup[ref]['speaker']!='J'}
-        nature='多位同学讨论，不作为单人操作记录' if len(peers)>1 else '含同学自述或推理' if peers else 'J方法讲解或复盘自述'
-        lines.append('来源性质：'+nature+'；行情结果未核定。')
-        for field,label in [('selection','板块/标的选择'),('strength_volume','强弱/量能'),('entry','买点'),('holding_exit','持有/卖法'),('review','事后复盘')]:
-            lines.append(label+'：'+str(item.get(field) or '未说明'))
-        lines.append('')
-    lines += ['### 同学讨论与J答','']
-    for i,item in enumerate(result.get('discussions',[]),1):
-        lines.append(f'**{i}. {item.get("status","待确认")}**')
-        originals(item.get('question_refs',[]),'同学');originals(item.get('answer_refs',[]),'J')
-        if not item.get('answer_refs'):lines.append('本段未定位到明确J答复，不推断其认可。')
-        lines += [f"语境解读：{item.get('interpretation','')}"+(f"；交易员应学：{item['lesson']}。" if item.get('lesson') else ''),'']
-    if not result.get('discussions'):lines += ['本日未提取到有据的问答。','']
-    lines += ['### 黑话（全部待Owner确认）','']
-    for item in result.get('slang',[]):
-        lines.append(f"**{item.get('term','')}｜{item.get('status','待确认')}**：{item.get('question_for_owner','请Owner解释具体含义与边界。')}")
-        originals(item.get('source_refs',[]));lines.append('')
-    lines += ['### 当日消化结论','']
-    lines += ['- '+s for s in result.get('decision_improvements',[])]
-    for item in result.get('annotation_corrections',[]):
-        lines.append('- 既有标注修正建议（待确认）：'+item.get('correction',''));originals(item.get('source_refs',[]))
-    for s in result.get('unresolved',[]):
-        if isinstance(s,dict):
-            lines.append('- 待带教：'+str(s.get('note') or s.get('item') or s));originals(s.get('refs',[]))
-        else:lines.append('- 待带教：'+str(s))
-    if result.get('references'):
-        lines += ['','转发参考（不作J独立预判）：']
-        for s in result['references']:
-            originals(s.get('source_refs',[]));lines.append('归类说明：'+s.get('interpretation','原话属于转发参考。'))
-    if source['missing_media']:
-        lines += ['','媒体缺口（无描述或原件未定位，不推测内容）：']
-        lines += [f"- {r['published_at']} {r['kind']}；消息ID：{r['source_id']}" for r in source['missing_media']]
-    else:lines += ['','本日媒体索引没有缺原件记录。']
-    lines += ['','### 对已有解读的印证或差异','',
-              '本日条目均按历史来源日记录；当下可用于参考的时间为本次整理时间。Owner确认前不直接改正式守则。','']
-    return '\n'.join(lines),source
+    return render(day,doc,source,title),source
 
 
 def append(day):
-    text,source=chapter(day)
-    current=BOOK.read_text('utf-8-sig')
+    from learning_notes import daily_path
+    target=daily_path(BOOK,day)
     marker=f'## 历史逐日解读｜{day}（待确认）'
-    if marker in current:
-        print(json.dumps(dict(day=day,status='already_appended_no_duplicate')),flush=True);return
-    existing=set(re.findall(r'^## 历史逐日解读｜(\d{4}-\d{2}-\d{2})（待确认）',current,re.M))
+    existing_note=target.read_text('utf-8-sig') if target.exists() else ''
+    current=BOOK.read_text('utf-8-sig')
+    cursor=re.search(r'^历史消化进度：已消化到 (\d{4}-\d{2}-\d{2})',current,re.M)
     earliest=min(local_day(r) for r in jsonl(HERE/'data/chat_all.jsonl') if r['sender_uid']==UID)
-    expected=(datetime.fromisoformat(max(existing))+timedelta(days=1)).date().isoformat() if existing else earliest
+    if cursor and day<=cursor[1] and marker in existing_note:
+        print(json.dumps(dict(day=day,status='already_appended_no_duplicate')),flush=True);return
+    expected=(datetime.fromisoformat(cursor[1])+timedelta(days=1)).date().isoformat() if cursor else earliest
     if day!=expected:raise ValueError('Must consume next calendar date '+expected)
+    text,source=chapter(day)
     # Re-read immediately before the write, preserve every existing body byte as text.
     current=BOOK.read_text('utf-8-sig')
     latest=max(local_day(r) for r in jsonl(HERE/'data/chat_all.jsonl') if r['sender_uid']==UID)
     remaining=len([d for d in trading_calendar() if day<d<=latest])
     progress=f'历史消化进度：已消化到 {day}，剩余 {remaining} 个历史交易日（现存原话截至 {latest}；缺媒体逐日列出）。'
     current=re.sub(r'^历史消化进度：.*$',progress,current,count=1,flags=re.M)
-    BOOK.write_text(current.rstrip()+'\n\n---\n\n'+text+'\n','utf8')
+    target.parent.mkdir(parents=True,exist_ok=True)
+    if marker not in existing_note:
+        target.write_bytes((existing_note+'\n\n'+text if existing_note else text).encode('utf8'))
+    BOOK.write_text(current,'utf8')
     completed=len([d for d in trading_calendar() if earliest<=d<=day])
     progress_path=HERE/'进度.md';previous=progress_path.read_text('utf-8-sig').splitlines()
     next_day=(datetime.fromisoformat(day)+timedelta(days=1)).date().isoformat()
     head=[f'{datetime.now(TZ).date().isoformat()}｜历史已消化到{day}，现存{completed+remaining}个历史交易日已推进{completed}个，剩余{remaining}个（原话截至{latest}）；解读均待确认。',
           f'接着：从{next_day}连续往后读，每天至少推进5个历史交易日，11/8晚前先到9/30；复用原付费响应、标注及媒体描述。',
-          f'卡在哪：本日媒体缺口{len(source["missing_media"])}条，逐条列在解读本；Owner尚未确认，分钟走势另待行情对齐。']
+          f'卡在哪：本日媒体缺口{len(source["missing_media"])}条，逐条列在当日档案；Owner尚未确认，当日/次日/3交易日走势等行情Sol增量结果。']
     same_day=bool(previous and previous[0].startswith(datetime.now(TZ).date().isoformat()))
     progress_path.write_text('\n'.join(head+(previous[3:] if same_day else previous))+'\n','utf8')
     print(json.dumps(dict(day=day,status='appended_unconfirmed',remaining_historical_sessions=remaining)),flush=True)

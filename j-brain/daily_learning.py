@@ -283,7 +283,7 @@ def append(day):
     progress_path=HERE/'进度.md';previous=progress_path.read_text('utf-8-sig').splitlines()
     next_day=(datetime.fromisoformat(day)+timedelta(days=1)).date().isoformat()
     head=[f'{datetime.now(TZ).date().isoformat()}｜历史已消化到{day}，现存{completed+remaining}个历史交易日已推进{completed}个，剩余{remaining}个（原话截至{latest}）；解读均待确认。',
-          f'接着：从{next_day}连续往后读，今天至少推进5个历史交易日；复用既有标注及媒体描述，冻结窗口只做离线学习。',
+          f'接着：从{next_day}连续往后读，每天至少推进5个历史交易日，11/8晚前先到9/30；复用原付费响应、标注及媒体描述。',
           f'卡在哪：本日媒体缺口{len(source["missing_media"])}条，逐条列在解读本；Owner尚未确认，分钟走势另待行情对齐。']
     progress_path.write_text('\n'.join(head+previous[3:])+'\n','utf8')
     print(json.dumps(dict(day=day,status='appended_unconfirmed',remaining_historical_sessions=remaining)),flush=True)

@@ -60,6 +60,10 @@ BOOK='''# J 解读本
 
 
 class DailyUpdateTests(unittest.TestCase):
+    def setUp(self):
+        hook=patch.object(live,'refresh_followups',return_value={'status':'offline_fixture'})
+        hook.start();self.addCleanup(hook.stop)
+
     def test_publish_replay_preserves_history_owner_and_other_teachers(self):
         with TemporaryDirectory() as folder,patch.object(live,'datetime',Clock):
             root=Path(folder);book=root/'book.md';book.write_text(BOOK,'utf8');signals=root/'teacher-signals'
@@ -117,6 +121,25 @@ class DailyUpdateTests(unittest.TestCase):
               dict(gid='100000001',id='200000005',sender_uid=UID,time='2026-11-09T13:00:00Z')]
         selected,_=live.select_rows('2026-11-09',rows,previous,AT)
         self.assertEqual([r['id'] for r in selected],['200000004'])
+        from learning_notes import teaching_for_history
+        body='## 方法卡\nJ1的旧方法\n## 精选案例\n8/31后验涨停价99元\n## 8/27新增\n本日之后补的理由'
+        context=teaching_for_history(body,'2026-08-27')
+        self.assertIn('旧档局部号1(J)',context)
+        self.assertNotIn('99元',context)
+        self.assertNotIn('本日之后补的理由',context)
+        with TemporaryDirectory() as folder:
+            root=Path(folder);cache=root/'data/learning';cache.mkdir(parents=True)
+            day='2026-08-27'
+            src={'items':[dict(ref='J1',speaker='J',published_at=day+'T10:00:00+08:00',text='明天低吸甲',source_ids=['1:2'])]}
+            (cache/(day+'-input.json')).write_text(json.dumps(src),'utf8')
+            doc=dict(day=day,raw_result={'saved':True},interpretation_available_at='2026-11-09T21:00:00+08:00',
+                     result={'forecasts':[dict(source_refs=['J1'],target='甲',claim='明天低吸',horizon='明天')]})
+            (cache/(day+'.json')).write_text(json.dumps(doc),'utf8')
+            with patch.object(live,'HERE',root):
+                self.assertEqual(live.learning_candidates([],AT),[])
+                later=AT.replace(hour=22)
+                self.assertEqual(len(live.learning_candidates([],later)),1)
+                self.assertEqual(len(live.learning_candidates([{'id':'old','source_ids':['1:2']}],later)),1)
 
     def test_owner_denial_is_added_under_old_generated_entry(self):
         raw=payload()

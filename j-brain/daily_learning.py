@@ -155,6 +155,8 @@ PROMPT+='\n必须含processes数组：每项source_refs、topic、selection、st
 
 PROMPT+='\n补充market_view对象：summary写J本日情绪、主线、打法，source_refs；comparison对照输入环境行，仅区分收盘事后对照与发言时已知，未给指标留未知。每条forecasts加reasoning_chain和reasoning_source_refs，所有理由引用必须不晚于该条原始预判发言；晚间解说只能另记复盘，不移入盘前/盘中理由。只用该条发言时已出现的上下文串环境→题材→买卖点，缺理由写原话未给理由；不得补编。unresolved最多5个影响理解的问题，单字和缺上下文碎片不列问题；转发材料只摘要，放references数组（source_refs、interpretation）；不用“焚诀/其他词”重复造词，黑话不另堆带教问题。'
 
+PROMPT+='\n字段顺序：summary、decision_improvements、market_view、forecasts、experiences、processes、discussions、slang、unresolved、references，最后annotation_corrections。annotation_corrections严格最多5项，只列影响原意的实质更正；不要逐条说明重复发送、表情或撤回。输入重复源不是需要模型整理的任务。'
+
 def format_input(source):
     lines=[f'整理日：{source["day"]}，北京时间。每行：ref|原话完整时间|speaker|原文；补收原话保留原日期。候选同学沿既有候选清单，其他本次编号仅对本次有效。媒体描述另列。']
     for r in source['items']:
@@ -185,7 +187,8 @@ def learn(day, *, resume_unsent=False):
         result['summary']='现存归档本日没有J原话或可选讨论；空日过页，不计交易日学习成果。'
         write(path,dict(day=day,model=None,generated_at=datetime.now(TZ).isoformat(),usage={},result=result))
         print(json.dumps(dict(day=day,status='empty_source_no_model',model_calls=0)),flush=True);return
-    book=read_teaching_context(BOOK,datetime.now(TZ),decision_day=day)['body']
+    from learning_notes import teaching_for_history
+    book=teaching_for_history(read_teaching_context(BOOK,datetime.now(TZ),decision_day=day)['body'],day)
     print(json.dumps(dict(day=day,status='interpreting_with_flash',j=source['j_input_messages'],peers=source['discussion_input_messages'])),flush=True)
     try:
         result,usage=call(PROMPT+'\n当前J带教摘录：\n'+book,format_input(source),max_tokens=20000,model_id=MODEL)
@@ -238,6 +241,8 @@ def append(day):
           f'卡在哪：本日媒体缺口{len(source["missing_media"])}条，逐条列在当日档案；Owner尚未确认，当日/次日/3交易日走势等行情Sol增量结果。']
     same_day=bool(previous and previous[0].startswith(datetime.now(TZ).date().isoformat()))
     progress_path.write_text('\n'.join(head+(previous[3:] if same_day else previous))+'\n','utf8')
+    from daily_update import refresh_followups
+    refresh_followups()
     print(json.dumps(dict(day=day,status='appended_unconfirmed',remaining_historical_sessions=remaining)),flush=True)
 
 

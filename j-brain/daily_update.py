@@ -110,8 +110,56 @@ def _originals(refs, lookup):
     return '\n'.join(f"- {lookup[ref]['published_at']}｜{lookup[ref]['speaker']}｜消息ID：{', '.join(lookup[ref]['source_ids'])}｜"+lookup[ref]['text'].replace('\n','\n  ') for ref in refs)
 
 
+def learning_candidates(records, now):
+    """Already reviewed historical judgments join the same market producer."""
+    seen={s for row in records for s in row.get('source_ids',[])}
+    out=list(records)
+    for path in sorted((HERE/'data/learning').glob('????-??-??.json')):
+        doc=json.loads(path.read_text('utf8'));available=doc.get('interpretation_available_at')
+        if not doc.get('raw_result') or not available or stamp(available)>now:continue
+        src=path.with_name(path.stem+'-input.json')
+        if not src.exists():continue
+        lookup={r['ref']:r for r in json.loads(src.read_text('utf8'))['items']}
+        for item in doc['result'].get('forecasts',[]):
+            refs=item.get('source_refs',[])
+            if not refs or any(r not in lookup or lookup[r]['speaker']!='J' for r in refs):continue
+            messages=[lookup[r] for r in refs];ids=list(dict.fromkeys(s for r in messages for s in r['source_ids']))
+            if seen.intersection(ids):continue
+            published=max(stamp(r['published_at']) for r in messages)
+            if published>now or published.astimezone(TZ).date().isoformat()>doc['day']:continue
+            out.append(dict(id=f'J-learning-{doc["day"]}-{refs[0]}',speaker='J',published_at=published.astimezone(TZ).isoformat(),
+                original_messages=[dict(published_at=r['published_at'],text=r['text'],source_ids=r['source_ids']) for r in messages],
+                source_ids=ids,target=item.get('target'),claim=item.get('claim'),horizon=item.get('horizon'),tone=item.get('tone'),
+                interpretation=item.get('interpretation'),available_at=available,origin_file=str(path),outcome=None))
+            seen.update(ids)
+    return out
+
+
+def refresh_followups():
+    from trader.data.sources.local_minutes.daily_followups import update_forecast_followups,read_forecast_followup,load_candidates,ROOT
+    from trader.data.sources.local_minutes.forecast_paths import identities,literal_securities
+    from learning_followups import consume
+    from learning_notes import daily_path
+    now=datetime.now(TZ);records=learning_candidates(load_candidates(),now)
+    aliases,codes=identities()
+    for row in records:
+        if row['id'].startswith('J-learning-'):
+            row['securities']=literal_securities(' / '.join(m['text'] for m in row['original_messages']),aliases,codes)
+    summary=update_forecast_followups(candidate_rows=records)
+    delivered=[];bodies={}
+    for line in (ROOT/'results.jsonl').read_text('utf8').splitlines():
+        row=json.loads(line);day=row['candidate']['published_at'][:10];path=daily_path(BOOK,day)
+        if not path.exists() or not row.get('objects'):continue
+        body=bodies.setdefault(day,path.read_text('utf-8-sig'))
+        token=f"<!-- j-market-followup:{row['candidate']['id']}:{row['formed_at']} -->"
+        if token not in body:delivered.append(read_forecast_followup(row['candidate']['id']))
+    summary['learning_notes']=consume(BOOK,records=delivered)
+    return summary
+
+
 def publish(label, *, book=None, signals=None):
     """Replayable local delivery, with no model call and no historical cursor update."""
+    refresh_followups()
     payload=label.get('daily_learning')
     if not payload:return dict(status='legacy_label_no_new_call')
     book=book or BOOK;signals=signals or SIGNALS;day=label['date']
@@ -187,7 +235,9 @@ def run(day, rows, states, *, model_id=PRO_MODEL):
         now=datetime.now(TZ);selected,seen=select_rows(day,rows,previous,now)
         source=learning.prepare(day,rows=selected)
         source['new_source_ids']=list(dict.fromkeys(s for r in source['items'] for s in r['source_ids'] if s not in seen))
-        if not source['new_source_ids']:return dict(status='no_new_learning_sources',day=day,model_calls=0)
+        if not source['new_source_ids']:
+            refresh_followups()
+            return dict(status='no_new_learning_sources',day=day,model_calls=0)
         previous_session=max((d for d in states if d<day),default=None)
         market={key:states.get(value) for key,value in [('state',day),('state_prev',previous_session)]}
         market={key:(None if value and value.get('source_observed_at') and stamp(value['source_observed_at'])>now else value)
@@ -197,7 +247,8 @@ def run(day, rows, states, *, model_id=PRO_MODEL):
         times += [stamp(value['source_observed_at']) for value in market.values() if value and value.get('source_observed_at')]
         cutoff=max(times).astimezone(TZ).isoformat() if times and proven else None
         read_at=datetime.now(TZ)
-        teaching=learning.read_teaching_context(BOOK,read_at,decision_day=day)['body']
+        from learning_notes import namespace_archive
+        teaching=namespace_archive(learning.read_teaching_context(BOOK,read_at,decision_day=day)['body'])
         try:
             result,usage=call(learning.PROMPT+'\n'+EXTRA+'\n当前带教摘录：\n'+teaching,
                 json.dumps(market,ensure_ascii=False)+'\n'+learning.format_input(source),max_tokens=20000,model_id=model_id)
@@ -206,7 +257,11 @@ def run(day, rows, states, *, model_id=PRO_MODEL):
             failure=dict(purpose=PURPOSE,model=model_id,part=1,error_type=type(error).__name__,reason=type(error).__name__)
             failure.update(getattr(error,'details',{}))
             partial['failures'].append(failure)
-            write(path,partial);raise
+            write(path,partial)
+            try:refresh_followups()
+            except (OSError,ValueError) as followup_error:
+                print(json.dumps(dict(status='market_followup_update_failed',error_type=type(followup_error).__name__)),flush=True)
+            raise
         saved=dict(day=day,model=model_id,result=result,usage=usage,source=source,
                    generated_at=datetime.now(TZ).isoformat(),teaching_read_at=read_at.isoformat(),input_cutoff=cutoff)
         partial['parts'].append(dict(purpose=PURPOSE,model=model_id,value=result,usage=usage,daily_learning=saved,

@@ -11,6 +11,22 @@ def daily_path(book, day):
     return Path(book).parent/'逐日'/f'{day}.md'
 
 
+def namespace_archive(body):
+    return re.sub(r'\b([JM])(\d+)\b',lambda m:f'旧档局部号{m[2]}({m[1]})',body,flags=re.ASCII)
+
+
+def teaching_for_history(body, day):
+    """Old local ref numbers and subsequently filled outcomes are not new sources."""
+    selected=[]
+    for section in re.split(r'(?=^## )',body,flags=re.M):
+        heading=section.split('\n',1)[0]
+        if re.match(r'## (?:方法卡|阶段框架|量能与卖法|黑话速查|Owner.*纠正)',heading):selected.append(section)
+        elif match:=re.match(r'## (\d{1,2})/(\d{1,2})新增',heading):
+            date=f'{day[:4]}-{int(match[1]):02}-{int(match[2]):02}'
+            if date<day:selected.append(section)
+    return '旧带教仅供理解方法；旧档局部号不能作为本次source_refs。事后行情案例与命中统计不进入历史解读输入。\n'+namespace_archive('\n'.join(selected))
+
+
 def market_context(day):
     path=HERE.parent/'tournament/env_features.parquet'
     if not path.exists():return None
@@ -35,7 +51,7 @@ def market_lines(day, result):
     parts=[]
     for key,label,scale,suffix in [('turnover_yuan','成交额',1e12,'万亿'),('turnover_change_5d','较5日',.01,'%'),
             ('breadth','上涨家数占比',.01,'%'),('up_count','涨停',1,'家'),('down_count','跌停',1,'家'),
-            ('max_height','最高板',1,'板'),('broken_limit_rate','炸板率',1,'%')]:
+            ('max_height','最高板',1,'板'),('broken_limit_rate','炸板率',.01,'%')]:
         value=state.get(key)
         if value is not None:parts.append(f'{label}{value/scale:.2f}{suffix}')
     lines.append('环境表收盘格：'+'；'.join(parts)+'。')
@@ -147,7 +163,7 @@ def reasoning_chain(item, lookup):
     """Later explanations are review evidence, not the original forecast's reason."""
     chain=item.get('reasoning_chain') or '原话未给理由。'
     support=[lookup[r] for r in item.get('source_refs',[]) if r in lookup]
-    cited=set(item.get('reasoning_source_refs',[]))|set(re.findall(r'\b[JM]\d+\b',chain))
+    cited=set(item.get('reasoning_source_refs',[]))|set(re.findall(r'\b[JM]\d+\b',chain,flags=re.ASCII))
     cutoff=max((stamp(r['published_at']) for r in support),default=None)
     if cited and (cutoff is None or any(r not in lookup or stamp(lookup[r]['published_at'])>cutoff for r in cited)):
         return '原话未给理由（模型混入后来的解释或未定位引用，留作复盘，不倒作发言时已明说）。'

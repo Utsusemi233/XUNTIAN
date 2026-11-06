@@ -118,11 +118,22 @@ def main():
     today=datetime.now(TZ).date().isoformat()
     note=HERE/'进度.md'
     old=note.read_text('utf8').splitlines() if note.exists() else []
+    same_today=bool(old and old[0].startswith(today))
+    previous_head=old[:3]
     if old and old[0].startswith(today):
         old=old[3:]
     update=[f'{today}｜已归档{coverage["rows"]:,}条，状态{len(states):,}日，标注{len(labels)}/{len(expected)}日（动作{actions:,}、预判{predictions:,}）；质量关{passed}：动作{action_rate:.1f}%、预判{prediction_rate:.1f}%，错归属{gate.get("wrong_speaker","待查")}。把握：高。',
             '明天：'+next_step,
             f'卡在哪：'+(gate.get('blocked_reason','')+'；' if missing_days else '')+f'{vm}条语音、{im}条图片消息缺原件。20:20当日标注后按P1放行条件接human-j，周五20:40周报。']
+    book=WORK/'trader/带教/J解读本.md'
+    cursor=re.search(r'^历史消化进度：.*$',book.read_text('utf-8-sig'),re.M) if book.exists() else None
+    if cursor:
+        data=f'；数据：归档{coverage["rows"]:,}条、完整标注{len(labels)}/{len(expected)}日'
+        if same_today and len(previous_head)==3 and ('历史' in previous_head[0] or '累计' in previous_head[0]):
+            update=[previous_head[0].split('；数据：',1)[0]+data,*previous_head[1:]]
+        else:
+            update[0]=f'{today}｜'+cursor[0]+data
+            update[1]='明天/接着：沿精华顶部历史游标继续逐日核读，复用已付费响应；过滤旧日不自动重试。'
     note.write_text('\n'.join(update+old)+'\n','utf8')
     if not missing_days:
         gate.pop('blocked_reason',None)

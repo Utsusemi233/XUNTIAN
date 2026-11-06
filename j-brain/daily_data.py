@@ -19,6 +19,13 @@ def main():
         result=subprocess.run([python,'-X','utf8',str(HERE/script),*arguments])
         if result.returncode:
             failures.append(script)
+    # The market owner produces the observations. Consume them on the existing
+    # daily schedule, including days when the separate paid model step fails.
+    from learning_followups import consume
+    try:
+        print(consume(HERE.parent/'trader/带教/J解读本.md'),flush=True)
+    except (OSError,ValueError):
+        failures.append('learning_followups')
     if failures:
         raise RuntimeError('未完成的数据步骤：'+','.join(failures))
 

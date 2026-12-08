@@ -1,0 +1,125 @@
+{
+  "samples": 50,
+  "received": 50,
+  "model": "mimo-v2.6-pro",
+  "thinking": "disabled",
+  "month_correct": 14,
+  "stock_correct": 12,
+  "month_p": 0.11058650771511916,
+  "stock_p": 0.2893323950118298,
+  "identifiable_warning": false,
+  "usage": [
+    {
+      "completion_tokens": 298,
+      "prompt_tokens": 12051,
+      "total_tokens": 12349,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 12032
+      }
+    },
+    {
+      "completion_tokens": 295,
+      "prompt_tokens": 12268,
+      "total_tokens": 12563,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 12160
+      }
+    },
+    {
+      "completion_tokens": 316,
+      "prompt_tokens": 12311,
+      "total_tokens": 12627,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 12288
+      }
+    },
+    {
+      "completion_tokens": 307,
+      "prompt_tokens": 11933,
+      "total_tokens": 12240,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2304
+      }
+    },
+    {
+      "completion_tokens": 287,
+      "prompt_tokens": 12039,
+      "total_tokens": 12326,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 12032
+      }
+    },
+    {
+      "completion_tokens": 250,
+      "prompt_tokens": 12083,
+      "total_tokens": 12333,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    {
+      "completion_tokens": 330,
+      "prompt_tokens": 12135,
+      "total_tokens": 12465,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    {
+      "completion_tokens": 246,
+      "prompt_tokens": 12176,
+      "total_tokens": 12422,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    {
+      "completion_tokens": 251,
+      "prompt_tokens": 12181,
+      "total_tokens": 12432,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    {
+      "completion_tokens": 311,
+      "prompt_tokens": 12163,
+      "total_tokens": 12474,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  ],
+  "interpretation": "此有限开发探针未发现超随机识别证据",
+  "limitation": "不证明模型未见历史；工作切分月2025-12仍未确证。"
+}

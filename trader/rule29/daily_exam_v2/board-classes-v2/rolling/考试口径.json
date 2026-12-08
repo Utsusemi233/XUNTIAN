@@ -1,0 +1,27 @@
+{
+  "formed_at": "2026-11-07T17:00:42.669618+08:00",
+  "rule": {
+    "version": "selected",
+    "score": 0.27655402040853644,
+    "parameters": {
+      "startup_confirmation": 2,
+      "retreat_share_drop": 0.2,
+      "grid_source": "指令 #29（重写版）附表｜2026-11-06 22:25（Claude 总监督）｜参数小表",
+      "reversal_sessions": 2,
+      "arbitrage_deadline": "10:00",
+      "volume_low": 0.8,
+      "volume_high": 1.3,
+      "mainline_top_n": null
+    },
+    "allowed_board_classes": [],
+    "scope": "按v30补充二采用只保留训练盈利板类的分类版；考试仍须按季度此前3年32组合重选参数"
+  },
+  "label": "考试期已看过1次",
+  "training": "每季此前3年，原32组合；每个候选从1000万元开始连续训练",
+  "choice": "年化净收益/日收盘最大回撤最大；同分沿原参数表顺序",
+  "account": "考试期同一资金账户跨季延续；每季参数用于当季新决定及持仓卖出判断，不清仓重置",
+  "source_cutoff": "2026-11-07T09:21:25.009029+08:00",
+  "end": "2026-10-30",
+  "fee_schedule_version": "cn-stock-transfer-20220429-v1",
+  "extended_from": "2026-06-30"
+}

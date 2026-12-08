@@ -1,0 +1,10 @@
+{
+  "status": "stopped_attention",
+  "version": "supp9-bold",
+  "through": "2026-03-09",
+  "sessions": 40,
+  "failed_days": 6,
+  "failure_rate": 0.15,
+  "warnings_count": 600,
+  "reason": "本版失败天数超过10%，仅停本版，另一版继续"
+}

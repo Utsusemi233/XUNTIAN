@@ -1,0 +1,20 @@
+{
+  "initial": 10000000.0,
+  "terminal": 10000000.0,
+  "total_return": 0.0,
+  "annual_return": 0.0,
+  "maximum_drawdown": 0.0,
+  "return_drawdown": null,
+  "fees": 0.0,
+  "dividends_gross": 0.0,
+  "unexplained_factor_events": 0,
+  "corporate_ambiguous_held_symbols": [],
+  "ending_positions": 0,
+  "sessions": 601,
+  "mean_stock_exposure": 0.0,
+  "fills": 0,
+  "buys": 0,
+  "sells": 0,
+  "t_plus_zero_fills": 0,
+  "open_positions": []
+}

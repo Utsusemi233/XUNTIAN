@@ -1,0 +1,13 @@
+{
+  "status": "running",
+  "through": "2026-01-08",
+  "sessions": 4,
+  "successful_sessions": 4,
+  "failed_sessions": 0,
+  "warnings_count": 13,
+  "day_warnings_count": 3,
+  "equity": 10000000,
+  "trades": 0,
+  "last_error": null,
+  "updated_at": "2026-11-09T15:08:13.021160+08:00"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "bounded_segment_complete",
+  "through": "2026-01-30",
+  "sessions": 20,
+  "model_calls": 122,
+  "supervision": {
+    "at": "2026-11-14T22:50:47.749897+08:00",
+    "alive": false,
+    "heartbeat_age_seconds": 252918.055742,
+    "status": "停滞"
+  }
+}

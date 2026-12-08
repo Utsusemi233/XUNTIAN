@@ -1,0 +1,12 @@
+{
+  "end": "2026-11-06",
+  "frozen_prefix_end": "2026-06-30",
+  "source_cutoff": "2026-11-08T09:05:58.546004+08:00",
+  "tail_sessions": 87,
+  "tail_labeled_sessions": 87,
+  "missing_label_days": [],
+  "extra_topics": 5811,
+  "decision_rows": 32860,
+  "extra_daily": "private\\research\\market-patterns-20261105\\forward\\observations\\2026-11-06T201026.json.gz",
+  "note": "原始日价及既有数组前缀逐项不变；尾段复用原reconstruct和已归档混合标签，缺标签不制造候选；额外完成日原价来自保留快照，因子只按已知前收除权参考衔接，不用当日收盘倒推"
+}

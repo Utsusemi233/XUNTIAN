@@ -1,0 +1,14 @@
+family,template,issued,predicted
+event,open_above_prev_close_2pct,38841,38841
+event,outperform_size50_5d,109291,109291
+sector,beats_all_a,4230,4230
+sector,remain_top10,14100,14100
+state,breadth_over_half,1410,1410
+state,chinext_beats_hs300_5d,1410,1410
+state,height_not_lower,1410,1410
+state,hs300_positive_5d,1410,1410
+state,limit_down_over_30,1410,1410
+state,limit_up_increase,1410,1410
+state,previous_limit_pool_positive,1410,1410
+state,turnover_increase,1410,1410
+stock,promote,101548,101548

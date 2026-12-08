@@ -1,0 +1,19 @@
+{
+  "initial": 10000000.0,
+  "terminal": 7017519.430000001,
+  "total_return": -0.2982480569999999,
+  "annual_return": -0.11190913604859376,
+  "maximum_drawdown": 0.39103793916895624,
+  "return_drawdown": -0.2861848553274035,
+  "book": "hold-510300",
+  "instrument_kind": "ETF",
+  "symbols": [
+    "SH510300"
+  ],
+  "fees": 12982.57,
+  "dividends_gross": 399085.4,
+  "fills": 1,
+  "no_t_plus_zero_sells": true,
+  "scope": "existing raw daily bars, initial buy and hold, no calendar rotation",
+  "industry_universe_complete": null
+}

@@ -1,0 +1,26 @@
+{
+  "status": "running_with_errors",
+  "through": "2026-10-14",
+  "sessions": 186,
+  "successful_sessions": 181,
+  "failed_sessions": 5,
+  "warnings_count": 1225,
+  "day_warnings_count": 3,
+  "equity": 9785424.176262507,
+  "trades": 24,
+  "last_error": null,
+  "updated_at": "2026-11-13T03:17:02.778983+08:00",
+  "supervision": {
+    "at": "2026-11-14T00:27:47.500574+08:00",
+    "alive": false,
+    "heartbeat_age_seconds": 59.133426,
+    "status": "exited"
+  },
+  "resumed_at": "2026-11-14T00:27:49.128857+08:00",
+  "pid": 80768,
+  "resource_pause": {
+    "reason": "MiMo余额不足（HTTP 402），保留最后CLOSE；15分钟后自动尝试同账接续",
+    "at": "2026-11-13T14:21:23.621697+08:00",
+    "retry_after": "2026-11-13T14:36:23.621697+08:00"
+  }
+}

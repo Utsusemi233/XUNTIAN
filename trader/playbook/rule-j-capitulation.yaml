@@ -1,0 +1,30 @@
+version: v1-fixed-before-exam
+development:
+- '2020-08-03'
+- '2023-12-31'
+exam:
+- '2024-01-01'
+- '2026-10-30'
+parameter_policy: fixed before reading exam trade outcomes; no threshold search
+entry: next_session_open
+max_open_gap: 0.03
+take_profit_pct: null
+entry_opening_limit: void
+fee_per_side: 0.001
+exit_clock: close condition -> following session open; T+1
+status: ungraded
+pattern_id: rule-j-capitulation
+name: 放量出清
+sleeve: medium
+max_holding_sessions: 20
+trigger:
+  prior_day_drawdown_from_high120_max: -0.25
+  amount_to_inclusive60_min: 2.0
+  close_above_low_min_exclusive: 0.03
+stop_loss_pct: null
+exit_rules:
+- close below signal-day low
+- 20 completed holding sessions
+requires:
+- actual_OHLC_amount
+target_weight: 0.1

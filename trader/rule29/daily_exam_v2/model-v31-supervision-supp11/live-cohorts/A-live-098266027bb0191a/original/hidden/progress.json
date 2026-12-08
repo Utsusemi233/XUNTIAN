@@ -1,0 +1,44 @@
+{
+  "status": "waiting_resource",
+  "through": "2026-01-06",
+  "sessions": 2,
+  "model_calls": 17,
+  "compiler_version": "A-live-098266027bb0191a",
+  "compiler_components": {
+    "conditions.py": "460e05cd415d6e14c8535a0d3f8689233b8816cd9af226b6ba355e94f72985a3",
+    "entry_pricing.py": "de6ae7db869f2e76f8e4f795d632ca8d9d1364b13aa9addd2eb327ba9dff369d",
+    "execution_compiler.py": "c1868eee07de4229371bb40d57ab55096ca31dfa61ad1b18c04aba3b9a769427",
+    "intraday.py": "114e59024070331f7ad14745ccfdc31872a966531d23bcdd18bef7d914cd4855",
+    "named_screenplay.py": "8f6e4b314cc2c7872846a6eaacdbd8323fc86bf0085183a35a54b2aa508480de",
+    "screenplay.py": "54e21540a5715a6265fa3cc4bba00cad40f990126b4e6eaebf2591cf391b727b",
+    "sell_by_entry.py": "5063ed078e141f8b8492359ad7feb746832f5af2c027f2894aced0e0fb8fd64d",
+    "stance_positions.py": "5ac6a16e19c29323d2e90e8f6492904095b589156f0b18af8e785f18f1f2d40d"
+  },
+  "rule_day": "2026-11-13",
+  "failed_sessions": 0,
+  "trades": 0,
+  "failure_window": {
+    "baseline_sessions": 0,
+    "sample_sessions": 2,
+    "failed_days": 0,
+    "failure_rate": 0.0,
+    "historical_failed_days": 0
+  },
+  "supervision": {
+    "at": "2026-11-14T22:50:47.749897+08:00",
+    "alive": false,
+    "heartbeat_age_seconds": 59.013504,
+    "status": "exited"
+  },
+  "resumed_at": "2026-11-14T22:49:49.423957+08:00",
+  "pid": 19692,
+  "role": "original",
+  "repeat": 1,
+  "exam_compiler_hash": "A-live-098266027bb0191a",
+  "exam_snapshot_sha256": "e30e5e6a2234f5f1f4e174c142a146840aa5b4eba2c344bfc457155113799e00",
+  "resource_pause": {
+    "reason": "MiMo余额不足（HTTP 402），保留最后CLOSE；60分钟后自动尝试同账接续",
+    "at": "2026-11-14T22:49:55.231227+08:00",
+    "retry_after": "2026-11-14T23:49:55.231227+08:00"
+  }
+}

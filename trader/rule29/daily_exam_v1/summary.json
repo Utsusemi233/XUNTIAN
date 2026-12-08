@@ -1,0 +1,22 @@
+{
+  "initial": 10000000.0,
+  "terminal": 3370999.6898499983,
+  "total_return": -0.6629000310150002,
+  "annual_return": -0.35335955490425897,
+  "maximum_drawdown": 0.7454914080836528,
+  "return_drawdown": -0.47399547610159437,
+  "fees": 574235.6999999987,
+  "dividends_gross": 20921.98985,
+  "unexplained_factor_events": 8,
+  "corporate_ambiguous_held_symbols": [
+    "SZ300125",
+    "SZ301117"
+  ],
+  "ending_positions": 10,
+  "sessions": 601,
+  "mean_stock_exposure": 0.4162042036696066,
+  "fills": 790,
+  "buys": 321,
+  "sells": 469,
+  "t_plus_zero_fills": 0
+}

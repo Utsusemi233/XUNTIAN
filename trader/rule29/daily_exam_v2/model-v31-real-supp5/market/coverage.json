@@ -1,0 +1,1083 @@
+{
+  "status": "complete",
+  "requested_stockdays": 8083,
+  "processed_stockdays": 8083,
+  "active_stockdays": 8083,
+  "readable_stockdays": 8073,
+  "coverage": 0.9987628355808487,
+  "confirmed_coverage": 0.9987628355808487,
+  "by_day": {
+    "2026-01-05": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-06": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-07": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-08": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-09": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-12": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-13": {
+      "requested": 40,
+      "readable": 39,
+      "confirmed_coverage": 0.975
+    },
+    "2026-01-14": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-15": {
+      "requested": 41,
+      "readable": 40,
+      "confirmed_coverage": 0.975609756097561
+    },
+    "2026-01-16": {
+      "requested": 39,
+      "readable": 38,
+      "confirmed_coverage": 0.9743589743589743
+    },
+    "2026-01-19": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-20": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-21": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-22": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-23": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-26": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-27": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-28": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-29": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-01-30": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-02-02": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-02-03": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-02-04": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-02-05": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-02-06": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-02-09": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-02-10": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-02-11": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-02-12": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-02-13": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-02-24": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-02-25": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-02-26": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-02-27": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-02": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-03": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-04": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-05": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-06": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-09": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-10": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-11": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-12": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-13": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-16": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-17": {
+      "requested": 40,
+      "readable": 39,
+      "confirmed_coverage": 0.975
+    },
+    "2026-03-18": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-19": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-20": {
+      "requested": 42,
+      "readable": 41,
+      "confirmed_coverage": 0.9761904761904762
+    },
+    "2026-03-23": {
+      "requested": 42,
+      "readable": 41,
+      "confirmed_coverage": 0.9761904761904762
+    },
+    "2026-03-24": {
+      "requested": 42,
+      "readable": 41,
+      "confirmed_coverage": 0.9761904761904762
+    },
+    "2026-03-25": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-26": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-27": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-30": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-03-31": {
+      "requested": 39,
+      "readable": 38,
+      "confirmed_coverage": 0.9743589743589743
+    },
+    "2026-04-01": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-02": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-03": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-07": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-08": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-09": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-10": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-13": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-14": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-15": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-16": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-17": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-20": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-21": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-22": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-23": {
+      "requested": 37,
+      "readable": 37,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-24": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-27": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-28": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-29": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-04-30": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-06": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-07": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-08": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-11": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-12": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-13": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-14": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-15": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-18": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-19": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-20": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-21": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-22": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-25": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-26": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-27": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-28": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-05-29": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-01": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-02": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-03": {
+      "requested": 37,
+      "readable": 37,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-04": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-05": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-08": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-09": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-10": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-11": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-12": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-15": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-16": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-17": {
+      "requested": 41,
+      "readable": 40,
+      "confirmed_coverage": 0.975609756097561
+    },
+    "2026-06-18": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-22": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-23": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-24": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-25": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-26": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-29": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-06-30": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-01": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-02": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-03": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-06": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-07": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-08": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-09": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-10": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-13": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-14": {
+      "requested": 36,
+      "readable": 36,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-15": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-16": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-17": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-20": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-21": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-22": {
+      "requested": 37,
+      "readable": 37,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-23": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-24": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-27": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-28": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-29": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-30": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-07-31": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-03": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-04": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-05": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-06": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-07": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-10": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-11": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-12": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-13": {
+      "requested": 37,
+      "readable": 37,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-14": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-17": {
+      "requested": 37,
+      "readable": 37,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-18": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-19": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-20": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-21": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-24": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-25": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-26": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-27": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-28": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-08-31": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-01": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-02": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-03": {
+      "requested": 36,
+      "readable": 36,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-04": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-07": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-08": {
+      "requested": 37,
+      "readable": 37,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-09": {
+      "requested": 34,
+      "readable": 34,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-10": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-11": {
+      "requested": 36,
+      "readable": 36,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-14": {
+      "requested": 35,
+      "readable": 35,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-15": {
+      "requested": 36,
+      "readable": 36,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-16": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-17": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-18": {
+      "requested": 37,
+      "readable": 37,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-21": {
+      "requested": 37,
+      "readable": 37,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-22": {
+      "requested": 35,
+      "readable": 35,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-23": {
+      "requested": 35,
+      "readable": 35,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-24": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-28": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-29": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-09-30": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-08": {
+      "requested": 37,
+      "readable": 36,
+      "confirmed_coverage": 0.972972972972973
+    },
+    "2026-10-09": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-12": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-13": {
+      "requested": 38,
+      "readable": 38,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-14": {
+      "requested": 35,
+      "readable": 35,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-15": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-16": {
+      "requested": 37,
+      "readable": 37,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-19": {
+      "requested": 40,
+      "readable": 40,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-20": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-21": {
+      "requested": 39,
+      "readable": 39,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-22": {
+      "requested": 37,
+      "readable": 37,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-23": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-26": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-27": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-28": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-29": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-10-30": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-11-02": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-11-03": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-11-04": {
+      "requested": 42,
+      "readable": 42,
+      "confirmed_coverage": 1.0
+    },
+    "2026-11-05": {
+      "requested": 41,
+      "readable": 41,
+      "confirmed_coverage": 1.0
+    },
+    "2026-11-06": {
+      "requested": 36,
+      "readable": 36,
+      "confirmed_coverage": 1.0
+    }
+  },
+  "nontrading_stockdays": 0,
+  "intervals": {
+    "1": 2133,
+    "5": 5940
+  },
+  "failed": [
+    {
+      "symbol": "SZ300986",
+      "day": "2026-01-13",
+      "reason": "incomplete_or_raw_close_mismatch"
+    },
+    {
+      "symbol": "SZ301171",
+      "day": "2026-01-15",
+      "reason": "incomplete_or_raw_close_mismatch"
+    },
+    {
+      "symbol": "SZ002131",
+      "day": "2026-01-16",
+      "reason": "incomplete_or_raw_close_mismatch"
+    },
+    {
+      "symbol": "SZ002310",
+      "day": "2026-03-17",
+      "reason": "empty_native_day"
+    },
+    {
+      "symbol": "SZ002310",
+      "day": "2026-03-20",
+      "reason": "empty_native_day"
+    },
+    {
+      "symbol": "SZ002310",
+      "day": "2026-03-23",
+      "reason": "empty_native_day"
+    },
+    {
+      "symbol": "SZ002310",
+      "day": "2026-03-24",
+      "reason": "empty_native_day"
+    },
+    {
+      "symbol": "SZ002310",
+      "day": "2026-03-31",
+      "reason": "empty_native_day"
+    },
+    {
+      "symbol": "SH688256",
+      "day": "2026-06-17",
+      "reason": "empty_native_day"
+    },
+    {
+      "symbol": "SZ002388",
+      "day": "2026-10-08",
+      "reason": "empty_native_day"
+    }
+  ]
+}

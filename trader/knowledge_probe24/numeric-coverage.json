@@ -1,0 +1,12 @@
+{
+  "months": 22,
+  "questions": 66,
+  "answers": 66,
+  "symbol_month_details": 242,
+  "missing_month_end_values": [],
+  "calendar": "E:\\XUNTIAN\\workspace\\private\\research\\tool-assessment\\20261104_qq922829084\\updated\\github_packages\\xu-duqing_investment_data\\2026-11-04\\provider\\calendars\\day.txt",
+  "local_price_source": "E:\\XUNTIAN\\workspace\\tournament\\midline19\\bars.parquet",
+  "name_mapping": "E:/XUNTIAN/workspace/tournament/long_inputs.py::INDEX",
+  "return_definition": "月末收盘 / 上月末收盘 - 1；并列按点位精确比例比较",
+  "no_lookahead": "historical observed_at is retrieval time, not point-in-time archive"
+}

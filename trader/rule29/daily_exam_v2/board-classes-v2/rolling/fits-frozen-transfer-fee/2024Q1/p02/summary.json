@@ -1,0 +1,144 @@
+{
+  "scope": "fixed p00 full continuous 2021-2023 research account, previously seen training data",
+  "start": "2021-01-04",
+  "end": "2023-12-29",
+  "sessions": 727,
+  "parameters": {
+    "startup_confirmation": 2,
+    "retreat_share_drop": 0.2,
+    "grid_source": "指令 #29（重写版）附表｜2026-11-06 22:25（Claude 总监督）｜参数小表",
+    "reversal_sessions": 2,
+    "arbitrage_deadline": "10:30",
+    "volume_low": 0.8,
+    "volume_high": 1.3,
+    "mainline_top_n": null
+  },
+  "parameter_schedule": [
+    {
+      "from_day": "2021-01-04",
+      "parameter_id": "p02",
+      "parameters": {
+        "startup_confirmation": 2,
+        "retreat_share_drop": 0.2,
+        "grid_source": "指令 #29（重写版）附表｜2026-11-06 22:25（Claude 总监督）｜参数小表",
+        "reversal_sessions": 2,
+        "arbitrage_deadline": "10:30",
+        "volume_low": 0.8,
+        "volume_high": 1.3,
+        "mainline_top_n": null
+      }
+    }
+  ],
+  "initial_cash": 10000000.0,
+  "terminal_equity": 10756516.327015214,
+  "net_return": 0.07565163270152131,
+  "annualized_return": 0.024738151046405754,
+  "max_drawdown": 0.08910890870457278,
+  "candidate_count": 15141,
+  "candidate_counts": {
+    "board_relay": 2237,
+    "ice_repair_first_board": 3217,
+    "midline_good_price": 3217,
+    "divergence_dip": 3217,
+    "ordinary_tail": 3217,
+    "floor_rebound_arbitrage": 36
+  },
+  "eligible_signal_close_plans": 1079,
+  "eligible_by_type": {
+    "board_relay": 717,
+    "ordinary_tail": 300,
+    "divergence_dip": 42,
+    "floor_rebound_arbitrage": 10,
+    "midline_good_price": 8,
+    "ice_repair_first_board": 2
+  },
+  "triggers": {
+    "ordinary_tail": 179,
+    "divergence_dip": 42,
+    "floor_rebound_arbitrage": 7,
+    "midline_good_price": 4
+  },
+  "order_statuses": {
+    "filled": 277,
+    "superseded": 4,
+    "expired": 938,
+    "cancelled": 2
+  },
+  "buy_fills": 139,
+  "sell_fills": 138,
+  "buy_fills_by_type": {
+    "尾盘买/低吸套利": 111,
+    "分歧低吸": 24,
+    "中线好价格": 4
+  },
+  "fees": 596551.68,
+  "gross_dividend_claims": 31105.0,
+  "ending_positions": [
+    {
+      "symbol": "SZ002861",
+      "sleeve": "medium",
+      "quantity": 75800.0,
+      "cost": 818194.43,
+      "average_cost": 10.794121767810028,
+      "sellable": 75800.0,
+      "mark": 14.819999960622889,
+      "market_value": 1123355.997015215,
+      "mark_known_at": "2023-12-29T15:00:00+08:00",
+      "day": "2023-12-29"
+    }
+  ],
+  "ending_cash": 9633160.329999998,
+  "ending_receivable": 0,
+  "missing_source_windows": 16,
+  "missing_source_stockdays": 16,
+  "native_source_windows": 2152,
+  "failure_observations": {
+    "whole_order_exceeds_observed_volume": 273,
+    "one_tick_not_crossed": 62316,
+    "missing_price_limit": 1212,
+    "missing_prior5_amount": 1189,
+    "sealed_lower_limit": 659,
+    "limit_outside_daily_band": 143081,
+    "sealed_upper_limit": 185
+  },
+  "T1_violations": 0,
+  "price_or_clock_violations": 0,
+  "consumer_calls": {
+    "RevisionPolicy.entry_rows": 727,
+    "production.enrich": 232,
+    "bridge.trader_candidates": 232,
+    "rule_trader.propose_actions": 202,
+    "ledger.queue_decision": 1194,
+    "intraday._size": 209192,
+    "intraday.match_price": 206791,
+    "Ledger._fill": 277,
+    "RevisionPolicy.sell_decision": 33938
+  },
+  "incomplete_buy_types": {
+    "ordinary_tail": "逐笔分歧回流/轮动预案、窗口限价及次晨卖法已接；无当时预期和目标记录的历史资格仍未知，未做全候选枚举。",
+    "ice_repair_first_board": "节点先后、首板触发及晋级/断板卖法已接；冰点/回暖节点语义仍须具体带读，未将人工例证节点当历史识别结果。",
+    "midline_good_price": "逐笔价格与长期结构谓词已接，未默认MA250；新仓好价格和长期结构锚的语义仍待带读，未将前日低点例证推广为通用规则。"
+  },
+  "auction_branch": "no genuine dated auction expectation; inactive",
+  "model_calls": 0,
+  "parameter_fits": 0,
+  "test_period_account_runs": 0,
+  "training_account_runs": 1,
+  "source_cutoff": "2026-11-07T09:21:25.009029+08:00",
+  "profit_scope": "net marked account including unsold inventory; research price bounds, not live executable performance",
+  "fee_assumption": "original frozen commission .0003 min5, transfer .00001, historical stamp step and .001 slippage; pre-2022-07-01 retains old assumption, not a new tariff certification",
+  "continuation": null,
+  "failure_observation_scope": "all sessions",
+  "order_failures_by_final_reason": {
+    "missing_prior5_amount": 11,
+    "missing_price_limit": 6,
+    "one_tick_not_crossed": 310,
+    "sealed_lower_limit": 8,
+    "limit_outside_daily_band": 603,
+    "morning_deadline_breakeven_attempt": 5,
+    "sealed_upper_limit": 1
+  },
+  "missing_daily_price_observations": 5,
+  "ending_stale_marks": [],
+  "reused_trade_bar_audit_not_exported": 0
+}

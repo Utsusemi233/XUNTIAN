@@ -1,0 +1,92 @@
+{
+  "replay": {
+    "day": "2026-11-10",
+    "passed": true,
+    "checks": [
+      {
+        "cutoff": "2026-11-10T09:31:11.879689+08:00",
+        "mode": "truncate",
+        "passed": true,
+        "recognition": 2,
+        "trades": 0,
+        "baseline_sha256": "dff2c6c3021bdb0660c9098bfde5cced782d606fd50c83be683e4d4b101772f0",
+        "changed_parts": []
+      },
+      {
+        "cutoff": "2026-11-10T09:31:11.879689+08:00",
+        "mode": "perturb",
+        "passed": true,
+        "recognition": 2,
+        "trades": 0,
+        "baseline_sha256": "dff2c6c3021bdb0660c9098bfde5cced782d606fd50c83be683e4d4b101772f0",
+        "changed_parts": []
+      },
+      {
+        "cutoff": "2026-11-10T09:33:10.613388+08:00",
+        "mode": "truncate",
+        "passed": true,
+        "recognition": 2,
+        "trades": 2,
+        "baseline_sha256": "909d56a3c21a6c6d719932536a248f79a705134fd1b463114cb9a36b907b3149",
+        "changed_parts": []
+      },
+      {
+        "cutoff": "2026-11-10T09:33:10.613388+08:00",
+        "mode": "perturb",
+        "passed": true,
+        "recognition": 2,
+        "trades": 2,
+        "baseline_sha256": "909d56a3c21a6c6d719932536a248f79a705134fd1b463114cb9a36b907b3149",
+        "changed_parts": []
+      },
+      {
+        "cutoff": "2026-11-10T10:33:14.137887+08:00",
+        "mode": "truncate",
+        "passed": true,
+        "recognition": 2,
+        "trades": 3,
+        "baseline_sha256": "e3d5cd52f4e50e04898a6be09471c45396ea58b57ede76f31179d543f7a53526",
+        "changed_parts": []
+      },
+      {
+        "cutoff": "2026-11-10T10:33:14.137887+08:00",
+        "mode": "perturb",
+        "passed": true,
+        "recognition": 2,
+        "trades": 3,
+        "baseline_sha256": "e3d5cd52f4e50e04898a6be09471c45396ea58b57ede76f31179d543f7a53526",
+        "changed_parts": []
+      }
+    ],
+    "actual_trade_count": 3,
+    "account_writes": 0,
+    "model_calls": 0,
+    "scope": "固定当时预案/开盘库存；归档接收时钟后的原始价量截断/扰动，经同一polls与共享撮合器比较截止前认法、订单、成交；不声称检验模型训练知识或当时预案本身"
+  },
+  "auction": {
+    "day": "2026-11-10",
+    "status": "pending_next_session_close",
+    "next_session": null,
+    "groups": [
+      {
+        "symbol": "SH603660",
+        "group": "认对且买",
+        "auction_price": 10.1,
+        "auction_amount": 21141320.0,
+        "received_at": "2026-11-10T09:25:04.053788+08:00",
+        "next_close_return": null
+      },
+      {
+        "symbol": "SZ000823",
+        "group": "认对未买",
+        "auction_price": 18.99,
+        "auction_amount": 119505969.0,
+        "received_at": "2026-11-10T09:25:04.053788+08:00",
+        "next_close_return": null
+      }
+    ],
+    "missing_auction": [],
+    "definition": "认对=当日认法匹配且收盘未失效，不等于故事因果为真；使用自存09:25验证回执，未以9:31开盘代理填缺",
+    "account_writes": 0
+  }
+}

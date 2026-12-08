@@ -1,0 +1,30 @@
+version: v1-fixed-before-exam
+development:
+- '2020-08-03'
+- '2023-12-31'
+exam:
+- '2024-01-01'
+- '2026-10-30'
+parameter_policy: fixed before reading exam trade outcomes; no threshold search
+entry: next_session_open
+max_open_gap: 0.03
+take_profit_pct: null
+entry_opening_limit: void
+fee_per_side: 0.001
+exit_clock: close condition -> following session open; T+1
+status: ungraded
+pattern_id: prosperity-trend
+name: 景气+趋势
+sleeve: medium
+max_holding_sessions: 60
+trigger:
+  median_latest_disclosed_parent_profit_yoy_min_exclusive: 0.2
+  close_above_ma60: true
+stop_loss_pct: null
+exit_rules:
+- close below MA60
+- 60 completed holding sessions
+requires:
+- dated_CSRC_sector_proxy
+- parent_profit_versions
+target_weight: 0.1

@@ -1,0 +1,30 @@
+version: v1-fixed-before-exam
+development:
+- '2020-08-03'
+- '2023-12-31'
+exam:
+- '2024-01-01'
+- '2026-10-30'
+parameter_policy: fixed before reading exam trade outcomes; no threshold search
+entry: next_session_open
+max_open_gap: 0.03
+take_profit_pct: null
+entry_opening_limit: void
+fee_per_side: 0.001
+exit_clock: close condition -> following session open; T+1
+status: ungraded
+pattern_id: index-gates
+name: 指数关口
+sleeve: core
+max_holding_sessions: null
+trigger:
+  reduce: HS300 close < previous 60-session low
+  restore: close>=inclusive MA20
+stop_loss_pct: null
+exit_rules:
+- reduce core cap by half on break; restore after MA20 recovery; hard risk caps still
+  apply
+requires:
+- allocation_book
+role: allocation_overlay
+target_weight: 0.6

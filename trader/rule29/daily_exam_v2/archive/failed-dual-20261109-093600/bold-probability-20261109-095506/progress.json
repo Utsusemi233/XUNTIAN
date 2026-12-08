@@ -1,0 +1,19 @@
+{
+  "status": "running_with_errors",
+  "through": "2026-01-05",
+  "sessions": 1,
+  "successful_sessions": 0,
+  "failed_sessions": 1,
+  "equity": 10000000,
+  "trades": 0,
+  "last_error": {
+    "day": "2026-01-05",
+    "status": "skipped_error",
+    "error_type": "ValueError",
+    "message": "盘中原稿转写失败：['Converted probability differs from its original prose percentage']",
+    "traceback": "Traceback (most recent call last):\n  File \"E:\\XUNTIAN\\workspace\\trader\\rule29\\model_exam.py\", line 433, in run_exam\n    try:review=self.run_session(t,day,reader,review)\n               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\XUNTIAN\\workspace\\trader\\rule29\\model_exam.py\", line 422, in run_session\n    if at in points:self.revision(t,at)\n                    ~~~~~~~~~~~~~^^^^^^\n  File \"E:\\XUNTIAN\\workspace\\trader\\rule29\\model_six_exam.py\", line 192, in revision\n    else:raise ValueError('盘中原稿转写失败：'+repr(errors))\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: 盘中原稿转写失败：['Converted probability differs from its original prose percentage']\n",
+    "at": "2026-11-09T09:52:08.611132+08:00",
+    "scope": "保留已成交及原持仓，撤销未成交当日单；错误不作为模型主动空仓"
+  },
+  "updated_at": "2026-11-09T09:52:08.621786+08:00"
+}

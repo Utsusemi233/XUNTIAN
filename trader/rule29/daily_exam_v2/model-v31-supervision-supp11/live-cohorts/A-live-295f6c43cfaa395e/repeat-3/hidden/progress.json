@@ -1,0 +1,27 @@
+{
+  "status": "day_committed",
+  "through": "2026-01-22",
+  "sessions": 14,
+  "model_calls": 97,
+  "compiler_version": "A-live-295f6c43cfaa395e",
+  "compiler_components": {
+    "execution_compiler.py": "c1868eee07de4229371bb40d57ab55096ca31dfa61ad1b18c04aba3b9a769427",
+    "named_screenplay.py": "afb5ff03d79c62bb395cc56ed2add0ade958f8714beb0952d2c376b806eb2458",
+    "entry_pricing.py": "de6ae7db869f2e76f8e4f795d632ca8d9d1364b13aa9addd2eb327ba9dff369d",
+    "stance_positions.py": "5ac6a16e19c29323d2e90e8f6492904095b589156f0b18af8e785f18f1f2d40d",
+    "sell_by_entry.py": "743c239bfaf030b7dc29fc36611f45f8019296cc333f94cb566a12e08a4ff57f",
+    "conditions.py": "460e05cd415d6e14c8535a0d3f8689233b8816cd9af226b6ba355e94f72985a3",
+    "screenplay.py": "0302fb497871efe491cc6212cc69a4fc29341d0adf020b4bf8923dfb2ae5e639",
+    "intraday.py": "114e59024070331f7ad14745ccfdc31872a966531d23bcdd18bef7d914cd4855"
+  },
+  "rule_day": "2026-11-13",
+  "failed_sessions": 1,
+  "trades": 0,
+  "failure_window": {
+    "baseline_sessions": 0,
+    "sample_sessions": 14,
+    "failed_days": 1,
+    "failure_rate": 0.07142857142857142,
+    "historical_failed_days": 0
+  }
+}

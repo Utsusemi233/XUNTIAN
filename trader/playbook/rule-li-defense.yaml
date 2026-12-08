@@ -1,0 +1,32 @@
+version: v1-fixed-before-exam
+development:
+- '2020-08-03'
+- '2023-12-31'
+exam:
+- '2024-01-01'
+- '2026-10-30'
+parameter_policy: fixed before reading exam trade outcomes; no threshold search
+entry: next_session_open
+max_open_gap: 0.03
+take_profit_pct: null
+entry_opening_limit: void
+fee_per_side: 0.001
+exit_clock: close condition -> following session open; T+1
+status: ungraded
+pattern_id: rule-li-defense
+name: 进攻转防御
+sleeve: core
+max_holding_sessions: null
+trigger:
+  us10y_change5_bp_min: 15.0
+  brent_change5_min: 0.08
+  external_combination: OR
+  turnover5_below60: true
+stop_loss_pct: null
+exit_rules:
+- switch 510300/515080/cash under core hard caps; unknown preserves prior state
+requires:
+- historical_external_publication_clocks
+- allocation_book
+role: allocation_switch
+target_weight: 0.6

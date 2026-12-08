@@ -3,11 +3,52 @@ import argparse
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 import json
+import os
 from pathlib import Path
 import time
+from urllib.error import HTTPError
 from urllib.request import Request, ProxyHandler, build_opener
 
 from data_pipeline import HERE, DB, GROUPS, jsonl, stamp, read, write, ingest
+
+
+def _reload_expired_token(security_path, rejected_token):
+    """Ask QCE's existing config watcher to rotate an expired local token."""
+    path=Path(security_path)
+    if read(path)['accessToken']!=rejected_token:return
+    # Official SecurityManager.load_config rotates expired tokens. Do not edit
+    # the token, expiry, secret key, whitelist, or authentication settings.
+    stat=path.stat()
+    os.utime(path,ns=(stat.st_atime_ns,time.time_ns()))
+    for _ in range(10):
+        time.sleep(.2)
+        try:
+            if read(path)['accessToken']!=rejected_token:return
+        except (OSError,json.JSONDecodeError):
+            continue
+    raise RuntimeError('QCE未完成过期令牌热加载；保留失败状态')
+
+
+def _qce_call(opener,security_path,route,body=None):
+    for attempt in range(2):
+        token=read(security_path)['accessToken']
+        request=Request('http://127.0.0.1:40653'+route,
+            data=json.dumps(body).encode('utf8') if body is not None else None,
+            headers={'Authorization':'Bearer '+token,'Content-Type':'application/json'},
+            method='POST' if body is not None else 'GET')
+        try:
+            with opener.open(request,timeout=40) as stream:response=json.load(stream)
+        except HTTPError as error:
+            try:
+                if attempt or error.code!=403:raise
+                try:code=json.load(error).get('error',{}).get('code')
+                except (ValueError,AttributeError):raise error
+                if code!='TOKEN_EXPIRED':raise error
+            finally:error.close()
+            _reload_expired_token(security_path,token)
+            continue
+        if not response.get('success'):raise RuntimeError('QCE请求失败')
+        return response['data']
 
 
 def incremental_windows(latest,state,groups,now):
@@ -27,18 +68,9 @@ def run(*,audio_gaps=False,groups=None):
     groups=GROUPS if groups is None else set(groups)
     if not groups<=GROUPS:raise ValueError('采集范围不是既有J群')
     config=read(DB.parent/'runtime-config.json')
-    token=read(config['qceSecurityPath'])['accessToken']
     opener=build_opener(ProxyHandler({}))
     def call(route,body=None):
-        request=Request('http://127.0.0.1:40653'+route,
-            data=json.dumps(body).encode('utf8') if body is not None else None,
-            headers={'Authorization':'Bearer '+token,'Content-Type':'application/json'},
-            method='POST' if body is not None else 'GET')
-        with opener.open(request,timeout=40) as f:
-            response=json.load(f)
-        if not response.get('success'):
-            raise RuntimeError('QCE请求失败')
-        return response['data']
+        return _qce_call(opener,config['qceSecurityPath'],route,body)
     windows={}
     now=datetime.now(timezone.utc)
     path=HERE/'data/capture_current.json'

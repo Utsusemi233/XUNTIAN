@@ -1,0 +1,74 @@
+{
+  "classes": {
+    "主升/领头板": {
+      "trades": 0,
+      "buys": 0,
+      "sells": 0,
+      "fees": 0.0,
+      "allocated_net_pnl": 0.0,
+      "sale_realized_net_pnl": 0.0,
+      "origin_realized_net_pnl": 0.0,
+      "unrealized_net_pnl": 0.0,
+      "economic_pnl_by_origin_buy_type": 0.0
+    },
+    "换手回封": {
+      "trades": 0,
+      "buys": 0,
+      "sells": 0,
+      "fees": 0.0,
+      "allocated_net_pnl": 0.0,
+      "sale_realized_net_pnl": 0.0,
+      "origin_realized_net_pnl": 0.0,
+      "unrealized_net_pnl": 0.0,
+      "economic_pnl_by_origin_buy_type": 0.0
+    },
+    "分歧低吸": {
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "fees": 1268.17,
+      "allocated_net_pnl": 138787.78405393608,
+      "sale_realized_net_pnl": 0.0,
+      "origin_realized_net_pnl": 0.0,
+      "unrealized_net_pnl": 138787.78405393608,
+      "economic_pnl_by_origin_buy_type": 138787.78405393608
+    },
+    "超预期追入": {
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "fees": 648.84,
+      "allocated_net_pnl": 94446.13552053964,
+      "sale_realized_net_pnl": 0.0,
+      "origin_realized_net_pnl": 0.0,
+      "unrealized_net_pnl": 94446.13552053964,
+      "economic_pnl_by_origin_buy_type": 94446.13552053964
+    },
+    "持仓卖出": {
+      "trades": 0,
+      "buys": 0,
+      "sells": 0,
+      "fees": 0.0,
+      "allocated_net_pnl": 0.0,
+      "sale_realized_net_pnl": 0.0,
+      "origin_realized_net_pnl": 0.0,
+      "unrealized_net_pnl": 0.0,
+      "economic_pnl_by_origin_buy_type": null
+    },
+    "其它/未明确": {
+      "trades": 0,
+      "buys": 0,
+      "sells": 0,
+      "fees": 0.0,
+      "allocated_net_pnl": 0.0,
+      "sale_realized_net_pnl": 0.0,
+      "origin_realized_net_pnl": 0.0,
+      "unrealized_net_pnl": 0.0,
+      "economic_pnl_by_origin_buy_type": 0.0
+    }
+  },
+  "allocated_total": 233233.91957447573,
+  "net_asset_pnl": 233233.91957447678,
+  "unallocated_corporate_or_cost_adjustments": 1.0477378964424133e-09,
+  "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+}

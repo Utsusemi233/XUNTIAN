@@ -1,0 +1,21 @@
+{
+  "status": "running_with_errors",
+  "through": "2026-04-15",
+  "sessions": 66,
+  "successful_sessions": 64,
+  "failed_sessions": 2,
+  "warnings_count": 1106,
+  "day_warnings_count": 57,
+  "equity": 11986533.32668237,
+  "trades": 91,
+  "last_error": null,
+  "updated_at": "2026-11-12T18:42:29.520577+08:00",
+  "supervision": {
+    "at": "2026-11-14T00:27:47.500574+08:00",
+    "alive": true,
+    "heartbeat_age_seconds": 59.128864,
+    "status": "running"
+  },
+  "resumed_at": "2026-11-14T00:26:49.370232+08:00",
+  "pid": 76460
+}

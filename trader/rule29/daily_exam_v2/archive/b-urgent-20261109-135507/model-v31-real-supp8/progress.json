@@ -1,0 +1,19 @@
+{
+  "status": "running_with_errors",
+  "through": "2026-02-27",
+  "sessions": 34,
+  "successful_sessions": 5,
+  "failed_sessions": 29,
+  "equity": 10000000,
+  "trades": 0,
+  "last_error": {
+    "at": "2026-11-09T13:45:15.066816+08:00",
+    "day": "2026-02-27",
+    "error_type": "ValueError",
+    "message": "Prose did not pass the one-rewrite fact/contradiction check: ['SZ002378引用容量643%，输入权益比例6.43106换算为643.11%（1表示100%）', '只修上述错误。新买股票最早下一交易日卖；反馈收益的正负号按输入逐项读，不把冲高机会当实际收益。各剧本保留至少1条支持字段的可编译认法，其余写仅人工参考。']",
+    "scope": "保留已成交及原持仓，撤销未成交当日单；错误不作为模型主动空仓",
+    "status": "skipped_error",
+    "traceback": "Traceback (most recent call last):\n  File \"E:\\XUNTIAN\\workspace\\trader\\rule29\\model_exam.py\", line 433, in run_exam\n    try:review=self.run_session(t,day,reader,review)\n               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\XUNTIAN\\workspace\\trader\\rule29\\model_exam.py\", line 409, in run_session\n    self.open();self.plan(t-1,day,review=review);self.before_session(t);self.day_open(t);self.current_t=t\n                ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\XUNTIAN\\workspace\\trader\\rule29\\model_real_exam.py\", line 252, in plan\n    if not accepted:raise ValueError('Prose did not pass the one-rewrite fact/contradiction check: '+repr(errors))\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Prose did not pass the one-rewrite fact/contradiction check: ['SZ002378引用容量643%，输入权益比例6.43106换算为643.11%（1表示100%）', '只修上述错误。新买股票最早下一交易日卖；反馈收益的正负号按输入逐项读，不把冲高机会当实际收益。各剧本保留至少1条支持字段的可编译认法，其余写仅人工参考。']\n"
+  },
+  "updated_at": "2026-11-09T13:45:15.097139+08:00"
+}

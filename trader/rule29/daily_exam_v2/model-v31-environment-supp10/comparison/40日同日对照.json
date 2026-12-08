@@ -1,0 +1,359 @@
+{
+  "status": "running",
+  "sessions": 40,
+  "through": "2026-03-09",
+  "expected_sessions": 203,
+  "hidden": {
+    "sessions": 40,
+    "net_return": 0.33965771288539237,
+    "equity": 13396577.128853925,
+    "max_drawdown": 0.10926370348211711,
+    "failed_days": 2,
+    "warnings": 637,
+    "trades": 54
+  },
+  "visible": {
+    "sessions": 40,
+    "net_return": -0.1086061358452266,
+    "equity": 8913938.641547734,
+    "max_drawdown": 0.23922377875006906,
+    "failed_days": 6,
+    "warnings": 600,
+    "trades": 41
+  },
+  "net_difference_yuan": -4482638.487306191,
+  "attribution": {
+    "prudence_gain_yuan": 272230.83454295073,
+    "missed_gain_yuan": 428504.5394496682,
+    "details": [
+      {
+        "day": "2026-01-05",
+        "symbol": "SZ002347",
+        "less_exposure_shares": 149900.0,
+        "executable_control_price": 13.29989993328886,
+        "control_order_ids": [
+          "2026-01-05-1000-supp6:S1:0",
+          "2026-01-05-bold-promote-SZ002347-0.2"
+        ],
+        "close": 13.13999955544877,
+        "prudence_gain_yuan": 23969.06663822953,
+        "missed_gain_yuan": 0.0
+      },
+      {
+        "day": "2026-01-05",
+        "symbol": "SH603667",
+        "less_exposure_shares": 12900.0,
+        "executable_control_price": 76.98,
+        "control_order_ids": [
+          "2026-01-05-1000-supp6:S1:1"
+        ],
+        "close": 74.20000124842127,
+        "prudence_gain_yuan": 35861.98389536563,
+        "missed_gain_yuan": 0.0
+      },
+      {
+        "day": "2026-01-06",
+        "symbol": "SH688258",
+        "less_exposure_shares": 20996.0,
+        "executable_control_price": 94.09214517050866,
+        "control_order_ids": [
+          "2026-01-06-1000-supp6:S1:1",
+          "2026-01-06-bold-promote-SH688258-0.2"
+        ],
+        "close": 100.1099947347346,
+        "prudence_gain_yuan": 0.0,
+        "missed_gain_yuan": 126350.76945048785
+      },
+      {
+        "day": "2026-01-06",
+        "symbol": "SZ300058",
+        "less_exposure_shares": 134500.0,
+        "executable_control_price": 13.448081784386616,
+        "control_order_ids": [
+          "2026-01-06-1000-supp6:S1:0",
+          "2026-01-06-bold-promote-SZ300058-0.2"
+        ],
+        "close": 13.659999652647956,
+        "prudence_gain_yuan": 0.0,
+        "missed_gain_yuan": 28502.95328115021
+      },
+      {
+        "day": "2026-01-06",
+        "symbol": "SZ300986",
+        "less_exposure_shares": 63200.0,
+        "executable_control_price": 15.910632911392405,
+        "control_order_ids": [
+          "2026-01-06-1000-supp6:S1:4",
+          "2026-01-06-bold-promote-SZ300986-0.2"
+        ],
+        "close": 16.100000035675563,
+        "prudence_gain_yuan": 0.0,
+        "missed_gain_yuan": 11968.002254695632
+      },
+      {
+        "day": "2026-01-06",
+        "symbol": "SZ300887",
+        "less_exposure_shares": 400.0,
+        "executable_control_price": 13.82,
+        "control_order_ids": [
+          "2026-01-06-1000-supp6:S1:3"
+        ],
+        "close": 13.819999899131354,
+        "prudence_gain_yuan": 4.034745870740153e-05,
+        "missed_gain_yuan": 0.0
+      },
+      {
+        "day": "2026-01-06",
+        "symbol": "SH603986",
+        "less_exposure_shares": 8200.0,
+        "executable_control_price": 241.4,
+        "control_order_ids": [
+          "2026-01-06-1000-supp6:S1:2",
+          "2026-01-06-bold-promote-SH603986-0.2"
+        ],
+        "close": 250.78001246208095,
+        "prudence_gain_yuan": 0.0,
+        "missed_gain_yuan": 76916.10218906372
+      },
+      {
+        "day": "2026-01-08",
+        "symbol": "SZ002195",
+        "less_exposure_shares": 110300.0,
+        "executable_control_price": 9.450743427017224,
+        "control_order_ids": [
+          "2026-01-08-named-plan:S2:5",
+          "2026-01-08-bold-promote-SZ002195-0.2"
+        ],
+        "close": 10.379999763098256,
+        "prudence_gain_yuan": 0.0,
+        "missed_gain_yuan": 102496.97386973782
+      },
+      {
+        "day": "2026-01-08",
+        "symbol": "SZ300058",
+        "less_exposure_shares": 100.0,
+        "executable_control_price": 14.01,
+        "control_order_ids": [
+          "2026-01-08-bold-promote-SZ300058-0.2"
+        ],
+        "close": 15.059999776072539,
+        "prudence_gain_yuan": 0.0,
+        "missed_gain_yuan": 104.99997760725392
+      },
+      {
+        "day": "2026-01-08",
+        "symbol": "SH603598",
+        "less_exposure_shares": 45100.0,
+        "executable_control_price": 22.99,
+        "control_order_ids": [
+          "2026-01-08-named-plan:S2:3"
+        ],
+        "close": 23.57000064865205,
+        "prudence_gain_yuan": 0.0,
+        "missed_gain_yuan": 26158.02925420759
+      },
+      {
+        "day": "2026-01-08",
+        "symbol": "SH600266",
+        "less_exposure_shares": 145300.0,
+        "executable_control_price": 7.16,
+        "control_order_ids": [
+          "2026-01-08-named-plan:S2:7"
+        ],
+        "close": 6.750000527991335,
+        "prudence_gain_yuan": 59572.92328285903,
+        "missed_gain_yuan": 0.0
+      },
+      {
+        "day": "2026-02-02",
+        "symbol": "SH688258",
+        "less_exposure_shares": 4590.0,
+        "executable_control_price": 154.01,
+        "control_order_ids": [
+          "2026-02-02-bold-promote-SH688258-0.2"
+        ],
+        "close": 142.99999233564773,
+        "prudence_gain_yuan": 50535.935179376866,
+        "missed_gain_yuan": 0.0
+      },
+      {
+        "day": "2026-02-04",
+        "symbol": "SZ002195",
+        "less_exposure_shares": 135600.0,
+        "executable_control_price": 10.35,
+        "control_order_ids": [
+          "2026-02-04-bold-promote-SZ002195-0.2"
+        ],
+        "close": 10.090000074376128,
+        "prudence_gain_yuan": 35255.98991459696,
+        "missed_gain_yuan": 0.0
+      },
+      {
+        "day": "2026-02-04",
+        "symbol": "SZ002471",
+        "less_exposure_shares": 400.0,
+        "executable_control_price": 9.365,
+        "control_order_ids": [
+          "2026-02-04-named-plan:S2:3",
+          "2026-02-04-bold-promote-SZ002471-0.2"
+        ],
+        "close": 9.09000034545875,
+        "prudence_gain_yuan": 109.9998618165003,
+        "missed_gain_yuan": 0.0
+      },
+      {
+        "day": "2026-02-04",
+        "symbol": "SZ002364",
+        "less_exposure_shares": 1900.0,
+        "executable_control_price": 33.34,
+        "control_order_ids": [
+          "2026-02-04-named-plan:S2:0"
+        ],
+        "close": 33.06999759969987,
+        "prudence_gain_yuan": 513.0045605702584,
+        "missed_gain_yuan": 0.0
+      },
+      {
+        "day": "2026-02-04",
+        "symbol": "SZ301182",
+        "less_exposure_shares": 900.0,
+        "executable_control_price": 51.42666666666667,
+        "control_order_ids": [
+          "2026-02-04-named-plan:S2:2",
+          "2026-02-04-bold-promote-SZ301182-0.2"
+        ],
+        "close": 51.00000061974616,
+        "prudence_gain_yuan": 383.9994422284583,
+        "missed_gain_yuan": 0.0
+      },
+      {
+        "day": "2026-02-05",
+        "symbol": "SH600986",
+        "less_exposure_shares": 4900.0,
+        "executable_control_price": 15.65,
+        "control_order_ids": [
+          "2026-02-05-1330-supp6:S3:1"
+        ],
+        "close": 15.519999834408472,
+        "prudence_gain_yuan": 637.0008113984912,
+        "missed_gain_yuan": 0.0
+      },
+      {
+        "day": "2026-02-11",
+        "symbol": "SZ000559",
+        "less_exposure_shares": 109000.0,
+        "executable_control_price": 19.77866972477064,
+        "control_order_ids": [
+          "2026-02-11-1330-supp6:S1:9",
+          "2026-02-11-bold-promote-SZ000559-0.2"
+        ],
+        "close": 20.21000073242443,
+        "prudence_gain_yuan": 0.0,
+        "missed_gain_yuan": 47015.079834262986
+      },
+      {
+        "day": "2026-02-11",
+        "symbol": "SZ002506",
+        "less_exposure_shares": 100.0,
+        "executable_control_price": 5.18,
+        "control_order_ids": [
+          "2026-02-11-1330-supp6:S1:1"
+        ],
+        "close": 5.260000090529594,
+        "prudence_gain_yuan": 0.0,
+        "missed_gain_yuan": 8.000009052959456
+      },
+      {
+        "day": "2026-02-24",
+        "symbol": "SH688258",
+        "less_exposure_shares": 6226.0,
+        "executable_control_price": 129.4,
+        "control_order_ids": [
+          "2026-02-24-bold-promote-SH688258-0.2"
+        ],
+        "close": 130.80999564578025,
+        "prudence_gain_yuan": 0.0,
+        "missed_gain_yuan": 8778.632890627787
+      },
+      {
+        "day": "2026-02-24",
+        "symbol": "SZ300449",
+        "less_exposure_shares": 100.0,
+        "executable_control_price": 8.65,
+        "control_order_ids": [
+          "2026-02-24-1330-supp6:S1:2"
+        ],
+        "close": 8.699999569406568,
+        "prudence_gain_yuan": 0.0,
+        "missed_gain_yuan": 4.99995694065678
+      },
+      {
+        "day": "2026-02-24",
+        "symbol": "SZ000559",
+        "less_exposure_shares": 15700.0,
+        "executable_control_price": 20.16,
+        "control_order_ids": [
+          "2026-02-24-bold-promote-SZ000559-0.2"
+        ],
+        "close": 19.879999581471754,
+        "prudence_gain_yuan": 4396.0065708934635,
+        "missed_gain_yuan": 0.0
+      },
+      {
+        "day": "2026-02-25",
+        "symbol": "SH603466",
+        "less_exposure_shares": 4000.0,
+        "executable_control_price": 14.0,
+        "control_order_ids": [
+          "2026-02-25-named-plan:S2:3"
+        ],
+        "close": 12.97000051786792,
+        "prudence_gain_yuan": 4119.997928528321,
+        "missed_gain_yuan": 0.0
+      },
+      {
+        "day": "2026-03-03",
+        "symbol": "SH600259",
+        "less_exposure_shares": 12500.0,
+        "executable_control_price": 105.61,
+        "control_order_ids": [
+          "2026-03-03-1000-supp6:S2:3"
+        ],
+        "close": 101.06000588666082,
+        "prudence_gain_yuan": 56874.92641673977,
+        "missed_gain_yuan": 0.0
+      },
+      {
+        "day": "2026-03-03",
+        "symbol": "SH601872",
+        "less_exposure_shares": 2900.0,
+        "executable_control_price": 19.63,
+        "control_order_ids": [
+          "2026-03-03-1000-supp6:S2:2"
+        ],
+        "close": 19.649998855527205,
+        "prudence_gain_yuan": 0.0,
+        "missed_gain_yuan": 57.996681028896546
+      },
+      {
+        "day": "2026-03-09",
+        "symbol": "SH600703",
+        "less_exposure_shares": 1000.0,
+        "executable_control_price": 16.238,
+        "control_order_ids": [
+          "2026-03-09-1330-supp6:S3:4",
+          "2026-03-09-bold-promote-SH600703-0.2"
+        ],
+        "close": 16.37999980080475,
+        "prudence_gain_yuan": 0.0,
+        "missed_gain_yuan": 141.99980080475072
+      }
+    ],
+    "scope": "按无环境官版真实成交价，较其少持的当日买入份额至收盘价格归因；费用与其他持仓影响另在净值差体现，不把未穿价/封死单假设成交"
+  },
+  "protocol_violations": [],
+  "valid_complete_comparison": false,
+  "noninferior": false,
+  "production_enforcement_allowed": false,
+  "gate": "完整同日样本、零技术失败、同候选同市场；环境官净收益不低且最大回撤不高，才允许建议正式强制接入"
+}

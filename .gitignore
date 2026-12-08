@@ -17,3 +17,5 @@ __pycache__/
 *.pyc
 *.sqlite-wal
 *.sqlite-shm
+private/
+.codex/config.toml

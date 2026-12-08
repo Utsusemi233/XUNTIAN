@@ -1,0 +1,47 @@
+{
+  "created_at": "2026-11-06T10:12:35",
+  "status": "partial_download_preview",
+  "index_rows": 24121,
+  "quantified": 5403,
+  "category": {
+    "减持": {
+      "index_rows": 17072,
+      "sell_est": 3192,
+      "sell_direct": 1,
+      "buyback": 0,
+      "increase": 0
+    },
+    "回购": {
+      "index_rows": 4921,
+      "sell_est": 0,
+      "sell_direct": 0,
+      "buyback": 1906,
+      "increase": 0
+    },
+    "增持": {
+      "index_rows": 2128,
+      "sell_est": 0,
+      "sell_direct": 0,
+      "buyback": 0,
+      "increase": 304
+    }
+  },
+  "statuses": {
+    "pending_download": 17995,
+    "money_explicit_bound": 2210,
+    "quantity_summary_components": 1950,
+    "quantity_explicit_total": 1083,
+    "quantity_not_found;money_not_found": 310,
+    "money_not_found": 205,
+    "quantity_unique_bound": 148,
+    "money_ambiguous": 105,
+    "quantity_ambiguous;money_not_found": 52,
+    "repeat_disclosure_excluded": 19,
+    "cached_original_identity_not_matched": 17,
+    "quantity_table_components": 14,
+    "duplicate_same_board_plan": 7,
+    "completed_plan_excluded": 4,
+    "source_symbol_not_matched": 2
+  },
+  "elapsed_seconds": 16.72
+}

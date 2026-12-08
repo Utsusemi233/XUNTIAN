@@ -1,0 +1,1103 @@
+{
+  "status": "TIME_BOUNDED_PARTIAL",
+  "visited": 127,
+  "eligible": 468,
+  "legacyProtected": 320,
+  "removedLogicalBytes": 12786731166,
+  "diskFreeBefore": 426224660480,
+  "diskFreeAfter": 435577315328,
+  "seconds": 600.0,
+  "counts": {
+    "NO_EVICTABLE_CACHE": 79,
+    "EVICTED": 47,
+    "MAINTENANCE_BUDGET_EXCEEDED": 1
+  },
+  "details": [
+    {
+      "snapshot": "wechat-20261025T145128121394+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T150127412840+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T151145696126+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T152113538929+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T153217178027+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T154126709057+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T155112726897+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T160118872336+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T161128482103+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T162111953436+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T163111917145+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T164136594504+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T165118439344+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T170206412384+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T171113608001+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T172112724475+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T173113762116+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T174109387893+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T175142243420+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T180241847348+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T181125626795+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T182108012613+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T183113248515+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T184134287140+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T185112758730+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T190139003091+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T191116816104+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T192113402573+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T193111342733+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T194106967500+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T195048456547+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T200044152332+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T201044736833+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T202043374858+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T203045329867+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T204046435434+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T205045769012+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T210044705618+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T211046267111+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T212044333020+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T213044136469+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T214044087590+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T215045764952+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T220046365341+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T221045668093+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T222111686480+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T223108486726+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T224106673200+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T225113152782+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T230121231307+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T231115781674+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T232112312123+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T233106226046+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T234106237989+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261025T235111555323+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T000109267700+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T001234614149+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T002120255828+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T003126797291+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T004107418392+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T005116522582+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T010132480577+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T011105621382+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T012108904735+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T013101832754+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T014333362985+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T015109683731+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T020120937641+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T021110722633+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T022116553010+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T023115798819+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T024107231074+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T025117867063+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T030125113698+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T031130867687+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T032131571987+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T033115657738+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T034104990629+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T035110961628+0800",
+      "status": "NO_EVICTABLE_CACHE",
+      "removed": [],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T040110776460+0800",
+      "status": "EVICTED",
+      "removed": [
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T041106356748+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T042130987964+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T043111075133+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T044105169478+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T045103618507+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T050129496463+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T051130385621+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T052105421798+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T053106014154+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T054104892082+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T055105889570+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T060121932446+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T061120852073+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T062130409359+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T063130688846+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T064105919980+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T065125628762+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T070133143128+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T071129181045+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T072110760371+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T073131761263+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T074048899604+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T075033953396+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T080034612176+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T081104310642+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T082111520860+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T083132404631+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T084115830050+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T085124558224+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T090113893486+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T091133075260+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T092131643028+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T093131879113+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T094131775295+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T095122808009+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T100106855504+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T101131765506+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T102130478577+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T103135364894+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T104130197267+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T105116715768+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T110141948142+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T111112076318+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T112131242210+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T113135731883+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T114135796958+0800",
+      "status": "EVICTED",
+      "removed": [
+        "jsonl/weiping_chat.jsonl",
+        "jsonl/weiping_share.jsonl",
+        "jsonl/xiaomi_hstech.jsonl",
+        "jsonl/xueqiu_retail.jsonl",
+        "jsonl/yangshen.jsonl",
+        "messages.sqlite"
+      ],
+      "message": null
+    },
+    {
+      "snapshot": "wechat-20261026T115109901029+0800",
+      "status": "MAINTENANCE_BUDGET_EXCEEDED",
+      "removed": [],
+      "message": null
+    }
+  ]
+}

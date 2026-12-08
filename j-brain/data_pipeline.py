@@ -270,104 +270,13 @@ def ingest():
 
 
 def state_table():
-    import numpy as np
+    """J consumes the shared close-of-day environment; never rebuild its own snapshot."""
     import pandas as pd
-    with np.load(WORK/'handoff/claude/daily_ohlc.npz', allow_pickle=False) as bundle:
-        z = {k:bundle[k] for k in ('days','symbols','open','high','low','close','volume','factor','upper','lower','amount')}
-    days = z['days'].astype(str)
-    close, high = z['close'], z['high']
-    valid = np.ones(close.shape, bool)
-    for k in ('open', 'high', 'low', 'close', 'volume'):
-        valid &= np.isfinite(z[k]) & (z[k] > 0)
-    tol = np.abs(z['factor'])*.0051
-    known_up = valid & (z['upper'] > 0) & np.isfinite(z['upper'])
-    known_down = valid & (z['lower'] > 0) & np.isfinite(z['lower'])
-    up = known_up & (np.abs(close-z['upper']) <= tol)
-    down = known_down & (np.abs(close-z['lower']) <= tol)
-    touched = known_up & (high >= z['upper']-tol)
-    prev = np.full_like(close, np.nan)
-    prev[1:] = close[:-1]
-    comparable = valid & np.isfinite(prev) & (prev > 0)
-    symbols = z['symbols'].astype(str)
-    shsz = np.array([s.startswith(('SH', 'SZ')) for s in symbols])
-    turnover = np.where(valid & shsz, z['amount'], 0).sum(axis=1, dtype=float)
-    out = pd.DataFrame({'date': days, 'up_count': up.sum(1), 'down_count': down.sum(1),
-                        'valid_stock_count': valid.sum(1), 'limit_observed_count': known_up.sum(1),
-                        'turnover_yuan': turnover})
-    denom = touched.sum(1)
-    out['broken_limit_rate'] = np.divide((touched & ~up).sum(1), denom, out=np.full(len(days), np.nan), where=denom>0)
-    out['breadth'] = np.divide((comparable & (close>prev)).sum(1), comparable.sum(1), out=np.full(len(days), np.nan), where=comparable.sum(1)>0)
-    out['turnover_change_5d'] = out.turnover_yuan/out.turnover_yuan.shift(5)-1
-    heights = np.zeros(close.shape[1], dtype=np.int16)
-    maxh, premium, promotion = [], [], []
-    for t in range(len(days)):
-        heights = np.where(up[t], heights+1, 0)
-        maxh.append(int(heights.max()))
-        yesterday = up[t-1] if t else np.zeros(close.shape[1], bool)
-        eligible = yesterday & comparable[t]
-        premium.append(float(np.mean(close[t,eligible]/prev[t,eligible]-1)) if eligible.any() else np.nan)
-        multi = yesterday.copy()
-        # Yesterday's 2+ board cohort, rather than all yesterday limit-up names.
-        if t>=2:
-            multi &= up[t-2]
-        else:
-            multi[:] = False
-        multi &= known_up[t]
-        promotion.append(float(up[t,multi].mean()) if multi.any() else np.nan)
-    out['max_height'] = maxh
-    out['yesterday_limit_mean_return'] = premium
-    out['yesterday_multiboard_promotion'] = promotion
-    out['data_source']='daily_ohlc'
-    calendar=trading_calendar()
-    fresh=forward_rows(str(days[-1]),calendar)
-    if fresh:
-        out=pd.concat([out,pd.DataFrame(fresh)],ignore_index=True).drop_duplicates('date',keep='last').sort_values('date')
-    visible=closed_days(calendar)
-    visible=[d for d in visible if d>=str(days[0])]
-    out=out.set_index('date').reindex(visible).rename_axis('date').reset_index()
-    out['data_source']=out['data_source'].fillna('unavailable')
-    out['turnover_change_5d']=out.turnover_yuan/out.turnover_yuan.shift(5)-1
-    index_days=out.date.to_numpy()
-    sources = [PRIVATE/'research/market-patterns-20261105/grid/inputs/hs300-daily.json',
-               WORK/'tournament/chinext-history.json',
-               PRIVATE/'research/speaker-edge-20261105/scoring/market-v1/extra-index.daily.json',
-               HERE/'data/index_daily.json']
-    series = defaultdict(dict)
-    for path in sources:
-        if not path.exists():
-            continue
-        records = read(path)
-        if isinstance(records, dict):
-            records = records.get('rows', [])
-        for r in records:
-            day = r.get('session', r.get('day', r.get('date')))
-            sym = r.get('symbol')
-            if day and sym and r.get('close') is not None:
-                series[sym][day] = r['close']
-    for sym, short in [('SH000300','hs300'), ('SZ399006','chinext'), ('SH000688','star50')]:
-        values = pd.Series(series.get(sym, {}), dtype=float).reindex(index_days)
-        for window in (5,20):
-            out[f'{short}_vs_ma{window}'] = (values/values.rolling(window, min_periods=window).mean()-1).to_numpy()
-    hist = HERE/'data/concepts/history.parquet'
-    out['concept_top3'] = '[]'
-    out['concept_membership_lookahead'] = True
-    concept_coverage=HERE/'data/concepts/coverage.json'
-    coverage=read(concept_coverage) if concept_coverage.exists() else {}
-    out['concept_universe_partial']=coverage.get('history_boards',0)<coverage.get('boards',1)
-    if hist.exists():
-        df = pd.read_parquet(hist)
-        streaks = Counter()
-        for day, group in df.groupby('date', sort=True):
-            best = group.sort_values(['change_pct','code'], ascending=[False,True]).head(3)
-            current = set(best.code)
-            streaks = Counter({code:streaks[code]+1 for code in current})
-            values = [dict(code=r.code, name=r.name, change_pct=r.change_pct, consecutive_top3=streaks[r.code]) for r in best.itertuples()]
-            out.loc[out.date == day, 'concept_top3'] = json.dumps(values, ensure_ascii=False)
-    out = out.loc[(out.date >= '2020-08-01') & (out.date <= datetime.now(TZ).date().isoformat())]
-    out.to_parquet(HERE/'data/state_daily.parquet', index=False)
-    stats = dict(rows=len(out), start=out.date.min(), end=out.date.max(),
-                 null_counts=out.isna().sum().astype(int).to_dict(),
-                 concept_days=int((out.concept_top3 != '[]').sum()))
+    path = WORK / 'tournament/env_features.parquet'
+    frame = pd.read_parquet(path)
+    stats = dict(rows=len(frame), start=str(frame.date.min()), end=str(frame.date.max()),
+                 source=str(path), null_counts=frame.isna().sum().astype(int).to_dict(),
+                 concept_days=int(frame.concept_top3.fillna('[]').ne('[]').sum()))
     write(HERE/'data/state_coverage.json', stats)
     print(json.dumps(stats, ensure_ascii=False), flush=True)
 

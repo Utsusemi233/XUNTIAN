@@ -1,0 +1,3702 @@
+{
+  "noise-1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 26,
+        "buys": 26,
+        "sells": 0,
+        "fees": 12735.710000000001,
+        "allocated_net_pnl": -1426155.7216857849,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": -103788.97297815398,
+        "unrealized_net_pnl": -1426155.7216857849,
+        "economic_pnl_by_origin_buy_type": -1529944.6946639388
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 4,
+        "buys": 0,
+        "sells": 4,
+        "fees": 2535.94,
+        "allocated_net_pnl": -103788.97297815405,
+        "sale_realized_net_pnl": -103788.97297815405,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": -1529944.6946639388,
+    "net_asset_pnl": -1529944.69466394,
+    "unallocated_corporate_or_cost_adjustments": -1.1641532182693481e-09,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "noise-2": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 20,
+        "buys": 20,
+        "sells": 0,
+        "fees": 11391.359999999999,
+        "allocated_net_pnl": 2637194.299101498,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 984503.7196517789,
+        "unrealized_net_pnl": 2637194.299101498,
+        "economic_pnl_by_origin_buy_type": 3621698.018753277
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 6,
+        "buys": 0,
+        "sells": 6,
+        "fees": 9877.87,
+        "allocated_net_pnl": 984503.7196517789,
+        "sale_realized_net_pnl": 984503.7196517789,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 3621698.018753277,
+    "net_asset_pnl": 3621698.018753277,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "noise-3": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 27,
+        "buys": 27,
+        "sells": 0,
+        "fees": 20969.87,
+        "allocated_net_pnl": 833829.4970156193,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 990347.3931302128,
+        "unrealized_net_pnl": 833829.4970156193,
+        "economic_pnl_by_origin_buy_type": 1824176.8901458322
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 8,
+        "buys": 0,
+        "sells": 8,
+        "fees": 17092.15,
+        "allocated_net_pnl": 990347.3931302126,
+        "sale_realized_net_pnl": 990347.3931302126,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 1824176.8901458317,
+    "net_asset_pnl": 1824176.8901458327,
+    "unallocated_corporate_or_cost_adjustments": 9.313225746154785e-10,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-5c2f696d4ccc4d66:bold:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-5c2f696d4ccc4d66:bold-environment:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-5c2f696d4ccc4d66:bold:2": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-5c2f696d4ccc4d66:bold-environment:2": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-5c2f696d4ccc4d66:bold:3": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-5c2f696d4ccc4d66:bold-environment:3": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-de20ea2f514b7634:bold:3": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-de20ea2f514b7634:bold-environment:3": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-1f6129513efba32d:bold:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-1f6129513efba32d:bold-environment:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-1f6129513efba32d:bold:2": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-1f6129513efba32d:bold-environment:2": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-1f6129513efba32d:bold:3": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-1f6129513efba32d:bold-environment:3": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-6dcde668ef3cb533:bold:2": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-6dcde668ef3cb533:bold-environment:2": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-6dcde668ef3cb533:bold:3": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-6dcde668ef3cb533:bold-environment:3": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-d6fc0b7cff71430d:bold-environment:2": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-d6fc0b7cff71430d:bold:3": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-d6fc0b7cff71430d:bold-environment:3": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-5c2f696d4ccc4d66:original:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-de20ea2f514b7634:original:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-de20ea2f514b7634:bold:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-de20ea2f514b7634:bold-environment:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-de20ea2f514b7634:bold:2": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-de20ea2f514b7634:bold-environment:2": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-1f6129513efba32d:original:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-6dcde668ef3cb533:original:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-6dcde668ef3cb533:bold:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-6dcde668ef3cb533:bold-environment:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-d6fc0b7cff71430d:original:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-d6fc0b7cff71430d:bold:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-d6fc0b7cff71430d:bold-environment:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0,
+        "fees": 1306.05,
+        "allocated_net_pnl": -36442.08254115018,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": -36442.08254115018,
+        "economic_pnl_by_origin_buy_type": -36442.08254115018
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": -36442.08254115018,
+    "net_asset_pnl": -36442.08254115097,
+    "unallocated_corporate_or_cost_adjustments": -7.930793799459934e-10,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-d6fc0b7cff71430d:bold:2": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-098266027bb0191a:bold-environment:2": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0,
+        "fees": 1258.82,
+        "allocated_net_pnl": 125448.19817814893,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 125448.19817814893,
+        "economic_pnl_by_origin_buy_type": 125448.19817814893
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0,
+        "fees": 1303.07,
+        "allocated_net_pnl": 162106.94935614875,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 162106.94935614875,
+        "economic_pnl_by_origin_buy_type": 162106.94935614875
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 287555.14753429766,
+    "net_asset_pnl": 287555.1475342959,
+    "unallocated_corporate_or_cost_adjustments": -1.7462298274040222e-09,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-295f6c43cfaa395e:bold-environment:2": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-098266027bb0191a:original:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-098266027bb0191a:bold:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0,
+        "fees": 1277.09,
+        "allocated_net_pnl": -9917.09457252675,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": -9917.09457252675,
+        "economic_pnl_by_origin_buy_type": -9917.09457252675
+      },
+      "超预期追入": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0,
+        "fees": 2598.53,
+        "allocated_net_pnl": 9174.453746102417,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 9174.453746102417,
+        "economic_pnl_by_origin_buy_type": 9174.453746102417
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": -742.6408264243328,
+    "net_asset_pnl": -742.6408264264464,
+    "unallocated_corporate_or_cost_adjustments": -2.1136656869202852e-09,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-098266027bb0191a:bold-environment:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-098266027bb0191a:bold:2": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-295f6c43cfaa395e:original:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0,
+        "fees": 1268.17,
+        "allocated_net_pnl": 138787.78405393608,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 138787.78405393608,
+        "economic_pnl_by_origin_buy_type": 138787.78405393608
+      },
+      "超预期追入": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0,
+        "fees": 648.84,
+        "allocated_net_pnl": 94446.13552053964,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 94446.13552053964,
+        "economic_pnl_by_origin_buy_type": 94446.13552053964
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 233233.91957447573,
+    "net_asset_pnl": 233233.91957447678,
+    "unallocated_corporate_or_cost_adjustments": 1.0477378964424133e-09,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-295f6c43cfaa395e:bold:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0,
+        "fees": 1237.79,
+        "allocated_net_pnl": -31968.73822713908,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": -31968.73822713908,
+        "economic_pnl_by_origin_buy_type": -31968.73822713908
+      },
+      "超预期追入": {
+        "trades": 5,
+        "buys": 5,
+        "sells": 0,
+        "fees": 5188.82,
+        "allocated_net_pnl": -396667.7886286972,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": -396667.7886286972,
+        "economic_pnl_by_origin_buy_type": -396667.7886286972
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": -428636.5268558363,
+    "net_asset_pnl": -428636.52685583755,
+    "unallocated_corporate_or_cost_adjustments": -1.280568540096283e-09,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-295f6c43cfaa395e:bold-environment:1": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-295f6c43cfaa395e:bold:2": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0,
+        "fees": 2560.98,
+        "allocated_net_pnl": -199781.98796883193,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": -199781.98796883193,
+        "economic_pnl_by_origin_buy_type": -199781.98796883193
+      },
+      "超预期追入": {
+        "trades": 3,
+        "buys": 3,
+        "sells": 0,
+        "fees": 3780.51,
+        "allocated_net_pnl": -141467.53021920763,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": -141467.53021920763,
+        "economic_pnl_by_origin_buy_type": -141467.53021920763
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": -341249.51818803954,
+    "net_asset_pnl": -341249.5181880407,
+    "unallocated_corporate_or_cost_adjustments": -1.1641532182693481e-09,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-295f6c43cfaa395e:bold:3": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "超预期追入": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 0.0,
+    "net_asset_pnl": 0.0,
+    "unallocated_corporate_or_cost_adjustments": 0.0,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  },
+  "A-live-295f6c43cfaa395e:bold-environment:3": {
+    "classes": {
+      "主升/领头板": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "换手回封": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      },
+      "分歧低吸": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0,
+        "fees": 1279.77,
+        "allocated_net_pnl": 23795.269178854298,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 23795.269178854298,
+        "economic_pnl_by_origin_buy_type": 23795.269178854298
+      },
+      "超预期追入": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0,
+        "fees": 1301.71,
+        "allocated_net_pnl": 37990.33038976627,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 37990.33038976627,
+        "economic_pnl_by_origin_buy_type": 37990.33038976627
+      },
+      "持仓卖出": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": null
+      },
+      "其它/未明确": {
+        "trades": 0,
+        "buys": 0,
+        "sells": 0,
+        "fees": 0.0,
+        "allocated_net_pnl": 0.0,
+        "sale_realized_net_pnl": 0.0,
+        "origin_realized_net_pnl": 0.0,
+        "unrealized_net_pnl": 0.0,
+        "economic_pnl_by_origin_buy_type": 0.0
+      }
+    },
+    "allocated_total": 61785.59956862057,
+    "net_asset_pnl": 61785.59956862219,
+    "unallocated_corporate_or_cost_adjustments": 1.6152625903487206e-09,
+    "scope": "allocated列：卖出计实现盈亏、买型计未卖出浮盈亏，可加总；economic列：按原买型归集已卖和未卖盈亏，另列卖出实现盈亏只作观察、不能重复相加。原成交标签优先，理由细分领头/回封/超预期；分红送转与FIFO差异另列。"
+  }
+}

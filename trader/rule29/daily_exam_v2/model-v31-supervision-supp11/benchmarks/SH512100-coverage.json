@@ -1,0 +1,7 @@
+{
+  "symbol": "SH512100",
+  "covered_sessions": 203,
+  "missing": [],
+  "source": "E:\\XUNTIAN\\workspace\\trader\\rule29\\daily_exam_v2\\model-v31-supervision-supp11\\benchmarks\\SH512100-raw.json",
+  "scope": "同期未复权收盘价格收益；与510300同口径，非含分红总回报或实际交易净收益"
+}

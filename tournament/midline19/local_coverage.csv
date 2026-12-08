@@ -1,0 +1,17 @@
+﻿source,symbol,start,end,n,usable,clock
+p1_history/index_daily.csv,SH000300,2020-07-01,2026-11-04,1539,open/close only; lacks high/low/volume/amount,historical daily-close assumption
+p1_history/index_daily.csv,SH000852,2020-01-02,2026-11-04,1656,open/close only; lacks high/low/volume/amount,historical daily-close assumption
+p1_history/index_daily.csv,SH000986,2020-01-02,2026-11-04,1656,open/close only; lacks high/low/volume/amount,historical daily-close assumption
+p1_history/index_daily.csv,SH000987,2020-01-02,2026-11-04,1656,open/close only; lacks high/low/volume/amount,historical daily-close assumption
+p1_history/index_daily.csv,SH000988,2020-01-02,2026-11-04,1656,open/close only; lacks high/low/volume/amount,historical daily-close assumption
+p1_history/index_daily.csv,SH000989,2020-01-02,2026-11-04,1656,open/close only; lacks high/low/volume/amount,historical daily-close assumption
+p1_history/index_daily.csv,SH000990,2020-01-02,2026-11-04,1656,open/close only; lacks high/low/volume/amount,historical daily-close assumption
+p1_history/index_daily.csv,SH000991,2020-01-02,2026-11-04,1656,open/close only; lacks high/low/volume/amount,historical daily-close assumption
+p1_history/index_daily.csv,SH000992,2020-01-02,2026-11-04,1656,open/close only; lacks high/low/volume/amount,historical daily-close assumption
+p1_history/index_daily.csv,SH000993,2020-01-02,2026-11-04,1656,open/close only; lacks high/low/volume/amount,historical daily-close assumption
+p1_history/index_daily.csv,SH000994,2020-01-02,2026-11-04,1656,open/close only; lacks high/low/volume/amount,historical daily-close assumption
+p1_history/index_daily.csv,SH000995,2020-01-02,2026-11-04,1656,open/close only; lacks high/low/volume/amount,historical daily-close assumption
+E:\XUNTIAN\workspace\private\research\tool-assessment\20261104_qq922829084\updated\github_packages\xu-duqing_investment_data\2026-11-04\provider,stock_provider,2000-01-04,2026-11-04,6502,A-share features; calendar is not proof of each stock/history; no sector/ETF bins,historical provider
+handoff/claude/industry_by_date.json,CSRC_snapshots,2020-07-27,2026-09-28,142582,dated CSRC issuer classifications; NOT CSI index historical constituents,as_of/vendor_date
+financial_snapshots.csv.gz,parent_netprofit,2018-04-20,2026-11-06,187320,"PARENTNETPROFIT levels plus version_available_date; growth_pct is deducted-single-quarter, cannot substitute","use max of disclosed/version dates, after date-only disclosure"
+env_features.parquet,environment,2020-08-03,2026-11-05,1517,"56 columns; exact existing core table, not assume external columns merged",source_observed_at or explicit replay close assumption

@@ -1,0 +1,41 @@
+{
+  "captured_at": "2026-11-12T15:00:12.008654+08:00",
+  "symbols": [
+    "sh600609",
+    "sh603893",
+    "sz399006"
+  ],
+  "entries": [
+    {
+      "kind": "quotes",
+      "provider": "sina",
+      "transport": "urllib",
+      "symbols": [
+        "sh600609",
+        "sh603893",
+        "sz399006"
+      ],
+      "requested_at": "2026-11-12T15:00:12.010861+08:00",
+      "http": [
+        {
+          "url": "https://hq.sinajs.cn/list=sh600609,sh603893,sz399006",
+          "method": "GET",
+          "params": null,
+          "status": 200,
+          "received_at": "2026-11-12T15:00:12.209599+08:00",
+          "file": "http-000.body",
+          "sha256": "6055c1ca2c3745cf58f5f987230807ffff56d4cbb6b49586cddf3710e55665a0"
+        }
+      ],
+      "mapping_source": "workspace/private/runtime/PaperTradingLab/src/paperlab/source_contracts.py:sina_book",
+      "price_semantics": "native last-price field; no auction indicative/matched-price assertion",
+      "clock_semantics": "supplier quote/update clock, not verified execution time",
+      "missing_symbols": [],
+      "status": "ok_sample",
+      "row_count": 3,
+      "data_file": "quotes-001.json",
+      "data_sha256": "7538eab212bfe9ecf9873813af149ac6fe1bb9064b4a7b1b6b291cd9359b4535",
+      "available_at": "2026-11-12T15:00:12.210534+08:00"
+    }
+  ]
+}

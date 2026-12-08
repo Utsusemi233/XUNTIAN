@@ -1,0 +1,19 @@
+{
+  "day": "2026-11-12",
+  "available_at": "2026-11-13T00:46:37.212097+08:00",
+  "exam_ready": false,
+  "candidates": [],
+  "qualification_source": "legacy_fixed_split_pending_rolling25",
+  "environment_available": true,
+  "index_context": {
+    "day": "2026-11-12",
+    "close": 4043.93,
+    "prior60_low": 3958.14,
+    "ma20": 4077.2395000000006,
+    "break_prior60": false,
+    "restore_ma20": false,
+    "observed_at": "2026-11-13T00:43:25.616645+08:00"
+  },
+  "missing_inputs": [],
+  "note": "Index research proxies are not executable candidates; card_id is supplied only by active-card owner."
+}

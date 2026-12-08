@@ -1,0 +1,98 @@
+{
+  "day": "2026-11-11",
+  "available_at": "2026-11-11T22:17:47.484641+08:00",
+  "exam_ready": false,
+  "candidates": [
+    {
+      "symbol": "SZ000338",
+      "pattern_id": "mainline-ma-pullback",
+      "sleeve": "short",
+      "triggered": true,
+      "usable": false,
+      "env_cell": "退潮|线下|有主线",
+      "card_id": null,
+      "grade_reason": "legacy_fixed_split_pending_rolling25",
+      "setup": "主线龙头均线低吸收盘条件触发；原信号日2026-11-11；行业C36汽车制造业",
+      "target_weight": 0.05,
+      "max_open_gap": 0.03,
+      "exit_rules": {
+        "close_below_field": "ma10"
+      },
+      "stop_loss_pct": null,
+      "take_profit_pct": null,
+      "max_holding_sessions": 5,
+      "action": "set_target",
+      "n": 12,
+      "mean_net": 0.0327544891493539,
+      "trimmed_mean": 0.0094066808981709,
+      "qualification_available_at": "2026-11-06T15:16:00.720900+08:00",
+      "tradable": true,
+      "band": 10
+    },
+    {
+      "symbol": "SH600066",
+      "pattern_id": "mainline-ma-pullback",
+      "sleeve": "short",
+      "triggered": true,
+      "usable": false,
+      "env_cell": "退潮|线下|有主线",
+      "card_id": null,
+      "grade_reason": "legacy_fixed_split_pending_rolling25",
+      "setup": "主线龙头均线低吸收盘条件触发；原信号日2026-11-11；行业C36汽车制造业",
+      "target_weight": 0.05,
+      "max_open_gap": 0.03,
+      "exit_rules": {
+        "close_below_field": "ma10"
+      },
+      "stop_loss_pct": null,
+      "take_profit_pct": null,
+      "max_holding_sessions": 5,
+      "action": "set_target",
+      "n": 12,
+      "mean_net": 0.0327544891493539,
+      "trimmed_mean": 0.0094066808981709,
+      "qualification_available_at": "2026-11-06T15:16:00.720900+08:00",
+      "tradable": true,
+      "band": 10
+    },
+    {
+      "symbol": "SZ002475",
+      "pattern_id": "mainline-ma-pullback",
+      "sleeve": "short",
+      "triggered": true,
+      "usable": false,
+      "env_cell": "退潮|线下|有主线",
+      "card_id": null,
+      "grade_reason": "legacy_fixed_split_pending_rolling25",
+      "setup": "主线龙头均线低吸收盘条件触发；原信号日2026-11-11；行业C39计算机、通信和其他电子设备制造业",
+      "target_weight": 0.05,
+      "max_open_gap": 0.03,
+      "exit_rules": {
+        "close_below_field": "ma10"
+      },
+      "stop_loss_pct": null,
+      "take_profit_pct": null,
+      "max_holding_sessions": 5,
+      "action": "set_target",
+      "n": 12,
+      "mean_net": 0.0327544891493539,
+      "trimmed_mean": 0.0094066808981709,
+      "qualification_available_at": "2026-11-06T15:16:00.720900+08:00",
+      "tradable": true,
+      "band": 10
+    }
+  ],
+  "qualification_source": "legacy_fixed_split_pending_rolling25",
+  "environment_available": true,
+  "index_context": {
+    "day": "2026-11-11",
+    "close": 4075.71,
+    "prior60_low": 3958.14,
+    "ma20": 4083.3435,
+    "break_prior60": false,
+    "restore_ma20": false,
+    "observed_at": "2026-11-11T21:05:08.536777+08:00"
+  },
+  "missing_inputs": [],
+  "note": "Index research proxies are not executable candidates; card_id is supplied only by active-card owner."
+}

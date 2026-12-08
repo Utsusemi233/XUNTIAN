@@ -1,0 +1,8 @@
+{
+  "supervision": {
+    "at": "2026-11-13T01:47:48.025474+08:00",
+    "alive": false,
+    "heartbeat_age_seconds": null,
+    "status": "exited"
+  }
+}

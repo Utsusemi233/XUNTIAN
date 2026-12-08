@@ -1,0 +1,46 @@
+{
+  "day": "2026-11-05",
+  "available_at": "2026-11-06T16:30:08.252873+08:00",
+  "exam_ready": false,
+  "candidates": [
+    {
+      "symbol": "SH588170",
+      "pattern_id": "rule-j-capitulation",
+      "sleeve": "medium",
+      "triggered": true,
+      "usable": false,
+      "env_cell": "修复|线下|无主线",
+      "card_id": null,
+      "grade_reason": "legacy_fixed_split_pending_rolling25",
+      "setup": "放量出清收盘条件触发；原信号日2026-11-05",
+      "target_weight": 0.1,
+      "max_open_gap": 0.03,
+      "exit_rules": {
+        "close_below": 0.663
+      },
+      "stop_loss_pct": null,
+      "take_profit_pct": null,
+      "max_holding_sessions": 20,
+      "action": "set_target",
+      "n": 2,
+      "mean_net": -0.0721320473914799,
+      "trimmed_mean": -0.1860198338247116,
+      "qualification_available_at": "2026-11-06T15:16:00.720900+08:00",
+      "tradable": true,
+      "band": null
+    }
+  ],
+  "qualification_source": "legacy_fixed_split_pending_rolling25",
+  "environment_available": true,
+  "index_context": {
+    "day": "2026-11-05",
+    "close": 4113.41,
+    "prior60_low": 3958.14,
+    "ma20": 4126.0125,
+    "break_prior60": false,
+    "restore_ma20": false,
+    "observed_at": "2026-11-06T14:22:35.300234+08:00"
+  },
+  "missing_inputs": [],
+  "note": "Index research proxies are not executable candidates; card_id is supplied only by active-card owner."
+}

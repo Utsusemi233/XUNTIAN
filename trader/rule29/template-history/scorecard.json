@@ -1,0 +1,755 @@
+{
+  "formed_at": "2026-11-07T07:04:40.912487+08:00",
+  "available_at": "2026-11-07T09:14:04.715040+08:00",
+  "source_cutoff": "2026-11-07T07:03:04.272155+08:00",
+  "through": "2026-11-06",
+  "first_day": "2020-01-02",
+  "market_sessions": 1658,
+  "template_count": 20,
+  "templates": [
+    {
+      "template_id": "J-script-01",
+      "name": "周五新题材",
+      "status": "部分代理有实数",
+      "operation": "周五进入已批准启动状态的题材核心价格代理；催化、股性及新题材资格未知",
+      "cohort_count": 244,
+      "observed_outcomes": 243,
+      "missing_outcomes": 1,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": 244,
+      "branch_counts": {
+        "开盘已达参考价": 180,
+        "低开后日高到过参考价": 38,
+        "全日未达参考价": 25
+      },
+      "mean_close_price_return": 0.02967297393108101,
+      "missing_full_premise": "强度够、催化、位置、股性与新题材资格未给通用判据；收盘确认不能证明周五已买",
+      "source_ids": [
+        "860316836:7697489214551486776",
+        "860316836:7697489214551486590",
+        "860316836:7697489214551486690",
+        "860316836:7697489214551486696",
+        "860316836:7697489214551486708",
+        "860316836:7700786597596561908"
+      ],
+      "source_latest_at": "2026-10-26T09:45:00+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "题材状态转换后的单核心-日",
+      "observed_branch_proportions": {
+        "开盘已达参考价": 0.7407407407407407,
+        "低开后日高到过参考价": 0.15637860082304528,
+        "全日未达参考价": 0.102880658436214
+      },
+      "calendar_subsets": {
+        "next_calendar_monday_candidates": 231,
+        "monday_observed": 230,
+        "monday_missing": 1,
+        "holiday_later_session_candidates": 13,
+        "monday_branch_counts": {
+          "开盘已达参考价": 171,
+          "低开后日高到过参考价": 36,
+          "全日未达参考价": 23
+        },
+        "monday_mean_open_price_return": 0.02751292119855466,
+        "monday_mean_close_price_return": 0.029172889823498933
+      }
+    },
+    {
+      "template_id": "J-script-02",
+      "name": "周五拉、周一一字",
+      "status": "缺机械前提或必要来源",
+      "operation": null,
+      "cohort_count": null,
+      "observed_outcomes": null,
+      "missing_outcomes": null,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": null,
+      "branch_counts": {},
+      "mean_close_price_return": null,
+      "missing_full_premise": "轮动市、周末发酵、开得差及转向对象未定义；不能把一字反问写成必卖",
+      "source_ids": [
+        "860316836:7694556606413708870",
+        "860316836:7694556622522532838",
+        "860316836:7694556773677705755",
+        "860316836:7694556782557363754",
+        "860316836:7694556856067585418",
+        "860316836:7694556871884853366"
+      ],
+      "source_latest_at": "2026-10-09T14:50:29+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "机械前提未定义，统计单位待定",
+      "observed_branch_proportions": {}
+    },
+    {
+      "template_id": "J-script-03",
+      "name": "分歧到二分",
+      "status": "部分代理有实数",
+      "operation": "启动/主升后的首次已知分歧，前一日核心负收益且回踩收回MA5/10；尾盘回流认法未知",
+      "cohort_count": 30,
+      "observed_outcomes": 30,
+      "missing_outcomes": 0,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": 30,
+      "branch_counts": {
+        "全日未达参考价": 11,
+        "开盘已达参考价": 10,
+        "低开后日高到过参考价": 9
+      },
+      "mean_close_price_return": -0.017515265941619874,
+      "missing_full_premise": "已走出/首次大分歧/二分回流仍有语义缺口；小仓位及确认加仓数值未给",
+      "source_ids": [
+        "928263807:7680752885959080539",
+        "928263807:7680752885959080545",
+        "928263807:7680752885959080551",
+        "928263807:7680752885959080557",
+        "928263807:7680752885959080563",
+        "928263807:7680752885959080569",
+        "928263807:7680752885959080590",
+        "860316836:7696334585712840792",
+        "860316836:7700796168122932810"
+      ],
+      "source_latest_at": "2026-10-26T10:22:08+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "首次代理分歧核心证券日",
+      "observed_branch_proportions": {
+        "全日未达参考价": 0.36666666666666664,
+        "开盘已达参考价": 0.3333333333333333,
+        "低开后日高到过参考价": 0.3
+      }
+    },
+    {
+      "template_id": "J-script-04",
+      "name": "一周节奏",
+      "status": "缺机械前提或必要来源",
+      "operation": null,
+      "cohort_count": null,
+      "observed_outcomes": null,
+      "missing_outcomes": null,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": null,
+      "branch_counts": {},
+      "mean_close_price_return": null,
+      "missing_full_premise": "10/26个案的一周预估；日内加强回流认法未知，不能推广每个星期二",
+      "source_ids": [
+        "860316836:7700796969651135174",
+        "860316836:7700797124564894681"
+      ],
+      "source_latest_at": "2026-10-26T10:25:51+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "机械前提未定义，统计单位待定",
+      "observed_branch_proportions": {}
+    },
+    {
+      "template_id": "J-script-05",
+      "name": "跷跷板",
+      "status": "缺机械前提或必要来源",
+      "operation": null,
+      "cohort_count": null,
+      "observed_outcomes": null,
+      "missing_outcomes": null,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": null,
+      "branch_counts": {},
+      "mean_close_price_return": null,
+      "missing_full_premise": "科技高点、特别强、抱团及利润垫的通用识别与盘中配对未知",
+      "source_ids": [
+        "860316836:7698914298083262021",
+        "860316836:7698914456291704409",
+        "860316836:7698914606440553717",
+        "860316836:7702289135651334887",
+        "1046236037:7704310871900115847"
+      ],
+      "source_latest_at": "2026-11-04T21:40:59+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "机械前提未定义，统计单位待定",
+      "observed_branch_proportions": {}
+    },
+    {
+      "template_id": "J-script-06",
+      "name": "银行节点",
+      "status": "部分代理有实数",
+      "operation": "日收盘银行/科技反向的既有背景代理；不等于已确认盘中节点",
+      "cohort_count": 875,
+      "observed_outcomes": 874,
+      "missing_outcomes": 1,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": 875,
+      "branch_counts": {
+        "银行跌科技涨→次日科技跌": 231,
+        "银行跌科技涨→次日科技涨": 224,
+        "银行涨科技跌→次日科技跌": 214,
+        "银行涨科技跌→次日科技涨": 205
+      },
+      "mean_close_price_return": 2.9077679787126952e-05,
+      "missing_full_premise": "拉/砸银行的盘中幅度、加速与科技买点未定义；日级反向只作背景",
+      "source_ids": [
+        "928263807:7681576875165647472",
+        "928263807:7681576928162716535",
+        "860316836:7701598732623644524",
+        "860316836:7701598827310232626",
+        "860316836:7702378814361831538",
+        "860316836:7701924630755472935",
+        "860316836:7701924700307292629",
+        "860316836:7701924840562595559"
+      ],
+      "source_latest_at": "2026-10-30T16:43:37+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "银行科技指数对-日",
+      "observed_branch_proportions": {
+        "银行跌科技涨→次日科技跌": 0.2643020594965675,
+        "银行跌科技涨→次日科技涨": 0.2562929061784897,
+        "银行涨科技跌→次日科技跌": 0.2448512585812357,
+        "银行涨科技跌→次日科技涨": 0.2345537757437071
+      },
+      "conditional_next_technology_up": {
+        "银行跌科技涨→": {
+          "n": 455,
+          "up": 224,
+          "rate": 0.49230769230769234
+        },
+        "银行涨科技跌→": {
+          "n": 419,
+          "up": 205,
+          "rate": 0.4892601431980907
+        }
+      }
+    },
+    {
+      "template_id": "J-script-07",
+      "name": "救市只托",
+      "status": "缺机械前提或必要来源",
+      "operation": null,
+      "cohort_count": null,
+      "observed_outcomes": null,
+      "missing_outcomes": null,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": null,
+      "branch_counts": {},
+      "mean_close_price_return": null,
+      "missing_full_premise": "救市资金身份、只托不攻、进攻理由及急杀/连续杀未定义",
+      "source_ids": [
+        "860316836:7696165294944624890",
+        "860316836:7696165294944624907",
+        "860316836:7696165290645626625",
+        "860316836:7696165290645626631"
+      ],
+      "source_latest_at": "2026-10-13T10:48:21+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "机械前提未定义，统计单位待定",
+      "observed_branch_proportions": {}
+    },
+    {
+      "template_id": "J-script-08",
+      "name": "单边下跌日",
+      "status": "缺机械前提或必要来源",
+      "operation": null,
+      "cohort_count": null,
+      "observed_outcomes": null,
+      "missing_outcomes": null,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": null,
+      "branch_counts": {},
+      "mean_close_price_return": null,
+      "missing_full_premise": "快跌/慢跌与14:40低点须盘中序列；单根阴线不能代替",
+      "source_ids": [
+        "860316836:7694317089590368265",
+        "860316836:7696692144924755861",
+        "860316836:7696692236666760775",
+        "860316836:7696692451338873584",
+        "860316836:7696692565956261561",
+        "860316836:7696692640496161785",
+        "928263807:7681572529242830042"
+      ],
+      "source_latest_at": "2026-10-15T08:58:21+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "机械前提未定义，统计单位待定",
+      "observed_branch_proportions": {}
+    },
+    {
+      "template_id": "J-script-09",
+      "name": "急杀后企稳",
+      "status": "缺机械前提或必要来源",
+      "operation": null,
+      "cohort_count": null,
+      "observed_outcomes": null,
+      "missing_outcomes": null,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": null,
+      "branch_counts": {},
+      "mean_close_price_return": null,
+      "missing_full_premise": "消息扰动、急杀、10点企稳/11点买点需可得新闻与原生分钟",
+      "source_ids": [
+        "1046236037:7703845310669366451",
+        "1046236037:7703845396085166159"
+      ],
+      "source_latest_at": "2026-11-03T15:34:42+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "机械前提未定义，统计单位待定",
+      "observed_branch_proportions": {}
+    },
+    {
+      "template_id": "J-script-10",
+      "name": "地板反核/翘板",
+      "status": "部分代理有实数",
+      "operation": "前两交易日已连续收盘跌停，次日全部候选；复用既有触地/离板观察，不按当日触地预筛",
+      "cohort_count": 11298,
+      "observed_outcomes": 8049,
+      "missing_outcomes": 3249,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": 11298,
+      "branch_counts": {
+        "当日未触地": 3676,
+        "确认闭合地板但收盘未成功": 2673,
+        "确认闭合地板且收盘离板成功": 1356,
+        "完整原生未出现闭合地板": 344
+      },
+      "mean_close_price_return": null,
+      "missing_full_premise": "辨识度/核心、小仓位、-8%个案不通用；闭合分钟事件只是既有研究代理",
+      "source_ids": [
+        "860316836:7696165424514648646",
+        "860316836:7701154461434550246",
+        "860316836:7701154951582882833",
+        "860316836:7701179092826294592"
+      ],
+      "source_latest_at": "2026-10-27T11:08:05+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "前夜两连地板候选-次日证券日",
+      "observed_branch_proportions": {
+        "当日未触地": 0.45670269598707913,
+        "确认闭合地板但收盘未成功": 0.33209094297428254,
+        "确认闭合地板且收盘离板成功": 0.16846813268729036,
+        "完整原生未出现闭合地板": 0.042738228351347995
+      },
+      "closed_floor_success": {
+        "events": 4029,
+        "success": 1356,
+        "rate": 0.33655994043186893
+      },
+      "price_cross_observations": 2040,
+      "matured_t1_price_feedback": {
+        "n": 2037,
+        "mean": 0.011039739405493987,
+        "positive": 1092
+      }
+    },
+    {
+      "template_id": "J-script-11",
+      "name": "弱转强",
+      "status": "缺机械前提或必要来源",
+      "operation": null,
+      "cohort_count": null,
+      "observed_outcomes": null,
+      "missing_outcomes": null,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": null,
+      "branch_counts": {},
+      "mean_close_price_return": null,
+      "missing_full_premise": "弱、强、超预期的通用基准及节点/核心资格未知",
+      "source_ids": [
+        "928263807:7680753405502804128",
+        "928263807:7680753388308518613",
+        "928263807:7680753329525706221"
+      ],
+      "source_latest_at": "2026-08-04T09:50:18+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "机械前提未定义，统计单位待定",
+      "observed_branch_proportions": {}
+    },
+    {
+      "template_id": "J-script-12",
+      "name": "抱团瓦解",
+      "status": "缺机械前提或必要来源",
+      "operation": null,
+      "cohort_count": null,
+      "observed_outcomes": null,
+      "missing_outcomes": null,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": null,
+      "branch_counts": {},
+      "mean_close_price_return": null,
+      "missing_full_premise": "最弱/最老、抱团、科技连续强势与结束判据未定义",
+      "source_ids": [
+        "860316836:7698273594631764910",
+        "860316836:7698273651131854042",
+        "860316836:7698273789422349899",
+        "860316836:7698273843936789251",
+        "860316836:7698273939450389252",
+        "860316836:7698914456291704409",
+        "860316836:7698914606440553717",
+        "860316836:7702261184756371536",
+        "860316836:7702378346820751942"
+      ],
+      "source_latest_at": "2026-10-30T16:41:47+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "机械前提未定义，统计单位待定",
+      "observed_branch_proportions": {}
+    },
+    {
+      "template_id": "J-script-13",
+      "name": "抱团出货",
+      "status": "缺机械前提或必要来源",
+      "operation": null,
+      "cohort_count": null,
+      "observed_outcomes": null,
+      "missing_outcomes": null,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": null,
+      "branch_counts": {},
+      "mean_close_price_return": null,
+      "missing_full_premise": "穿越叙事、异动监管与出监管卖出的历史时钟/对象缺失",
+      "source_ids": [
+        "1094025868:7680754931202899973",
+        "1094025868:7680754931202899979",
+        "860316836:7701980852651598510"
+      ],
+      "source_latest_at": "2026-10-29T14:59:18+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "机械前提未定义，统计单位待定",
+      "observed_branch_proportions": {}
+    },
+    {
+      "template_id": "J-script-14",
+      "name": "解套剧本",
+      "status": "部分代理有实数",
+      "operation": "前收盘涨停强股，以该收盘价为解套参照；不是科技追高者真实成本",
+      "cohort_count": 123032,
+      "observed_outcomes": 122581,
+      "missing_outcomes": 451,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": 123032,
+      "branch_counts": {
+        "开盘已达参考价": 91048,
+        "低开后日高到过参考价": 21620,
+        "全日未达参考价": 9913
+      },
+      "mean_close_price_return": 0.019417370827503024,
+      "missing_full_premise": "科技大涨、追入者成本与解套对象未绑定；原始晚间同句形成时点仍缺",
+      "source_ids": [
+        "1046236037:7704232488006180400",
+        "1046236037:7704232677366804209",
+        "1046236037:7704561310885263872"
+      ],
+      "source_latest_at": "2026-11-05T13:52:49+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "前收盘涨停证券日",
+      "observed_branch_proportions": {
+        "开盘已达参考价": 0.7427578499114871,
+        "低开后日高到过参考价": 0.17637317365660257,
+        "全日未达参考价": 0.08086897643191032
+      }
+    },
+    {
+      "template_id": "J-script-15",
+      "name": "政策底到市场底",
+      "status": "指定个案，非通用前提",
+      "operation": "只复核原话指定2022-03-16历史对标单例，不能据此生成政策底概率",
+      "cohort_count": null,
+      "observed_outcomes": null,
+      "missing_outcomes": null,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": null,
+      "branch_counts": {},
+      "mean_close_price_return": null,
+      "missing_full_premise": "政策出手的完整事件集、政策底/市场底认法及动作未定义",
+      "source_ids": [
+        "860316836:7703106275759390549",
+        "1046236037:7703212284723505074",
+        "860316836:7703107915859172595",
+        "860316836:7703107932503622598",
+        "860316836:7703107977318221912"
+      ],
+      "source_latest_at": "2026-11-01T15:53:08+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "指定事件的日期×制度描述行",
+      "specified_event_count": 1,
+      "observation_day_count": 2,
+      "regime_observation_rows": 8,
+      "descriptive_limit_up_by_day": {
+        "2022-03-16": 137,
+        "2022-03-17": 117
+      }
+    },
+    {
+      "template_id": "J-script-16",
+      "name": "对标历史节点",
+      "status": "缺机械前提或必要来源",
+      "operation": null,
+      "cohort_count": null,
+      "observed_outcomes": null,
+      "missing_outcomes": null,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": null,
+      "branch_counts": {},
+      "mean_close_price_return": null,
+      "missing_full_premise": "环境可比性与相似度未定义；不能用后来图形选择历史对标",
+      "source_ids": [
+        "928263807:7680752885959080388",
+        "928263807:7680752885959080405",
+        "928263807:7680752885959080417",
+        "860316836:7698276620143112132",
+        "860316836:7701940968601379379",
+        "860316836:7701941515438498397",
+        "860316836:7701624730299092789",
+        "860316836:7701624972118215412"
+      ],
+      "source_latest_at": "2026-10-29T12:26:40+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "机械前提未定义，统计单位待定",
+      "observed_branch_proportions": {}
+    },
+    {
+      "template_id": "J-script-17",
+      "name": "补票",
+      "status": "缺机械前提或必要来源",
+      "operation": null,
+      "cohort_count": null,
+      "observed_outcomes": null,
+      "missing_outcomes": null,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": null,
+      "branch_counts": {},
+      "mean_close_price_return": null,
+      "missing_full_premise": "龙头回封须原生盘中顺序，同题材其他股资格和失效未定义",
+      "source_ids": [
+        "1046236037:7704193838126328105",
+        "1046236037:7704193876362678315",
+        "1046236037:7704193893713324821",
+        "1046236037:7704193958430716151"
+      ],
+      "source_latest_at": "2026-11-04T14:07:17+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "机械前提未定义，统计单位待定",
+      "observed_branch_proportions": {}
+    },
+    {
+      "template_id": "J-script-18",
+      "name": "第二个加强题材",
+      "status": "缺机械前提或必要来源",
+      "operation": null,
+      "cohort_count": null,
+      "observed_outcomes": null,
+      "missing_outcomes": null,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": null,
+      "branch_counts": {},
+      "mean_close_price_return": null,
+      "missing_full_premise": "第一/第二加强的同频先后及失败出口未定义",
+      "source_ids": [
+        "860316836:7698623352017386581",
+        "860316836:7698623696189369654",
+        "860316836:7698956198862885650",
+        "860316836:7699306482555881377"
+      ],
+      "source_latest_at": "2026-10-22T10:01:24+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "机械前提未定义，统计单位待定",
+      "observed_branch_proportions": {}
+    },
+    {
+      "template_id": "J-script-19",
+      "name": "焚诀",
+      "status": "缺机械前提或必要来源",
+      "operation": null,
+      "cohort_count": null,
+      "observed_outcomes": null,
+      "missing_outcomes": null,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": null,
+      "branch_counts": {},
+      "mean_close_price_return": null,
+      "missing_full_premise": "大跌表态、新催化、没涨和第一时间的通用阈值/时钟未定义",
+      "source_ids": [
+        "928263807:7678247253695711164"
+      ],
+      "source_latest_at": "2026-08-26T16:00:50+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "机械前提未定义，统计单位待定",
+      "observed_branch_proportions": {}
+    },
+    {
+      "template_id": "J-script-20",
+      "name": "高开砸再吸",
+      "status": "部分代理有实数",
+      "operation": "前收盘涨停强股的次日高开分支；已有可卖仓位和低吸价未知",
+      "cohort_count": 123032,
+      "observed_outcomes": 122581,
+      "missing_outcomes": 451,
+      "full_template_qualified_count": null,
+      "full_premise_unknown_count": 123032,
+      "branch_counts": {
+        "未高开：认法未成立": 39296,
+        "下探且收盘仍低于开盘": 38471,
+        "下探后收盘回到开盘或以上": 34951,
+        "日内未跌破开盘价": 9863
+      },
+      "mean_close_price_return": 0.019417370827503024,
+      "missing_full_premise": "先手库存与成本、下跌再吸价/时点未定义；不能用日内最低价成交",
+      "source_ids": [
+        "928263807:7680773991885521699",
+        "928263807:7680773991885521488",
+        "928263807:7680755562230602854"
+      ],
+      "source_latest_at": "2026-08-24T14:48:00+08:00",
+      "template_formed_at": "2026-11-07T01:48:45.826680+08:00",
+      "historical_exam_eligible": false,
+      "statistical_unit": "昨涨停候选的次日开盘识别证券日",
+      "observed_branch_proportions": {
+        "未高开：认法未成立": 0.3205717036082264,
+        "下探且收盘仍低于开盘": 0.313841459932616,
+        "下探后收盘回到开盘或以上": 0.2851257535833449,
+        "日内未跌破开盘价": 0.08046108287581273
+      },
+      "observed_high_open_branches": {
+        "n": 83285,
+        "counts": {
+          "下探且收盘仍低于开盘": 38471,
+          "下探后收盘回到开盘或以上": 34951,
+          "日内未跌破开盘价": 9863
+        },
+        "proportions": {
+          "下探且收盘仍低于开盘": 0.4619199135498589,
+          "下探后收盘回到开盘或以上": 0.4196554001320766,
+          "日内未跌破开盘价": 0.11842468631806448
+        },
+        "mean_close_from_open": -0.006561143708749905
+      }
+    }
+  ],
+  "unknown_source_denominators": {
+    "J14_upper_limit_unknown_stockdays": 60692,
+    "J10_previous_floor_classification_unknown": 801,
+    "tag_state_incomplete_pooldays": 37351,
+    "J03_missing_MA_history_not_separately_enumerated": null
+  },
+  "tag_source_days": {
+    "KPL": 1583,
+    "zt_ladder_THS_extra": 53,
+    "zt_ladder_EM_pool_THS_reasons": 22
+  },
+  "tag_days_missing": 0,
+  "sources": {
+    "template_library": {
+      "path": "E:\\XUNTIAN\\workspace\\trader\\带教\\剧本库.jsonl",
+      "sha256": "1fc94598a17eae73f2ab4a30c2537eef450556eae8637c3c6ced20c9006efabe"
+    },
+    "floor_events": {
+      "path": "E:\\XUNTIAN\\workspace\\trader\\rule29\\style_feedback\\floor-history\\events.parquet",
+      "sha256": "005290dc0f949ae4176269501c9bab8f5a03183212510ef9803ac88374ac31e9",
+      "bytes": 8292228,
+      "available_at": "2026-11-07T09:05:53.106540+08:00"
+    },
+    "feedback": {
+      "path": "E:\\XUNTIAN\\workspace\\trader\\rule29\\style_feedback\\by_day.parquet",
+      "sha256": "af9e6ed3247775eb687d31a2410b8ab08325bd6fc773590a20f0aeb9031558a8",
+      "bytes": 275075
+    },
+    "bank_technology": {
+      "path": "E:\\XUNTIAN\\workspace\\trader\\data\\sources\\market_background\\history\\bank_tech.parquet",
+      "sha256": "9ea5baff61a3d98d9afa89d79e179683e524bbaf2440a53ad6eea00361af3a26",
+      "bytes": 161864,
+      "manifest": "E:\\XUNTIAN\\workspace\\trader\\data\\sources\\market_background\\history\\manifest-v7.json"
+    },
+    "kpl_history": {
+      "path": "E:\\XUNTIAN\\workspace\\trader\\data\\sources\\tushare_channel\\packages\\kpl_list\\data.parquet",
+      "metadata": "E:\\XUNTIAN\\workspace\\trader\\data\\sources\\tushare_channel\\packages\\kpl_list\\source.json",
+      "available_at": "2026-11-06T21:39:35.734085+08:00",
+      "archive_sha256": "fc0cb395f9e8d2b4fb33b74b7f741dfb0ee759d70450b611cfdb8c1b145fbaa1",
+      "provider": "KPL",
+      "scope": "retrospective KPL close labels, not complete constituents"
+    },
+    "daily_price_consumer": {
+      "module": "E:/XUNTIAN/workspace/tournament/market.py",
+      "native_bundle": "E:/XUNTIAN/workspace/handoff/claude/daily_ohlc.npz",
+      "forward_observations": "E:/XUNTIAN/workspace/private/research/market-patterns-20261105/forward/observations",
+      "scope": "same existing dated Market inputs at recorded source_cutoff; retrospective source vintage, not evidence of historical local receipt"
+    },
+    "mechanical_actions": {
+      "path": "E:\\XUNTIAN\\workspace\\trader\\rule29\\daily_exam_v2\\entry-audit\\account-training-p00-chain-source-update",
+      "summary_sha256": "c5aef081b764a428243d316ea7bc74f875c054a7f9b85f7ca0231a3ec0f42782",
+      "trades_sha256": "d57437fcc4091061125ff97416c6e88ca62496b04b997de32602bc14e609f15e",
+      "orders_sha256": "15ed6bb4cb8a23df7a86c3eff6bd3c9b6a33fa8f1705114408ddeced21ad1c33",
+      "scope": "accepted account; not J templates",
+      "totals": {
+        "J-script-03": {
+          "positions": 26,
+          "sell_fills": 26,
+          "net_realized_pnl": 178719.69999999984,
+          "fees": 84352.3
+        },
+        "J-script-10": {
+          "positions": 5,
+          "sell_fills": 5,
+          "net_realized_pnl": 4034.390000000014,
+          "fees": 16835.61
+        }
+      }
+    }
+  },
+  "models": 0,
+  "new_account_runs": 0,
+  "new_fits": 0,
+  "new_minute_scans": 0,
+  "full_template_net_performance_claimed": false,
+  "unit_clock_correction_at": "2026-11-07T07:09:01.312579+08:00",
+  "unit_warning": "Same stock across days/templates and topic-core days are dependent; no pooled independent judgment count. J15 descriptive rows are not prediction trials.",
+  "initial_available_at": "2026-11-07T07:04:40.912487+08:00",
+  "aggregate_refined_at": "2026-11-07T07:11:01.714937+08:00",
+  "coverage_note": "Recorded proxy cohorts are conditional on measurable inputs; missing qualitative full-premise denominators are unknown, not zero. MA-history missing candidates were not separately enumerated in this edition. J20 high-open branch counts refer to complete observed price paths; missing outcomes are not declared non-high-open.",
+  "validation": {
+    "twenty_template_identity": true,
+    "year_band_denominators_reconcile": true,
+    "known_unknown_partition": true,
+    "policy_case_own_observation_clock": true,
+    "policy_rows_excluded_from_prediction_denominator": true,
+    "reused_29_action_net_matches_original": true,
+    "model_calls": 0,
+    "new_accounts": 0,
+    "new_market_scans_for_refinement": 0
+  },
+  "published_input_refresh": {
+    "available_at": "2026-11-07T09:14:04.715040+08:00",
+    "source_available_at": "2026-11-07T09:05:53.106540+08:00",
+    "source_cutoff": "2026-11-07T08:26:50.654067+08:00",
+    "fixed_J10_candidates": 11298,
+    "changed_observation_rows": 840,
+    "changed_fields": {
+      "observed": 830,
+      "path": 830,
+      "entry_price_cross": 352,
+      "next_close_price_feedback": 351,
+      "existing_event_status": 840,
+      "source_readable": 840,
+      "feedback_maturity": 351
+    },
+    "exit4321_consumed_field_changes": {
+      "complete_path": 0,
+      "floor_success": 0,
+      "observed_closed_floor": 0,
+      "path_status": 0,
+      "source_readable": 0,
+      "first_buy_price_cross_at": 0,
+      "floor_rebound_t1_price_return": 0,
+      "price_feedback_matures_at": 0
+    },
+    "scope": "fixed-key J10 fields and accepted mechanical actions only; other19 and original definitions reused"
+  }
+}

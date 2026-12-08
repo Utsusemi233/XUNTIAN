@@ -1,0 +1,5 @@
+{
+  "repository": "https://github.com/fanyuantaier/wechatauto-replica",
+  "commit": "d322c4a9b1124228820bab363e5676016f188fc6",
+  "capture": "tracked files, source/copy/source SHA equal; .git and caches excluded"
+}

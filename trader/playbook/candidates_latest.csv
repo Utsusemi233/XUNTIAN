@@ -1,0 +1,2 @@
+﻿day,symbol,pattern_id,sleeve,triggered,usable,env_cell,max_open_gap,stop_loss_pct,take_profit_pct,max_holding_sessions,exit_rules,card_id,industry,band,instrument_kind,source_observed_at,n,mean_net,trimmed_mean,qualification_available_at
+2026-11-05,SH588170,rule-j-capitulation,medium,True,False,修复|线下|无主线,0.03,,,20,"[""close below signal-day low"", ""20 completed holding sessions""]",,,,etf,2026-11-05T20:11:23.849811+08:00,2.0,-0.07213204739147994,-0.18601983382471166,2026-11-06T15:05:56.725111+08:00

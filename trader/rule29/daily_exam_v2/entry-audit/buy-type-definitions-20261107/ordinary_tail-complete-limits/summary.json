@@ -1,0 +1,71 @@
+{
+  "scope": "bounded 2021-2023 condition-consumer example; semantic premises are explicitly supplied, not a historical qualification scan",
+  "start": "2021-02-01",
+  "end": "2021-02-04",
+  "sessions": 4,
+  "parameters": {
+    "startup_confirmation": 2,
+    "retreat_share_drop": 0.2,
+    "grid_source": "指令 #29（重写版）附表｜2026-11-06 22:25（Claude 总监督）｜参数小表",
+    "reversal_sessions": 2,
+    "arbitrage_deadline": "10:00",
+    "volume_low": 0.8,
+    "volume_high": 1.3,
+    "mainline_top_n": null
+  },
+  "initial_cash": 10000000.0,
+  "terminal_equity": 10000000.0,
+  "net_return": 0.0,
+  "annualized_return": 0.0,
+  "max_drawdown": 0.0,
+  "candidate_count": 1,
+  "candidate_counts": {
+    "ordinary_tail": 1
+  },
+  "eligible_signal_close_plans": 1,
+  "eligible_by_type": {
+    "ordinary_tail": 1
+  },
+  "triggers": {},
+  "order_statuses": {},
+  "buy_fills": 0,
+  "sell_fills": 0,
+  "buy_fills_by_type": {},
+  "fees": 0.0,
+  "gross_dividend_claims": 0,
+  "ending_positions": [],
+  "ending_cash": 10000000,
+  "ending_receivable": 0,
+  "missing_source_windows": 0,
+  "missing_source_stockdays": 0,
+  "native_source_windows": 1,
+  "failure_observations": {},
+  "T1_violations": 0,
+  "price_or_clock_violations": 0,
+  "consumer_calls": {
+    "RevisionPolicy.entry_rows": 4
+  },
+  "incomplete_buy_types": {
+    "ordinary_tail": "可迁移的分歧/回流/退潮判据、目标选择、实际入价与未冲高的退出仍缺；不把个案5分钟或±1当通用规则。",
+    "ice_repair_first_board": "入场前冰点/修复的客观确认、表态载体的时序资格、买入与失效/退出条件仍缺；不以追最强或旧环境格代替。",
+    "midline_good_price": "可迁移的好价格、长期趋势依据、破坏条件和新仓执行价仍缺；不把旭创年线、730或个案成本外推。"
+  },
+  "auction_branch": "no genuine dated auction expectation; inactive",
+  "model_calls": 0,
+  "parameter_fits": 0,
+  "test_period_account_runs": 0,
+  "training_account_runs": 1,
+  "source_cutoff": "2026-11-07T08:41:51.116288+08:00",
+  "profit_scope": "net marked account including unsold inventory; research price bounds, not live executable performance",
+  "fee_assumption": "original frozen commission .0003 min5, transfer .00001, historical stamp step and .001 slippage; pre-2022-07-01 retains old assumption, not a new tariff certification",
+  "validation_window": [
+    "2021-02-01",
+    "2021-02-04"
+  ],
+  "continuation": null,
+  "failure_observation_scope": "all sessions",
+  "order_failures_by_final_reason": {},
+  "missing_daily_price_observations": 0,
+  "ending_stale_marks": [],
+  "reused_trade_bar_audit_not_exported": 0
+}

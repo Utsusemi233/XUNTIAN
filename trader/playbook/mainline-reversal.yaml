@@ -1,0 +1,31 @@
+version: v1-fixed-before-exam
+development:
+- '2020-08-03'
+- '2023-12-31'
+exam:
+- '2024-01-01'
+- '2026-10-30'
+parameter_policy: fixed before reading exam trade outcomes; no threshold search
+entry: next_session_open
+max_open_gap: 0.03
+take_profit_pct: null
+entry_opening_limit: void
+fee_per_side: 0.001
+exit_clock: close condition -> following session open; T+1
+status: ungraded
+pattern_id: mainline-reversal
+name: 强主线隔日反包
+sleeve: short
+max_holding_sessions: 5
+trigger:
+  mainline: true
+  strong: close>=MA20
+  prior_return_max: -0.05
+  recovery: close>=prior_close+(prior_prev_close-prior_close)/2
+stop_loss_pct: null
+exit_rules:
+- close below signal-day low
+- five completed holding sessions
+requires:
+- dated_CSRC_industry
+target_weight: 0.05

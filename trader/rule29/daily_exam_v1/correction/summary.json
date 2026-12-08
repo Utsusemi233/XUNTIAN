@@ -1,0 +1,93 @@
+{
+  "initial": 10000000.0,
+  "terminal": 7836622.576849991,
+  "total_return": -0.2163377423150008,
+  "annual_return": -0.09311380612013986,
+  "maximum_drawdown": 0.45181802308921215,
+  "return_drawdown": -0.20608696723405034,
+  "fees": 707065.39,
+  "dividends_gross": 27436.96685,
+  "unexplained_factor_events": 6,
+  "corporate_ambiguous_held_symbols": [],
+  "ending_positions": 8,
+  "sessions": 601,
+  "mean_stock_exposure": 0.3842855372868208,
+  "fills": 659,
+  "buys": 269,
+  "sells": 390,
+  "t_plus_zero_fills": 0,
+  "open_positions": [
+    {
+      "symbol": "SH688300",
+      "buy_day": "2026-05-14",
+      "quantity": 5700,
+      "basis": 726046.88,
+      "entry_type": "主升趋势持有",
+      "theme": "HBM",
+      "parameter_id": "p21"
+    },
+    {
+      "symbol": "SH688530",
+      "buy_day": "2026-06-12",
+      "quantity": 12100,
+      "basis": 812488.97,
+      "entry_type": "主升趋势持有",
+      "theme": "靶材",
+      "parameter_id": "p21"
+    },
+    {
+      "symbol": "SZ300666",
+      "buy_day": "2026-06-12",
+      "quantity": 2700,
+      "basis": 790514.2099999998,
+      "entry_type": "主升趋势持有",
+      "theme": "靶材",
+      "parameter_id": "p21"
+    },
+    {
+      "symbol": "SZ300263",
+      "buy_day": "2026-06-18",
+      "quantity": 33300,
+      "basis": 554504.45,
+      "entry_type": "主升趋势持有",
+      "theme": "靶材",
+      "parameter_id": "p21"
+    },
+    {
+      "symbol": "SH600322",
+      "buy_day": "2026-06-24",
+      "quantity": 138700,
+      "basis": 406923.3719148936,
+      "entry_type": "主升趋势持有",
+      "theme": "房地产",
+      "parameter_id": "p21"
+    },
+    {
+      "symbol": "SZ300323",
+      "buy_day": "2026-06-26",
+      "quantity": 49300,
+      "basis": 904359.16,
+      "entry_type": "主升趋势持有",
+      "theme": "面板",
+      "parameter_id": "p21"
+    },
+    {
+      "symbol": "SH688138",
+      "buy_day": "2026-06-29",
+      "quantity": 21300,
+      "basis": 907502.2599999999,
+      "entry_type": "主升趋势持有",
+      "theme": "中芯国际概念",
+      "parameter_id": "p21"
+    },
+    {
+      "symbol": "SH688328",
+      "buy_day": "2026-06-29",
+      "quantity": 10200,
+      "basis": 899797.2,
+      "entry_type": "主升趋势持有",
+      "theme": "面板",
+      "parameter_id": "p21"
+    }
+  ]
+}

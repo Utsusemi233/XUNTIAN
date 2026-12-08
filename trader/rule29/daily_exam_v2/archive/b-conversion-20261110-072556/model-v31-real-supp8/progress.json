@@ -1,0 +1,17 @@
+{
+  "status": "stopped_attention",
+  "result": {
+    "status": "stopped_attention",
+    "version": "supp8",
+    "through": "2026-01-30",
+    "sessions": 20,
+    "failed_days": 11,
+    "failure_rate": 0.55,
+    "warnings_count": 72,
+    "reason": "失败天数超过10%，两版停止，需Owner处理"
+  },
+  "sessions": 20,
+  "failed_sessions": 11,
+  "warnings_count": 72,
+  "trades": 2
+}

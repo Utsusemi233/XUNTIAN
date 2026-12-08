@@ -1,0 +1,38 @@
+{
+  "through": "2026-01-30",
+  "sessions": 20,
+  "原版": {
+    "through": "2026-01-30",
+    "sessions": 20,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "trades": 0,
+    "failed_days": 0,
+    "warnings_count": 95,
+    "average_exposure": 0.0,
+    "cowardice_yuan": 843741.4242926514,
+    "cowardice_unknown_stockdays": 0,
+    "mimo_cny": 6.45476744,
+    "unknown_usage_calls": 0,
+    "benchmark_510300": -0.008836524300441795,
+    "benchmark_max_drawdown": 0.043708070746086625
+  },
+  "胆大版": {
+    "through": "2026-01-30",
+    "sessions": 20,
+    "net_return": -0.07216094822461172,
+    "max_drawdown": 0.1065590153621544,
+    "trades": 27,
+    "failed_days": 5,
+    "warnings_count": 231,
+    "average_exposure": 0.30267842024436015,
+    "cowardice_yuan": 62304.33451259277,
+    "cowardice_unknown_stockdays": 0,
+    "mimo_cny": 6.523765639999999,
+    "unknown_usage_calls": 0,
+    "benchmark_510300": -0.008836524300441795,
+    "benchmark_max_drawdown": 0.043708070746086625
+  },
+  "benchmark_510300": -0.008836524300441795,
+  "scope": "平均仓位为逐日收盘市值/净值算术均值；懦弱成本为两版相同公式的匹配认法少买价格机会估计，非保证可实现净利；费用按已知用量估算，未知另列。"
+}

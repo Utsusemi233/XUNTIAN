@@ -1,0 +1,74 @@
+[
+  {
+    "model": "mimo-v2.6-pro",
+    "started_at": "2026-11-06T16:20:01.981607+08:00",
+    "questions": 110,
+    "correct": 43,
+    "attempted": 52,
+    "usage": {
+      "completion_tokens": 12618,
+      "prompt_tokens": 5906,
+      "total_tokens": 18524,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9879
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "reference_cny_no_cache": 0.093426,
+    "by_type": {
+      "direction": {
+        "n": 22,
+        "correct": 11,
+        "attempted": 11
+      },
+      "industry": {
+        "n": 44,
+        "correct": 7,
+        "attempted": 16
+      },
+      "event": {
+        "n": 44,
+        "correct": 25,
+        "attempted": 25
+      }
+    }
+  },
+  {
+    "model": "mimo-v2.6-flash",
+    "started_at": "2026-11-06T16:20:01.981607+08:00",
+    "questions": 110,
+    "correct": 31,
+    "attempted": 33,
+    "usage": {
+      "completion_tokens": 2554,
+      "prompt_tokens": 5908,
+      "total_tokens": 8462,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "reference_cny_no_cache": 0.011016,
+    "by_type": {
+      "direction": {
+        "n": 22,
+        "correct": 9,
+        "attempted": 10
+      },
+      "industry": {
+        "n": 44,
+        "correct": 0,
+        "attempted": 0
+      },
+      "event": {
+        "n": 44,
+        "correct": 22,
+        "attempted": 23
+      }
+    }
+  }
+]

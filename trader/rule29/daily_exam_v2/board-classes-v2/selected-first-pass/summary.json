@@ -1,0 +1,170 @@
+{
+  "scope": "fixed p00 full continuous 2021-2023 research account, previously seen training data",
+  "start": "2021-01-04",
+  "end": "2023-12-29",
+  "sessions": 727,
+  "parameters": {
+    "startup_confirmation": 2,
+    "retreat_share_drop": 0.2,
+    "grid_source": "指令 #29（重写版）附表｜2026-11-06 22:25（Claude 总监督）｜参数小表",
+    "reversal_sessions": 2,
+    "arbitrage_deadline": "10:00",
+    "volume_low": 0.8,
+    "volume_high": 1.3,
+    "mainline_top_n": null
+  },
+  "parameter_schedule": [
+    {
+      "from_day": "2022-11-14",
+      "parameter_id": "p00",
+      "parameters": {
+        "startup_confirmation": 2,
+        "retreat_share_drop": 0.2,
+        "grid_source": "指令 #29（重写版）附表｜2026-11-06 22:25（Claude 总监督）｜参数小表",
+        "reversal_sessions": 2,
+        "arbitrage_deadline": "10:00",
+        "volume_low": 0.8,
+        "volume_high": 1.3,
+        "mainline_top_n": null
+      }
+    }
+  ],
+  "initial_cash": 10000000.0,
+  "terminal_equity": 10596149.97418903,
+  "net_return": 0.05961499741890308,
+  "annualized_return": 0.019593174513341305,
+  "max_drawdown": 0.1035087386077077,
+  "candidate_count": 15141,
+  "candidate_counts": {
+    "board_relay": 2237,
+    "ice_repair_first_board": 3217,
+    "midline_good_price": 3217,
+    "divergence_dip": 3217,
+    "ordinary_tail": 3217,
+    "floor_rebound_arbitrage": 36
+  },
+  "eligible_signal_close_plans": 1079,
+  "eligible_by_type": {
+    "board_relay": 717,
+    "ordinary_tail": 300,
+    "divergence_dip": 42,
+    "floor_rebound_arbitrage": 10,
+    "midline_good_price": 8,
+    "ice_repair_first_board": 2
+  },
+  "triggers": {
+    "ordinary_tail": 179,
+    "divergence_dip": 42,
+    "floor_rebound_arbitrage": 7,
+    "board_relay": 18,
+    "midline_good_price": 4
+  },
+  "order_statuses": {
+    "filled": 290,
+    "original_prefix_day_order_ended_without_fill": 609,
+    "expired": 360
+  },
+  "buy_fills": 146,
+  "sell_fills": 144,
+  "buy_fills_by_type": {
+    "尾盘买/低吸套利": 113,
+    "分歧低吸": 23,
+    "打板/接力": 6,
+    "中线好价格": 4
+  },
+  "fees": 592807.0000000001,
+  "gross_dividend_claims": 29622.5,
+  "ending_positions": [
+    {
+      "symbol": "SZ002952",
+      "sleeve": "short",
+      "quantity": 53400.0,
+      "cost": 1169922.59,
+      "average_cost": 21.908662734082398,
+      "sellable": 53400.0,
+      "mark": 38.76000144520263,
+      "market_value": 2069784.0771738207,
+      "mark_known_at": "2023-12-29T15:00:00+08:00",
+      "day": "2023-12-29"
+    },
+    {
+      "symbol": "SZ002861",
+      "sleeve": "medium",
+      "quantity": 75800.0,
+      "cost": 818194.43,
+      "average_cost": 10.794121767810028,
+      "sellable": 75800.0,
+      "mark": 14.819999960622889,
+      "market_value": 1123355.997015215,
+      "mark_known_at": "2023-12-29T15:00:00+08:00",
+      "day": "2023-12-29"
+    }
+  ],
+  "ending_cash": 7403009.899999994,
+  "ending_receivable": 0,
+  "missing_source_windows": 16,
+  "missing_source_stockdays": 16,
+  "native_source_windows": 2178,
+  "failure_observations": {
+    "limit_outside_daily_band": 66031,
+    "one_tick_not_crossed": 15198,
+    "whole_order_exceeds_observed_volume": 30,
+    "sealed_upper_limit": 385,
+    "sealed_lower_limit": 448,
+    "missing_prior5_amount": 238
+  },
+  "T1_violations": 0,
+  "price_or_clock_violations": 0,
+  "consumer_calls": {
+    "RevisionPolicy.sell_decision": 4537,
+    "ledger.queue_decision": 403,
+    "RevisionPolicy.entry_rows": 277,
+    "intraday._size": 82377,
+    "intraday.match_price": 82139,
+    "Ledger._fill": 47,
+    "production.enrich": 40,
+    "bridge.trader_candidates": 40,
+    "rule_trader.propose_actions": 36
+  },
+  "auction_branch": "no genuine dated auction expectation; inactive",
+  "model_calls": 0,
+  "parameter_fits": 0,
+  "test_period_account_runs": 0,
+  "training_account_runs": 1,
+  "source_cutoff": "2026-11-07T09:21:25.009029+08:00",
+  "profit_scope": "net marked account including unsold inventory; research price bounds, not live executable performance",
+  "fee_assumption": "original frozen commission .0003 min5, transfer .00001, historical stamp step and .001 slippage; pre-2022-07-01 retains old assumption, not a new tariff certification",
+  "continuation": {
+    "original": "E:\\XUNTIAN\\workspace\\trader\\rule29\\daily_exam_v2\\board-classes-v2\\selected-interrupted-20261107T1431",
+    "unaffected_through": "2022-11-11",
+    "recomputed_from": "2022-11-14",
+    "reason": "original process interrupted; reuse the last committed close and resume the same unchanged classified strategy",
+    "reused_sessions": 450,
+    "reused_trades": 243,
+    "reused_orders": 852,
+    "original_diagnostic_preserved": true,
+    "parameters_changed": false,
+    "prefix_auxiliary_audit": "cash/trades/equity from immutable DB; lost native/trigger/fill-bar audit recovered for prefix stockdays only; original bar-attempt counters and exact unfilled cancellation details unavailable",
+    "prefix_corporate_events_recovered": 3
+  },
+  "failure_observation_scope": "recomputed suffix only; prefix order attempts and final reasons reused",
+  "order_failures_by_final_reason": {
+    "missing_prior5_amount": 6,
+    "missing_price_limit": 4,
+    "主线、辨识度、财务和买入类型的已测日线条件": 61,
+    "one_tick_not_crossed": 179,
+    "morning_deadline_breakeven_attempt": 304,
+    "limit_outside_daily_band": 376,
+    "broken_board": 6,
+    "whole_order_exceeds_observed_volume": 1,
+    "sealed_upper_limit": 7,
+    "reversal_or_rise": 1,
+    "long_trend_destroyed": 16,
+    "next_morning_rise": 3,
+    "sealed_lower_limit": 5
+  },
+  "missing_daily_price_observations": 0,
+  "ending_stale_marks": [],
+  "reused_trade_bar_audit_not_exported": 0,
+  "definition_version": "board-classes-v2-selected"
+}

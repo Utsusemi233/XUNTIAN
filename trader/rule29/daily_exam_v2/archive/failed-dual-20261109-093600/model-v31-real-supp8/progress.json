@@ -1,0 +1,16 @@
+{
+  "status": "running",
+  "through": "2026-11-06",
+  "sessions": 203,
+  "equity": 10000000,
+  "trades": 0,
+  "last_error": {
+    "at": "2026-11-09T00:48:11.969931+08:00",
+    "day": "2026-11-06",
+    "error_type": "ValueError",
+    "message": "All required fields plus holdings exceed15KB even after reducing candidates",
+    "scope": "保留已成交及原持仓，撤销未成交当日单；错误不作为模型主动空仓",
+    "status": "skipped_error",
+    "traceback": "Traceback (most recent call last):\n  File \"E:\\XUNTIAN\\workspace\\trader\\rule29\\model_exam.py\", line 433, in run_exam\n    try:review=self.run_session(t,day,reader,review)\n               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\XUNTIAN\\workspace\\trader\\rule29\\model_exam.py\", line 409, in run_session\n    self.open();self.plan(t-1,day,review=review);self.before_session(t);self.day_open(t);self.current_t=t\n                ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\XUNTIAN\\workspace\\trader\\rule29\\model_real_exam.py\", line 150, in plan\n    payload,key=self.input.build(s,self.s,nextday,review);at=key['decision_at'];errors=[];accepted=None\n                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\XUNTIAN\\workspace\\trader\\rule29\\model_seven_exam.py\", line 88, in build\n    else:raise ValueError('All required fields plus holdings exceed15KB even after reducing candidates')\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: All required fields plus holdings exceed15KB even after reducing candidates\n"
+  }
+}

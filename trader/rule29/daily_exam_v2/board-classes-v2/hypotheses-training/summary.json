@@ -1,0 +1,175 @@
+{
+  "candidate_stock_days": 68014,
+  "readable_stock_days": 61910,
+  "complete_stock_days": 61910,
+  "events": 134970,
+  "reseal_events": 79948,
+  "reseal_stock_days": 24532,
+  "turnover_stock_days": 55751,
+  "source_missing": {
+    "research_raw_price_window": 61304,
+    "missing_symbol_csv": 6102,
+    "research_comparable_native_fallback": 606,
+    "raw_price_basis_unresolved; no ratio repair": 2
+  },
+  "trees": [
+    {
+      "question": "回封承接",
+      "max_depth": 3,
+      "learning_events": 64221,
+      "validation_events": 14243,
+      "learning_stock_days": 19410,
+      "validation_stock_days": 4688,
+      "validation_auc": 0.5386382543710453,
+      "importance": {
+        "open_depth": 0.4261481681568803,
+        "amount_to_prior5_mean": 0.3072403315754329,
+        "relative_high20": 0.1545628133631852,
+        "distance_prior_close": 0.0877039398222973,
+        "prior5_lhb_named_repeat": 0.024344747082204306
+      }
+    },
+    {
+      "question": "有效换手",
+      "max_depth": 3,
+      "learning_events": 42845,
+      "validation_events": 11967,
+      "learning_stock_days": 42845,
+      "validation_stock_days": 11967,
+      "validation_auc": 0.5368424683375564,
+      "importance": {
+        "same_clock_volume_ratio5": 0.0583019858404447,
+        "amount_to_prior5_mean": 0.009201450125282772,
+        "relative_high20": 0.571469018231178,
+        "distance_prior_close": 0.36102754580309443
+      }
+    },
+    {
+      "question": "接力后回落预警",
+      "max_depth": 3,
+      "learning_events": 106507,
+      "validation_events": 26056,
+      "learning_stock_days": 42847,
+      "validation_stock_days": 11967,
+      "validation_auc": 0.5373893210628038,
+      "importance": {
+        "same_clock_volume_ratio5": 0.08077211837945167,
+        "relative_high20": 0.5665522333318449,
+        "distance_prior_close": 0.3526756482887034
+      }
+    }
+  ],
+  "top_features": [
+    {
+      "question": "回封承接",
+      "feature": "prior5_lhb_named_repeat",
+      "label": "前5日非泛称买席同名最大重复次数",
+      "low_bin": "4.0",
+      "high_bin": "0.0",
+      "train_difference": 0.04529469793215765,
+      "validation_difference": -0.01582013403370324,
+      "train_stock_days": 15115,
+      "validation_stock_days": 3491,
+      "direction_supported": false
+    },
+    {
+      "question": "回封承接",
+      "feature": "turnover_pct",
+      "label": "累计量/前日已披露流通股本(%)",
+      "low_bin": "(20.51, inf]",
+      "high_bin": "(-inf, 7.011]",
+      "train_difference": 0.029968191920108217,
+      "validation_difference": 0.03554349367949876,
+      "train_stock_days": 2506,
+      "validation_stock_days": 608,
+      "direction_supported": true
+    },
+    {
+      "question": "回封承接",
+      "feature": "prior_lhb_max_buy_share",
+      "label": "前日单原因最大买席占比",
+      "low_bin": "(0.259, 0.3]",
+      "high_bin": "(0.3, 0.373]",
+      "train_difference": 0.02161879912349017,
+      "validation_difference": 0.011592353089348254,
+      "train_stock_days": 697,
+      "validation_stock_days": 206,
+      "direction_supported": true
+    },
+    {
+      "question": "有效换手",
+      "feature": "open_minutes",
+      "label": "本次开板观察分钟",
+      "low_bin": "(14.0, inf]",
+      "high_bin": "(3.0, 14.0]",
+      "train_difference": 0.028870013105630705,
+      "validation_difference": -0.016609821157304902,
+      "train_stock_days": 243,
+      "validation_stock_days": 78,
+      "direction_supported": false
+    },
+    {
+      "question": "有效换手",
+      "feature": "prior5_lhb_named_repeat",
+      "label": "前5日非泛称买席同名最大重复次数",
+      "low_bin": "3.0",
+      "high_bin": "0.0",
+      "train_difference": 0.0284946206206802,
+      "validation_difference": 0.018421871326551313,
+      "train_stock_days": 34831,
+      "validation_stock_days": 9486,
+      "direction_supported": true
+    },
+    {
+      "question": "有效换手",
+      "feature": "relative_high20",
+      "label": "相对前20日完整高点",
+      "low_bin": "(0.0659, inf]",
+      "high_bin": "(-inf, -0.0506]",
+      "train_difference": 0.018890982630106738,
+      "validation_difference": 0.016293842228376144,
+      "train_stock_days": 21642,
+      "validation_stock_days": 5999,
+      "direction_supported": true
+    },
+    {
+      "question": "接力后回落预警",
+      "feature": "prior5_lhb_named_repeat",
+      "label": "前5日非泛称买席同名最大重复次数",
+      "low_bin": "3.0",
+      "high_bin": "0.0",
+      "train_difference": 0.02849822244098972,
+      "validation_difference": 0.018421871326551306,
+      "train_stock_days": 34833,
+      "validation_stock_days": 9486,
+      "direction_supported": true
+    },
+    {
+      "question": "接力后回落预警",
+      "feature": "turnover_pct",
+      "label": "累计量/前日已披露流通股本(%)",
+      "low_bin": "(18.064, inf]",
+      "high_bin": "(-inf, 5.319]",
+      "train_difference": 0.020502701907455678,
+      "validation_difference": 0.026739928628758278,
+      "train_stock_days": 5350,
+      "validation_stock_days": 1459,
+      "direction_supported": true
+    },
+    {
+      "question": "接力后回落预警",
+      "feature": "relative_high20",
+      "label": "相对前20日完整高点",
+      "low_bin": "(0.0656, inf]",
+      "high_bin": "(-inf, -0.0477]",
+      "train_difference": 0.019041356998796753,
+      "validation_difference": 0.016154061431164657,
+      "train_stock_days": 22078,
+      "validation_stock_days": 6099,
+      "direction_supported": true
+    }
+  ],
+  "hypothesis_count": 18,
+  "training_end": "2023-12-29",
+  "exam_outcomes_used": 0
+}

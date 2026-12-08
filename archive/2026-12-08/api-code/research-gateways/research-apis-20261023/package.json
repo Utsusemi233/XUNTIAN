@@ -1,0 +1,8 @@
+{
+  "name":"xuntian-independent-research-apis",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "description":"Read-only direct API access; no collector, broker or autonomous LLM loop",
+  "dependencies":{"@modelcontextprotocol/sdk":"1.30.0"}
+}
